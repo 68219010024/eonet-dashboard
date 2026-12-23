@@ -33,7 +33,7 @@ def collect() -> dict:
     now = r.fetched_at
     n = len(ev)
     open_n = int((ev["status_th"] == "ยังเกิดอยู่").sum())
-    new24 = int((ev["first_date"] >= now - pd.Timedelta(hours=24)).sum())
+    new7 = int((ev["first_date"] >= now - pd.Timedelta(days=7)).sum())
     asean = ev[ev["in_sea"]]
     cats = ev["category_th"].value_counts()
     known = ev.dropna(subset=["country"])
@@ -90,7 +90,7 @@ def collect() -> dict:
                                                     "ข้อมูลตัวอย่าง": "Sample data"}.get(v["mode"], v["mode"]),
         "lead": lead, "n": n,
         "kpis": [(T("เหตุการณ์ (90 วัน)", "Events (90 days)"), n), (T("ยังเกิดอยู่", "Ongoing"), open_n),
-                 (T("เริ่มใน 24 ชม.", "Started in 24 h"), new24), (T("อยู่ในอาเซียน", "In ASEAN"), len(asean))],
+                 (T("เริ่มใน 7 วันล่าสุด", "Started in 7 days"), new7), (T("อยู่ในอาเซียน", "In ASEAN"), len(asean))],
         "by_type": [(i18n.cat(k), int(c), c / n if n else 0, CATEGORY_COLORS.get(k, CATEGORY_COLORS["อื่น ๆ"])[0]) for k, c in cats.items()],
         "countries": [(i18n.country(k), int(c), (c / pop[k] * 1e6) if pop.get(k) else None) for k, c in ctry.head(30).items()],
         "country_note": T(f"อ่านประเทศได้ {len(known):,} จาก {n:,} เหตุการณ์ จากชื่อเหตุการณ์", f"Country read for {len(known):,} of {n:,} events, from event titles"),

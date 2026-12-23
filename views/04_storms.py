@@ -37,7 +37,7 @@ else:
     lead = (f"พายุที่แรงที่สุดคือ {html.escape(str(strong['title']))} ลมสูงสุด {strong['magnitude_max']:,.0f} นอต "
             f"(ประมาณ {strong['magnitude_max'] * 1.852:,.0f} กม./ชม.)" if strong is not None
             else f"มีพายุ {len(s):,} ลูก แต่ไม่มีค่าความเร็วลม")
-    ui.hero(T("สถานการณ์ · พายุ", "Situation · Storms"),
+    ui.hero(T("เจาะลึกตามภัย · พายุ", "Deep dive · Storms"),
             T(lead, (f"The strongest storm is {html.escape(str(strong['title']))} with peak wind "
                      f"{strong['magnitude_max']:,.0f} kt (about {strong['magnitude_max'] * 1.852:,.0f} km/h)"
                      if strong is not None else f"There are {len(s):,} storms but none has a wind speed")),

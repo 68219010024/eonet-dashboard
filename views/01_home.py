@@ -17,7 +17,8 @@ if not ui.guard_empty(ev):
     open_n = int((ev["status_th"] == "ยังเกิดอยู่").sum())
     top = ev["category_th"].value_counts()
     top_cat, top_n = top.index[0], int(top.iloc[0])
-    new24 = ev[ev["first_date"] >= r.fetched_at - pd.Timedelta(hours=24)]
+    # NASA เผยแพร่ช้าราว 2-4 วัน ช่วง 24 ชั่วโมงจึงเป็น 0 เกือบเสมอ ใช้ 7 วันแทน
+    new7 = ev[ev["first_date"] >= r.fetched_at - pd.Timedelta(days=7)]
     near = ev[ev["in_sea"]]
     win = st.session_state["flt"]["window"]
 
@@ -34,8 +35,9 @@ if not ui.guard_empty(ev):
         dict(label=T("เหตุการณ์ทั้งหมด", "All events"), value=f"{n:,}", unit=T(f"ช่วง {win}", f"last {win}")),
         dict(label=T("ยังเกิดอยู่", "Ongoing"), value=f"{open_n:,}", unit=T("เหตุการณ์", "events"), color="danger",
              compare=T(f"{open_n / n:.0%} ของทั้งหมด", f"{open_n / n:.0%} of all")),
-        dict(label=T("เริ่มใน 24 ชั่วโมงล่าสุด", "Started in last 24 h"), value=f"{len(new24):,}",
-             unit=T("เหตุการณ์", "events"), color="amber"),
+        dict(label=T("เริ่มใน 7 วันล่าสุด", "Started in last 7 days"), value=f"{len(new7):,}",
+             unit=T("เหตุการณ์", "events"), color="amber",
+             compare=T("NASA เผยแพร่ช้าราว 2–4 วัน", "NASA publishes about 2–4 days late")),
         dict(label=T("อยู่ในอาเซียน", "In ASEAN"), value=f"{len(near):,}", unit=T("เหตุการณ์", "events"), color="teal",
              compare=(T(f"ใกล้กรุงเทพฯ สุด {near['dist_bkk_km'].min():,.0f} กม.",
                         f"Nearest to Bangkok {near['dist_bkk_km'].min():,.0f} km") if len(near) else T("ไม่มี", "None"))),
@@ -82,14 +84,14 @@ if not ui.guard_empty(ev):
     with st.expander(T("▶ ดูภาพเคลื่อนไหวรายวัน (กดปุ่มเล่นใต้แผนที่)", "▶ Daily animation (press play under the map)")):
         K.show(K.replay_map(pt, height=520))
 
-    ui.section(T("เหตุการณ์ที่เริ่มใน 24 ชั่วโมงล่าสุด", "Events started in the last 24 hours"))
-    if len(new24):
-        t = new24.sort_values("first_date", ascending=False)[["title", "category_th", "first_date", "dist_bkk_km"]]
+    ui.section(T("เหตุการณ์ที่เริ่มใน 7 วันล่าสุด", "Events started in the last 7 days"))
+    if len(new7):
+        t = new7.sort_values("first_date", ascending=False)[["title", "category_th", "first_date", "dist_bkk_km"]]
         t = t.assign(first_date=t["first_date"].dt.strftime("%d/%m %H:%M"))
         t.columns = [T("ชื่อเหตุการณ์", "Event"), T("ประเภท", "Type"), T("เริ่ม (เวลาไทย)", "Started (Thai time)"), T("ห่างกรุงเทพฯ (กม.)", "From Bangkok (km)")]
         ui.table(t, height=300)
     else:
-        st.info(T("ไม่มีเหตุการณ์ใหม่ใน 24 ชั่วโมงล่าสุดตามตัวกรองนี้", "No new events in the last 24 hours for this filter"))
+        st.info(T("ไม่มีเหตุการณ์ใหม่ใน 7 วันล่าสุดตามตัวกรองนี้", "No new events in the last 7 days for this filter"))
 
     c1, c2 = st.columns(2)
     ui.highlight(c1, "เด่น", T(f"{top_cat} เป็นภัยที่พบมากที่สุด {top_n:,} จาก {n:,} เหตุการณ์", f"{top_cat} is the most common hazard: {top_n:,} of {n:,} events"))

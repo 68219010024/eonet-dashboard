@@ -43,11 +43,14 @@ TOOLS = pd.DataFrame([
      "เห็นผลทุกขั้นทันที ใส่คำอธิบายภาษาไทยคู่กับโค้ดได้ กรรมการเปิดอ่านตามได้",
      "ไฟล์ .py อย่างเดียวไม่เห็นผลระหว่างทาง"),
     ("Streamlit", "สร้างเว็บจากโค้ด Python",
-     "ใช้ Python ภาษาเดียวทั้งงาน ไม่ต้องเขียน HTML/JavaScript และขึ้นเว็บฟรีได้",
+     "ใช้ Python เกือบทั้งงาน เขียน JavaScript เฉพาะลูกโลก 3 มิติ และขึ้นเว็บฟรีได้",
      "Power BI/Tableau ดึง API สดแบบฟรีและแสดงขั้นตอนล้างข้อมูลแบบนี้ได้ยาก"),
     ("Plotly", "กราฟและแผนที่",
      "ชี้ดูค่าได้ แผนที่ไม่ต้องใช้รหัส API และทำภาพเคลื่อนไหวรายวันได้",
      "matplotlib เป็นภาพนิ่ง ชี้ดูรายละเอียดไม่ได้"),
+    ("JavaScript Canvas", "ลูกโลก 3 มิติในหัวของหน้า",
+     "วาดจุดราว 5,000 จุดลื่นในเบราว์เซอร์ ใช้แค่ sin/cos ไม่ต้องโหลดไลบรารี เล่นย้อนหลังได้",
+     "ลูกโลกของ Plotly หมุนช้ากว่าและวาดแท่งตั้งบนผิวโลกไม่ได้ ส่วน Three.js ไฟล์ใหญ่เกินจำเป็น"),
     ("Streamlit Community Cloud", "ที่ขึ้นเว็บ",
      "ฟรี เชื่อมกับ GitHub แก้โค้ดแล้วเว็บอัปเดตเอง",
      "เช่าเซิร์ฟเวอร์ต้องเสียเงินและดูแลเอง"),
@@ -61,10 +64,12 @@ TOOLS_EN = pd.DataFrame([
      "Plain Python needs longer code and is easier to get wrong"),
     ("Jupyter Notebook", "Experiment with and explain cleaning step by step", "Shows the result of every step, with Thai explanations beside the code; judges can read along",
      "A .py file alone does not show intermediate results"),
-    ("Streamlit", "Build the site from Python code", "One language for everything, no HTML/JavaScript, free hosting",
+    ("Streamlit", "Build the site from Python code", "Almost everything is Python; only the 3D globe needs JavaScript; free hosting",
      "Power BI/Tableau cannot easily fetch a live API for free or show the cleaning steps this way"),
     ("Plotly", "Charts and maps", "Hover for values, no API key for maps, daily animation and 3D",
      "matplotlib draws still images with no hover details"),
+    ("JavaScript Canvas", "The 3D globe at the top of pages", "Draws about 5,000 dots smoothly in the browser with plain sin/cos, no library to download, and can replay the period",
+     "Plotly's globe is slower to spin and cannot stand bars on the surface; Three.js is larger than needed"),
     ("Streamlit Community Cloud", "Hosting", "Free, linked to GitHub, updates automatically on every code change",
      "Renting a server costs money and needs maintenance"),
 ], columns=["Tool", "What it does", "Why we chose it", "Why not the alternatives"])
@@ -76,6 +81,7 @@ st.markdown("""
 - **ตัวกรอง** อยู่ใต้เมนู ใช้ได้กับหน้าในกลุ่มภาพรวมและสถานการณ์ ค่าคงอยู่เมื่อสลับหน้า
 - **โหมดอธิบายง่าย** เปิดไว้จะใช้คำธรรมดาแทนศัพท์ ปิดจะเห็นศัพท์และวิธีคิดครบ
 - **ปุ่มภาษา ไทย/EN** อยู่แถบบนสุด ภาษาที่เลือกจำไว้ใน URL
+- **ลูกโลกด้านบน** แท่ง 1 แท่ง = พื้นที่ 3 × 3 องศาของภัย 1 ประเภท ยิ่งสูงยิ่งเกิดมาก วงกระเพื่อม = ยังเกิดอยู่ เส้น = เส้นทางพายุ กดเล่นย้อนหลังหรือลากวันที่ได้
 - **มุมมอง 3 มิติ** ลูกโลกที่หน้าแรก และเส้นทางพายุที่หน้าพายุ ลากเพื่อหมุน เลื่อนล้อเพื่อซูม สลับกลับเป็นแผนที่แบนได้เสมอ
 - **เจาะลึก** หน้า ตามประเภท (ประเภท → ประเทศ → เหตุการณ์) และหน้า ตารางและส่งออก (เปิดดูเหตุการณ์ทีละรายการ)
 - **สัญลักษณ์การ์ด**

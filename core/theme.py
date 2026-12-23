@@ -29,7 +29,6 @@ LIGHT = {
     "violet": "#534AB7",
     "grid": "rgba(26,34,51,0.10)",
     "shadow": "0 10px 28px rgba(20,33,61,0.10)",
-    "wave_top": "#1F3A5F",
     "zebra": "rgba(26,34,51,0.035)",
 }
 
@@ -52,7 +51,6 @@ DARK = {
     "violet": "#A79CF0",
     "grid": "rgba(238,241,246,0.12)",
     "shadow": "0 10px 28px rgba(0,0,0,0.38)",
-    "wave_top": "#16263D",
     "zebra": "rgba(238,241,246,0.05)",
 }
 
@@ -139,27 +137,6 @@ def inject_css() -> None:
         "<style>@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap');"
         + root + css + "</style>",
         unsafe_allow_html=True,
-    )
-
-
-def wave_svg() -> str:
-    """คลื่น 2 ชั้นท้ายแถบหัว และจุดลอยขึ้นเหมือนประกายไฟ"""
-    c = current()
-    # ตำแหน่งคงที่ ไม่สุ่ม หน้าจึงเหมือนเดิมทุกครั้งที่เปิด
-    rain = "".join(
-        f'<i style="left:{(i * 37) % 100}%;animation-duration:{1.1 + (i % 5) * .23:.2f}s;'
-        f'animation-delay:{(i * .29) % 2:.2f}s"></i>' for i in range(26))
-    bubs = "".join(
-        f'<span class="fd-bub" style="left:{x}%;width:{s}px;height:{s}px;animation-duration:{d}s;animation-delay:{dl}s"></span>'
-        for x, s, d, dl in [(8, 10, 6, 0), (22, 16, 8, 1.5), (47, 8, 5.5, 2.4), (63, 14, 7, .8), (81, 11, 6.5, 3.1), (92, 18, 9, 1.9)])
-    path = ("M0 34 Q 90 8 180 34 T 360 34 T 540 34 T 720 34 T 900 34 "
-            "T 1080 34 T 1260 34 T 1440 34 T 1620 34 T 1800 34 V 60 H 0 Z")
-    return (
-        f'<div class="fd-rain" aria-hidden="true">{rain}{bubs}</div>'
-        f'<svg class="fd-wave back" viewBox="0 0 1800 60" preserveAspectRatio="none" aria-hidden="true">'
-        f'<path d="{path}" fill="{c["wave_top"]}"/></svg>'
-        f'<svg class="fd-wave front" viewBox="0 0 1800 60" preserveAspectRatio="none" aria-hidden="true">'
-        f'<path d="{path}" fill="{c["page"]}"/></svg>'
     )
 
 

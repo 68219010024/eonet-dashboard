@@ -320,3 +320,27 @@ def test_report_four_formats_agree():
     flat = "".join(text.split())
     assert f"{n:,}" in text and "".join(d["title"].split()) in flat
     assert len(doc) <= 2
+
+
+def test_globe_payload_matches_table():
+    """ตัวเลขบนลูกโลกต้องตรงกับตาราง: ทุกเหตุการณ์อยู่ในแท่งพอดี 1 ครั้ง และเลขวันอยู่ในช่วง"""
+    import json
+    from core import clean, globe
+    data = json.loads((ROOT / "tools/fake_sample/events.json").read_text(encoding="utf-8"))
+    import pandas as pd
+    now = pd.Timestamp.now(tz="Asia/Bangkok")
+    r = clean.run(data, now)
+    p = globe.payload(r.events, r.points, now, 90)
+    days = [d for b in p["bins"] for d in b["d"]]
+    assert len(days) == p["total"] == len(r.events) == sum(c["n"] for c in p["cats"])
+    assert all(0 <= d <= 90 for d in days) and all(b["d"] == sorted(b["d"]) for b in p["bins"])
+    assert sum(b["o"] for b in p["bins"]) == int((r.events["status_th"] == "ยังเกิดอยู่").sum())
+    json.dumps(p, allow_nan=False)   # ส่งให้เบราว์เซอร์ได้ ไม่มีค่าว่างหลุดไป
+
+
+def test_globe_pages_exist():
+    from core import globe
+    names = {n for n, _ in PAGES}
+    assert set(globe.PAGES) <= names
+    land = globe._land()
+    assert len(land) % 2 == 0 and len(land) > 8000

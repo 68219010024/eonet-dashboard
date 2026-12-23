@@ -41,7 +41,8 @@ if len(ev):
             T(f"รอบ {_nm} ภายใน 500 กม. มี {_n5:,} เหตุการณ์ ภายใน 1,000 กม. มี {_n10:,} เหตุการณ์ ใกล้ที่สุดคือ {_near['category_th']} ห่าง {np.nanmin(_d):,.0f} กม.",
               f"Around {_nm}: {_n5:,} events within 500 km, {_n10:,} within 1,000 km; the nearest is {_near['category_th']}, {np.nanmin(_d):,.0f} km away"),
             T("แปลว่า: เลือกที่ตั้งด้านล่างเพื่อดูภัยที่ใกล้ตัวคุณ ภัยที่ไม่ปรากฏไม่ได้แปลว่าปลอดภัย เพราะ EONET นับเฉพาะที่หน่วยงานรายงาน",
-              "Meaning: pick a place below to see hazards near you. A hazard that is missing does not mean it is safe, because EONET only counts what agencies report."))
+              "Meaning: pick a place below to see hazards near you. A hazard that is missing does not mean it is safe, because EONET only counts what agencies report."),
+            focus=(float(_lon0), float(_lat0)))
 
 if not ui.guard_empty(ev):
     ui.section(T("ภัยรอบตัวฉัน", "Hazards around me"),

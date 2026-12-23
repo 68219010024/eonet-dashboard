@@ -13,7 +13,7 @@ import streamlit as st
 from . import data as D
 from . import i18n
 from .i18n import T
-from .theme import MARKS, current, inject_css, wave_svg
+from .theme import MARKS, current, inject_css
 
 # ---------------------------------------------------------------- โครงเมนู
 GROUPS = [
@@ -89,15 +89,25 @@ def setup(page_name: str) -> None:
     inject_css()
 
 
-def hero(kicker: str, lead: str, sub: str = "") -> None:
-    """แถบหัวหน้า: ประโยคใจความหลักพร้อมตัวเลข และบรรทัดแปลว่าอะไร"""
-    st.markdown(
-        f'<div class="fd-hero"><div class="kicker">{kicker}</div>'
-        f'<div class="lead">{lead}</div>'
-        + (f'<div class="sub">{sub}</div>' if sub else "")
-        + wave_svg() + "</div>",
-        unsafe_allow_html=True,
-    )
+def hero(kicker: str, lead: str, sub: str = "", focus: tuple | None = None) -> None:
+    """แถบหัวหน้า: ประโยคใจความหลักพร้อมตัวเลข บรรทัดแปลว่าอะไร และลูกโลก 3 มิติของหน้านั้น
+
+    วาดลงช่องที่ topbar จองไว้ใต้เมนู ประโยคสรุปจึงเป็นสิ่งแรกที่เห็น แม้โค้ดของหน้าจะเรียกทีหลังตัวกรอง
+    focus = (ลองจิจูด, ละติจูด) ให้ลูกโลกหมุนไปหาและปักหมุด
+    """
+    from . import globe
+    page_name = st.session_state.get("page_name", "")
+    has_globe = globe.available(page_name)
+    slot = st.session_state.get("_hero_slot") or st.container(key="fdhero")
+    with slot:
+        st.markdown(
+            f'<div class="fd-hero{" globe" if has_globe else ""}"><div class="kicker">{kicker}</div>'
+            f'<div class="lead">{lead}</div>'
+            + (f'<div class="sub">{sub}</div>' if sub else "") + "</div>",
+            unsafe_allow_html=True)
+        if has_globe:
+            with st.container(key="fdglobe"):
+                globe.render(page_name, focus)
 
 
 _BRAND_ICON = ('<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" '
@@ -136,6 +146,16 @@ def _demo_switch() -> None:
                          format_func=lambda v: labels.get(v, v),
                          help=T("ข้อมูลจริงรอบนี้สะอาดมาก จึงมีแถวถูกลบหรือแยกน้อย ตัวอย่างนี้ใส่ปัญหาไว้ทุกขั้นเพื่อให้เห็นการล้างทำงานครบ",
                                 "Real data is very clean right now, so few rows are removed or set aside. The sample plants a problem for every step so you can see the cleaning work in full."))
+
+
+@st.fragment(run_every=4)
+def _wait_live(fetched: str) -> None:
+    """บอกว่ากำลังรอข้อมูลสด เช็กทุก 4 วินาที พอมาถึงก็โหลดหน้าใหม่ให้เอง ผู้ใช้ไม่ต้องกดรีเฟรช"""
+    if not D.refreshing():
+        st.rerun()
+    st.info(T(f"กำลังดึงข้อมูลสดจาก NASA ระหว่างนี้แสดงไฟล์สำรองของ {fetched} น. หน้าจะเปลี่ยนเป็นข้อมูลสดให้เอง",
+              f"Fetching live data from NASA. Showing the backup file from {fetched} until then; "
+              "this page switches to live data by itself."))
 
 
 def topbar(pages: dict, page_name: str) -> None:
@@ -206,6 +226,9 @@ def topbar(pages: dict, page_name: str) -> None:
                     if pages.get(s) is not None:
                         st.page_link(pages[s], label=i18n.page(s), width="stretch")
 
+    # จองที่ให้แถบหัว (ดู hero) ไว้ก่อนแถบแจ้งเตือน วิธีอ่าน และตัวกรอง
+    st.session_state["_hero_slot"] = st.container(key="fdhero")
+
     st.markdown(
         f'<div class="fd-crumb">{T("คุณอยู่ที่", "You are at")}: <b>{i18n.group(cur_group)}</b> › '
         f'<span class="cur">{i18n.page(page_name)}</span></div>'
@@ -213,10 +236,7 @@ def topbar(pages: dict, page_name: str) -> None:
     if page_name in DEMO_PAGES:
         _demo_switch()
     if D.mode() == "snapshot" and D.refreshing():
-        st.info(T("กำลังดึงข้อมูลสดจาก NASA อยู่เบื้องหลัง ตอนนี้แสดงไฟล์สำรองที่บันทึกเมื่อ "
-                  f"{v['fetched']} น. ไปก่อน รีเฟรชหน้าอีกครั้งในอีกประมาณครึ่งนาทีจะได้ข้อมูลสด",
-                  "Fetching live data from NASA in the background. For now the backup file saved at "
-                  f"{v['fetched']} is shown; refresh in about half a minute for live data."))
+        _wait_live(v["fetched"])
     elif D.mode() == "snapshot":
         st.warning(T("ตอนนี้ดึงข้อมูลจาก NASA ไม่ได้ เว็บจึงแสดงข้อมูลจากไฟล์สำรองที่บันทึกไว้เมื่อ "
                      f"{v['fetched']} น. ทั้งเว็บ (ไม่ปนกับข้อมูลสด) ลองกดรีเฟรชอีกครั้งภายหลัง",
@@ -307,10 +327,19 @@ def guard_empty(df: pd.DataFrame) -> bool:
 
 
 # ---------------------------------------------------------------- การ์ด
+def _roll(value: str) -> str:
+    """ครอบตัวเลขทีละหลักให้หมุนขึ้นเหมือนมิเตอร์ (style.css) ข้อความจริงยังเป็นตัวเลขเดิม คัดลอกและอ่านออกเสียงได้"""
+    value = str(value)
+    if "<" in value or len(value) > 14:
+        return value
+    return "".join(f'<span class="d"><span style="--i:{i}">{ch}</span></span>' if ch.isdigit() else ch
+                   for i, ch in enumerate(value))
+
+
 def stat(col, label: str, value: str, unit: str = "", compare: str = "", color: str = "water") -> None:
     c = current()
     html = (f'<div class="fd-stat" style="--accent:{c[color]}">'
-            f'<div class="lab">{label}</div><div class="val">{value}</div>')
+            f'<div class="lab">{label}</div><div class="val">{_roll(value)}</div>')
     if unit:
         html += f'<div class="unit">{unit}</div>'
     if compare:
