@@ -1,0 +1,7 @@
+TH SarabunPSK (THSarabun-Regular.ttf, THSarabun-Bold.ttf)
+Copyright (c) 2006 by Department of Intellectual Property (DIP), Ministry of Commerce and
+Software Industry Promotion Agency (Public Organization) (SIPA). Created by Suppakit Chalermlarp.
+
+ใบอนุญาตของฟอนต์ (ข้อ 1) อนุญาตให้ใช้ได้โดยไม่เสียค่าใช้จ่าย และทำซ้ำ ศึกษา ดัดแปลง และแจกจ่ายได้
+แต่ห้ามขายตัวฟอนต์เดี่ยว ๆ (ยกเว้นขายรวมกับโปรแกรมคอมพิวเตอร์) ข้อความเต็มอยู่ในตารางชื่อ (name table) ของไฟล์ฟอนต์
+ใช้ในโปรเจกต์นี้เพื่อสร้างรายงาน PDF ภาษาไทยเท่านั้น

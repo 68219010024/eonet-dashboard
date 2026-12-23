@@ -1,0 +1,54 @@
+{
+ "sources": [
+  {
+   "id": "BYU_ICE",
+   "title": "Fake source BYU_ICE",
+   "link": ""
+  },
+  {
+   "id": "EO",
+   "title": "Fake source EO",
+   "link": ""
+  },
+  {
+   "id": "GDACS",
+   "title": "Fake source GDACS",
+   "link": ""
+  },
+  {
+   "id": "IRWIN",
+   "title": "Fake source IRWIN",
+   "link": ""
+  },
+  {
+   "id": "InciWeb",
+   "title": "Fake source InciWeb",
+   "link": ""
+  },
+  {
+   "id": "JTWC",
+   "title": "Fake source JTWC",
+   "link": ""
+  },
+  {
+   "id": "NASA_DISP",
+   "title": "Fake source NASA_DISP",
+   "link": ""
+  },
+  {
+   "id": "NATICE",
+   "title": "Fake source NATICE",
+   "link": ""
+  },
+  {
+   "id": "SIVolcano",
+   "title": "Fake source SIVolcano",
+   "link": ""
+  },
+  {
+   "id": "USGS_EHP",
+   "title": "Fake source USGS_EHP",
+   "link": ""
+  }
+ ]
+}

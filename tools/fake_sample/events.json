@@ -1,0 +1,5749 @@
+{
+ "title": "FAKE EONET sample for tests (ไม่ใช่ข้อมูลจริง)",
+ "events": [
+  {
+   "id": "FAKE_0000",
+   "title": "Fake Wildfires 0",
+   "description": null,
+   "link": "",
+   "closed": "2026-12-07T03:00:00Z",
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-04T03:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      116.44,
+      8.78
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0001",
+   "title": "Fake Severe Storms 1",
+   "description": null,
+   "link": "",
+   "closed": "2026-12-23T08:00:00Z",
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-15T08:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -139.16,
+      -1.94
+     ],
+     "magnitudeValue": 102.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-15T14:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -139.96,
+      -1.54
+     ],
+     "magnitudeValue": 45.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-15T14:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -139.96,
+      -1.54
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    },
+    {
+     "date": "2026-12-15T20:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -140.76,
+      -1.14
+     ],
+     "magnitudeValue": 58.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-16T02:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -141.56,
+      -0.74
+     ],
+     "magnitudeValue": 110.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-16T08:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -142.36,
+      -0.34
+     ],
+     "magnitudeValue": 110.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-16T14:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -143.16,
+      0.06
+     ],
+     "magnitudeValue": 104.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-16T20:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -143.96,
+      0.46
+     ],
+     "magnitudeValue": 37.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-17T02:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -144.76,
+      0.86
+     ],
+     "magnitudeValue": 103.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-17T08:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -145.56,
+      1.26
+     ],
+     "magnitudeValue": 104.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-17T14:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -146.36,
+      1.66
+     ],
+     "magnitudeValue": 950.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0002",
+   "title": "Fake Wildfires 2",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-06T06:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -27.49,
+      12.59
+     ],
+     "magnitudeValue": "89491",
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-12-06T12:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -28.29,
+      12.99
+     ],
+     "magnitudeValue": 76331.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-12-06T18:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -29.09,
+      13.39
+     ],
+     "magnitudeValue": 24724.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0003",
+   "title": "Fake Sea and Lake Ice 3",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "seaLakeIce",
+     "title": "Sea and Lake Ice"
+    }
+   ],
+   "sources": [
+    {
+     "id": "BYU_ICE",
+     "url": ""
+    }
+   ],
+   "geometry": []
+  },
+  {
+   "id": "FAKE_0004",
+   "title": "Fake Floods 4",
+   "description": null,
+   "link": "",
+   "closed": "2026-10-30T21:00:00Z",
+   "categories": [
+    {
+     "id": "floods",
+     "title": "Floods"
+    }
+   ],
+   "sources": [
+    {
+     "id": "GDACS",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-24T21:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      143.97,
+      -9.8
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0005",
+   "title": "Fake Sea and Lake Ice 5",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "seaLakeIce",
+     "title": "Sea and Lake Ice"
+    }
+   ],
+   "sources": [
+    {
+     "id": "BYU_ICE",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-22T13:00:00Z",
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        25.304061487948132,
+        10.649562976431426
+       ],
+       [
+        26.304061487948132,
+        10.649562976431426
+       ],
+       [
+        26.304061487948132,
+        11.649562976431426
+       ],
+       [
+        25.304061487948132,
+        11.649562976431426
+       ],
+       [
+        25.304061487948132,
+        10.649562976431426
+       ]
+      ]
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0006",
+   "title": "Fake Sea and Lake Ice 6",
+   "description": null,
+   "link": "",
+   "closed": "2026-11-27T20:00:00Z",
+   "categories": [
+    {
+     "id": "seaLakeIce",
+     "title": "Sea and Lake Ice"
+    }
+   ],
+   "sources": [
+    {
+     "id": "BYU_ICE",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-16T20:00:00Z",
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        163.25944814747794,
+        -40.24177771812974
+       ],
+       [
+        164.25944814747794,
+        -40.24177771812974
+       ],
+       [
+        164.25944814747794,
+        -39.24177771812974
+       ],
+       [
+        163.25944814747794,
+        -39.24177771812974
+       ],
+       [
+        163.25944814747794,
+        -40.24177771812974
+       ]
+      ]
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0007",
+   "title": "Fake Wildfires 7",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-22T02:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      125.58,
+      13.75
+     ],
+     "magnitudeValue": -40.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-10-22T08:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      124.78,
+      14.15
+     ],
+     "magnitudeValue": 76108.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0008",
+   "title": "Fake Wildfires 8",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-12T07:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -8.81,
+      28.02
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0009",
+   "title": "Fake Landslides 9",
+   "description": null,
+   "link": "",
+   "closed": "2026-11-11T06:00:00Z",
+   "categories": [
+    {
+     "id": "landslides",
+     "title": "Landslides"
+    }
+   ],
+   "sources": [
+    {
+     "id": "NASA_DISP",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-27T06:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      73.65,
+      55.88
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0010",
+   "title": "Fake Severe Storms 10",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": null,
+     "type": "Point",
+     "coordinates": [
+      -2.14,
+      -27.72
+     ],
+     "magnitudeValue": 46.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-06T18:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -2.94,
+      -27.32
+     ],
+     "magnitudeValue": 124.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-07T00:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -3.74,
+      -26.92
+     ],
+     "magnitudeValue": 61.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-07T06:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -4.54,
+      -26.52
+     ],
+     "magnitudeValue": 80.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-07T12:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -5.34,
+      -26.12
+     ],
+     "magnitudeValue": 80.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-07T18:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -6.14,
+      -25.72
+     ],
+     "magnitudeValue": 147.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0011",
+   "title": "Fake Wildfires 11",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-27T03:00:00Z",
+     "type": "Point",
+     "coordinates": null,
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    },
+    {
+     "date": "2026-10-27T09:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      16.01,
+      55.82
+     ],
+     "magnitudeValue": 54533.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0012",
+   "title": "Fake Sea and Lake Ice 12",
+   "description": null,
+   "link": "",
+   "closed": "2026-11-13T08:00:00Z",
+   "categories": [
+    {
+     "id": "seaLakeIce",
+     "title": "Sea and Lake Ice"
+    }
+   ],
+   "sources": [
+    {
+     "id": "BYU_ICE",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-05T08:00:00Z",
+     "type": "Polygon",
+     "coordinates": [
+      "abc",
+      "xyz"
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0013",
+   "title": "Fake Wildfires 13",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-09T10:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      500.0,
+      95.0
+     ],
+     "magnitudeValue": 80029.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-10-09T16:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -81.47,
+      -54.09
+     ],
+     "magnitudeValue": 16548.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0014",
+   "title": "Fake Severe Storms 14",
+   "description": null,
+   "link": "",
+   "closed": "2026-10-11T19:00:00Z",
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-04T19:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      130.98,
+      18.72
+     ],
+     "magnitudeValue": 117.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-05T01:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      130.18,
+      19.12
+     ],
+     "magnitudeValue": 132.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-05T07:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      129.38,
+      19.52
+     ],
+     "magnitudeValue": 101.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-05T13:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      128.58,
+      19.92
+     ],
+     "magnitudeValue": 80.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-05T19:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      127.78,
+      20.32
+     ],
+     "magnitudeValue": 80.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-06T01:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      126.98,
+      20.72
+     ],
+     "magnitudeValue": 81.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-06T07:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      126.18,
+      21.12
+     ],
+     "magnitudeValue": 80.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-06T13:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      125.38,
+      21.52
+     ],
+     "magnitudeValue": 43.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-06T19:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      124.58,
+      21.92
+     ],
+     "magnitudeValue": 91.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-07T01:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      123.78,
+      22.32
+     ],
+     "magnitudeValue": 111.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0015",
+   "title": "Fake Wildfires 15",
+   "description": null,
+   "link": "",
+   "closed": "2026-12-01T01:00:00Z",
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "not-a-date",
+     "type": "Point",
+     "coordinates": [
+      -114.82,
+      -12.49
+     ],
+     "magnitudeValue": 74389.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0016",
+   "title": "Fake Earthquakes 16",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "earthquakes",
+     "title": "Earthquakes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "USGS_EHP",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-06T15:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -146.09,
+      -29.01
+     ],
+     "magnitudeValue": 5.6,
+     "magnitudeUnit": "M"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0017",
+   "title": "Fake Earthquakes 17",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "earthquakes",
+     "title": "Earthquakes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "USGS_EHP",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-07T04:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -8.79,
+      -40.58
+     ],
+     "magnitudeValue": 5.9,
+     "magnitudeUnit": "M"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0018",
+   "title": "Fake Severe Storms 18",
+   "description": null,
+   "link": "",
+   "closed": "2026-12-02T13:00:00Z",
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-14T13:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -121.0,
+      38.71
+     ],
+     "magnitudeValue": 63.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-14T19:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -121.8,
+      39.11
+     ],
+     "magnitudeValue": 91.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-15T01:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -122.6,
+      39.51
+     ],
+     "magnitudeValue": 136.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-15T07:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -123.4,
+      39.91
+     ],
+     "magnitudeValue": 118.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-15T13:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -124.2,
+      40.31
+     ],
+     "magnitudeValue": 50.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-15T19:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -125.0,
+      40.71
+     ],
+     "magnitudeValue": 96.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-16T01:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -125.8,
+      41.11
+     ],
+     "magnitudeValue": 32.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-16T07:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -126.6,
+      41.51
+     ],
+     "magnitudeValue": 56.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-16T13:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -127.4,
+      41.91
+     ],
+     "magnitudeValue": 97.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0019",
+   "title": "Fake Earthquakes 19",
+   "description": null,
+   "link": "",
+   "closed": "2026-10-29T06:00:00Z",
+   "categories": [
+    {
+     "id": "earthquakes",
+     "title": "Earthquakes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "USGS_EHP",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-17T06:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      162.69,
+      52.92
+     ],
+     "magnitudeValue": 6.5,
+     "magnitudeUnit": "M"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0020",
+   "title": "Fake Earthquakes 20",
+   "description": null,
+   "link": "",
+   "closed": "2026-11-15T08:00:00Z",
+   "categories": [
+    {
+     "id": "earthquakes",
+     "title": "Earthquakes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "USGS_EHP",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-08T08:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      11.08,
+      42.38
+     ],
+     "magnitudeValue": 5.5,
+     "magnitudeUnit": "M"
+    },
+    {
+     "date": "2026-11-08T08:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      11.08,
+      42.38
+     ],
+     "magnitudeValue": 5.5,
+     "magnitudeUnit": "M"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0021",
+   "title": "Fake Floods 21",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "floods",
+     "title": "Floods"
+    }
+   ],
+   "sources": [
+    {
+     "id": "GDACS",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-02T08:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      124.24,
+      23.75
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    },
+    {
+     "date": "2026-11-02T08:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      124.24,
+      23.75
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0022",
+   "title": "Fake Severe Storms 22",
+   "description": null,
+   "link": "",
+   "closed": "2026-12-14T17:00:00Z",
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-28T17:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      35.75,
+      -11.96
+     ],
+     "magnitudeValue": 149.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-28T23:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      34.95,
+      -11.56
+     ],
+     "magnitudeValue": 122.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-29T05:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      34.15,
+      -11.16
+     ],
+     "magnitudeValue": 74.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-29T11:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      33.35,
+      -10.76
+     ],
+     "magnitudeValue": 76.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-29T17:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      32.55,
+      -10.36
+     ],
+     "magnitudeValue": 40.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-29T23:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      31.75,
+      -9.96
+     ],
+     "magnitudeValue": 58.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-30T05:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      30.95,
+      -9.56
+     ],
+     "magnitudeValue": 43.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-30T11:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      30.15,
+      -9.16
+     ],
+     "magnitudeValue": 59.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-30T17:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      29.35,
+      -8.76
+     ],
+     "magnitudeValue": 90.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-30T23:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      28.55,
+      -8.36
+     ],
+     "magnitudeValue": 55.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-30T23:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      28.55,
+      -8.36
+     ],
+     "magnitudeValue": 55.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0023",
+   "title": "Fake Volcanoes 23",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "volcanoes",
+     "title": "Volcanoes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "SIVolcano",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-06T15:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -6.98,
+      26.62
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0024",
+   "title": "Fake Wildfires 24",
+   "description": null,
+   "link": "",
+   "closed": "2026-10-11T12:00:00Z",
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-09-30T12:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      139.32,
+      42.79
+     ],
+     "magnitudeValue": 23499.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0025",
+   "title": "Fake Wildfires 25",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-03T01:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -33.53,
+      63.35
+     ],
+     "magnitudeValue": 16751.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-11-03T07:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -34.33,
+      63.75
+     ],
+     "magnitudeValue": 77538.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-11-03T13:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -35.13,
+      64.15
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0026",
+   "title": "Fake Wildfires 26",
+   "description": null,
+   "link": "",
+   "closed": "2026-10-15T00:00:00Z",
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-08T00:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      53.47,
+      -11.2
+     ],
+     "magnitudeValue": 2904.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-10-08T06:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      52.67,
+      -10.8
+     ],
+     "magnitudeValue": 85254.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-10-08T12:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      51.87,
+      -10.4
+     ],
+     "magnitudeValue": 18351.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0027",
+   "title": "Fake Dust and Haze 27",
+   "description": null,
+   "link": "",
+   "closed": "2026-12-15T15:00:00Z",
+   "categories": [
+    {
+     "id": "dustHaze",
+     "title": "Dust and Haze"
+    }
+   ],
+   "sources": [
+    {
+     "id": "EO",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-26T15:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -84.38,
+      -18.38
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0028",
+   "title": "Fake Wildfires 28",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-15T02:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      124.6,
+      21.54
+     ],
+     "magnitudeValue": 67832.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-10-15T08:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      123.8,
+      21.94
+     ],
+     "magnitudeValue": 65852.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-10-15T14:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      123.0,
+      22.34
+     ],
+     "magnitudeValue": 20001.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0029",
+   "title": "Fake Wildfires 29",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-28T10:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      36.91,
+      42.0
+     ],
+     "magnitudeValue": 62161.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0030",
+   "title": "Fake Wildfires 30",
+   "description": null,
+   "link": "",
+   "closed": "2026-12-23T05:00:00Z",
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    },
+    {
+     "id": "floods",
+     "title": "Floods"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-16T05:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      61.99,
+      11.34
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    },
+    {
+     "date": "2026-12-16T11:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      61.19,
+      11.74
+     ],
+     "magnitudeValue": 73539.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0031",
+   "title": "Fake Wildfires 31",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    },
+    {
+     "id": "floods",
+     "title": "Floods"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-10T23:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -16.26,
+      -51.52
+     ],
+     "magnitudeValue": 80385.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0032",
+   "title": "Fake Volcanoes 32",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "volcanoes",
+     "title": "Volcanoes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "SIVolcano",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-27T17:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -75.76,
+      8.52
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0033",
+   "title": "Fake Severe Storms 33",
+   "description": null,
+   "link": "",
+   "closed": "2026-12-05T17:00:00Z",
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-21T17:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      7.89,
+      54.5
+     ],
+     "magnitudeValue": 148.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-21T23:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      7.09,
+      54.9
+     ],
+     "magnitudeValue": 101.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-22T05:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      6.29,
+      55.3
+     ],
+     "magnitudeValue": 144.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-22T11:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      5.49,
+      55.7
+     ],
+     "magnitudeValue": 150.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-22T17:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      4.69,
+      56.1
+     ],
+     "magnitudeValue": 55.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-22T23:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      3.89,
+      56.5
+     ],
+     "magnitudeValue": 137.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0034",
+   "title": "Fake Wildfires 34",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-28T05:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -145.33,
+      -24.92
+     ],
+     "magnitudeValue": 39785.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0035",
+   "title": "Fake Earthquakes 35",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "earthquakes",
+     "title": "Earthquakes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "USGS_EHP",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-03T17:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      105.12,
+      3.29
+     ],
+     "magnitudeValue": 5.9,
+     "magnitudeUnit": "M"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0036",
+   "title": "Fake Wildfires 36",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-22T10:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      166.56,
+      49.06
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0037",
+   "title": "Fake Severe Storms 37",
+   "description": null,
+   "link": "",
+   "closed": "2026-11-11T09:00:00Z",
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-31T09:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -48.75,
+      -43.48
+     ],
+     "magnitudeValue": 32.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-31T15:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -49.55,
+      -43.08
+     ],
+     "magnitudeValue": 73.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-31T21:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -50.35,
+      -42.68
+     ],
+     "magnitudeValue": 100.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-01T03:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -51.15,
+      -42.28
+     ],
+     "magnitudeValue": 88.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-01T09:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -51.95,
+      -41.88
+     ],
+     "magnitudeValue": 86.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-01T15:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -52.75,
+      -41.48
+     ],
+     "magnitudeValue": 120.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0038",
+   "title": "Fake Severe Storms 38",
+   "description": null,
+   "link": "",
+   "closed": "2026-11-20T23:00:00Z",
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-15T23:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      156.66,
+      -40.89
+     ],
+     "magnitudeValue": 59.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-16T05:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      155.86,
+      -40.49
+     ],
+     "magnitudeValue": 142.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-16T11:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      155.06,
+      -40.09
+     ],
+     "magnitudeValue": 43.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-16T17:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      154.26,
+      -39.69
+     ],
+     "magnitudeValue": 40.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-16T23:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      153.46,
+      -39.29
+     ],
+     "magnitudeValue": 63.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-17T05:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      152.66,
+      -38.89
+     ],
+     "magnitudeValue": 64.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-17T11:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      151.86,
+      -38.49
+     ],
+     "magnitudeValue": 35.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-17T17:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      151.06,
+      -38.09
+     ],
+     "magnitudeValue": 145.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-17T23:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      150.26,
+      -37.69
+     ],
+     "magnitudeValue": 129.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-18T05:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      149.46,
+      -37.29
+     ],
+     "magnitudeValue": 53.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0039",
+   "title": "Fake Floods 39",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "floods",
+     "title": "Floods"
+    }
+   ],
+   "sources": [
+    {
+     "id": "GDACS",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-20T03:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -119.21,
+      59.9
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0040",
+   "title": "Fake Sea and Lake Ice 40",
+   "description": null,
+   "link": "",
+   "closed": "2026-12-02T07:00:00Z",
+   "categories": [
+    {
+     "id": "seaLakeIce",
+     "title": "Sea and Lake Ice"
+    }
+   ],
+   "sources": [
+    {
+     "id": "BYU_ICE",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-12T07:00:00Z",
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -150.44098577007827,
+        31.025696418568515
+       ],
+       [
+        -149.44098577007827,
+        31.025696418568515
+       ],
+       [
+        -149.44098577007827,
+        32.025696418568515
+       ],
+       [
+        -150.44098577007827,
+        32.025696418568515
+       ],
+       [
+        -150.44098577007827,
+        31.025696418568515
+       ]
+      ]
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0041",
+   "title": "Fake Wildfires 41",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2027-01-22T16:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -139.89,
+      -22.43
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    },
+    {
+     "date": "2026-12-21T01:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -140.69,
+      -22.03
+     ],
+     "magnitudeValue": 16048.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-12-21T07:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -141.49,
+      -21.63
+     ],
+     "magnitudeValue": 44553.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0042",
+   "title": "Fake Severe Storms 42",
+   "description": null,
+   "link": "",
+   "closed": "2026-11-28T20:00:00Z",
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-18T20:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      104.54,
+      2.63
+     ],
+     "magnitudeValue": 63.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-19T02:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      103.74,
+      3.03
+     ],
+     "magnitudeValue": 36.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-19T08:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      102.94,
+      3.43
+     ],
+     "magnitudeValue": 53.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-19T14:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      102.14,
+      3.83
+     ],
+     "magnitudeValue": 55.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-19T20:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      101.34,
+      4.23
+     ],
+     "magnitudeValue": 149.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0043",
+   "title": "Fake Severe Storms 43",
+   "description": null,
+   "link": "",
+   "closed": "2026-12-14T06:00:00Z",
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-27T06:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -18.47,
+      29.02
+     ],
+     "magnitudeValue": 74.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-27T12:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -19.27,
+      29.42
+     ],
+     "magnitudeValue": 132.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-27T18:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -20.07,
+      29.82
+     ],
+     "magnitudeValue": 32.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-28T00:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -20.87,
+      30.22
+     ],
+     "magnitudeValue": 62.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-28T06:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -21.67,
+      30.62
+     ],
+     "magnitudeValue": 34.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-28T12:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -22.47,
+      31.02
+     ],
+     "magnitudeValue": 31.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0044",
+   "title": "Fake Volcanoes 44",
+   "description": null,
+   "link": "",
+   "closed": "2026-12-12T23:00:00Z",
+   "categories": [
+    {
+     "id": "volcanoes",
+     "title": "Volcanoes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "SIVolcano",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-28T23:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -8.58,
+      61.83
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0045",
+   "title": "Fake Sea and Lake Ice 45",
+   "description": null,
+   "link": "",
+   "closed": "2026-10-23T03:00:00Z",
+   "categories": [
+    {
+     "id": "seaLakeIce",
+     "title": "Sea and Lake Ice"
+    }
+   ],
+   "sources": [
+    {
+     "id": "BYU_ICE",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-15T03:00:00Z",
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        159.90621531213242,
+        -16.527118750157086
+       ],
+       [
+        160.90621531213242,
+        -16.527118750157086
+       ],
+       [
+        160.90621531213242,
+        -15.527118750157086
+       ],
+       [
+        159.90621531213242,
+        -15.527118750157086
+       ],
+       [
+        159.90621531213242,
+        -16.527118750157086
+       ]
+      ]
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0046",
+   "title": "Fake Severe Storms 46",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-03T11:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -32.4,
+      -11.56
+     ],
+     "magnitudeValue": 137.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-03T17:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -33.2,
+      -11.16
+     ],
+     "magnitudeValue": 46.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-03T23:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -34.0,
+      -10.76
+     ],
+     "magnitudeValue": 31.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-04T05:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -34.8,
+      -10.36
+     ],
+     "magnitudeValue": 39.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0047",
+   "title": "Fake Dust and Haze 47",
+   "description": null,
+   "link": "",
+   "closed": "2026-11-15T10:00:00Z",
+   "categories": [
+    {
+     "id": "dustHaze",
+     "title": "Dust and Haze"
+    }
+   ],
+   "sources": [
+    {
+     "id": "EO",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-29T10:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -151.16,
+      28.15
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0048",
+   "title": "Fake Sea and Lake Ice 48",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "seaLakeIce",
+     "title": "Sea and Lake Ice"
+    }
+   ],
+   "sources": [
+    {
+     "id": "BYU_ICE",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-16T20:00:00Z",
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -87.64760244255457,
+        -18.36768842745807
+       ],
+       [
+        -86.64760244255457,
+        -18.36768842745807
+       ],
+       [
+        -86.64760244255457,
+        -17.36768842745807
+       ],
+       [
+        -87.64760244255457,
+        -17.36768842745807
+       ],
+       [
+        -87.64760244255457,
+        -18.36768842745807
+       ]
+      ]
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0049",
+   "title": "Fake Wildfires 49",
+   "description": null,
+   "link": "",
+   "closed": "2026-11-02T15:00:00Z",
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-27T15:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      133.9,
+      13.13
+     ],
+     "magnitudeValue": 40673.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0050",
+   "title": "Fake Wildfires 50",
+   "description": null,
+   "link": "",
+   "closed": "2026-11-08T13:00:00Z",
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-05T13:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -8.62,
+      7.85
+     ],
+     "magnitudeValue": 748.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0051",
+   "title": "Fake Wildfires 51",
+   "description": null,
+   "link": "",
+   "closed": "2026-10-29T14:00:00Z",
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-09T14:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -36.05,
+      -17.54
+     ],
+     "magnitudeValue": 76853.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-10-09T20:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -36.85,
+      -17.14
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    },
+    {
+     "date": "2026-10-10T02:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -37.65,
+      -16.74
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0052",
+   "title": "Fake Severe Storms 52",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-12T00:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -119.18,
+      35.52
+     ],
+     "magnitudeValue": 48.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-12T06:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -119.98,
+      35.92
+     ],
+     "magnitudeValue": 35.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-12T12:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -120.78,
+      36.32
+     ],
+     "magnitudeValue": 135.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-12T18:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -121.58,
+      36.72
+     ],
+     "magnitudeValue": 136.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-13T00:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -122.38,
+      37.12
+     ],
+     "magnitudeValue": 121.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-13T06:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -123.18,
+      37.52
+     ],
+     "magnitudeValue": 144.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-13T12:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -123.98,
+      37.92
+     ],
+     "magnitudeValue": 95.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-13T18:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -124.78,
+      38.32
+     ],
+     "magnitudeValue": 110.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-14T00:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -125.58,
+      38.72
+     ],
+     "magnitudeValue": 84.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0053",
+   "title": "Fake Floods 53",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "floods",
+     "title": "Floods"
+    }
+   ],
+   "sources": [
+    {
+     "id": "GDACS",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-05T23:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      85.97,
+      16.06
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0054",
+   "title": "Fake Wildfires 54",
+   "description": null,
+   "link": "",
+   "closed": "2026-10-21T17:00:00Z",
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-09T17:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      62.18,
+      31.67
+     ],
+     "magnitudeValue": 5586.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0055",
+   "title": "Fake Landslides 55",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "landslides",
+     "title": "Landslides"
+    }
+   ],
+   "sources": [
+    {
+     "id": "NASA_DISP",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-05T01:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      19.9,
+      23.47
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0056",
+   "title": "Fake Sea and Lake Ice 56",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "seaLakeIce",
+     "title": "Sea and Lake Ice"
+    }
+   ],
+   "sources": [
+    {
+     "id": "BYU_ICE",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-22T07:00:00Z",
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        124.93061480894823,
+        12.07130525669889
+       ],
+       [
+        125.93061480894823,
+        12.07130525669889
+       ],
+       [
+        125.93061480894823,
+        13.07130525669889
+       ],
+       [
+        124.93061480894823,
+        13.07130525669889
+       ],
+       [
+        124.93061480894823,
+        12.07130525669889
+       ]
+      ]
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0057",
+   "title": "Fake Sea and Lake Ice 57",
+   "description": null,
+   "link": "",
+   "closed": "2026-12-22T00:00:00Z",
+   "categories": [
+    {
+     "id": "seaLakeIce",
+     "title": "Sea and Lake Ice"
+    }
+   ],
+   "sources": [
+    {
+     "id": "BYU_ICE",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-15T00:00:00Z",
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -84.25419930268538,
+        -45.69375000322832
+       ],
+       [
+        -83.25419930268538,
+        -45.69375000322832
+       ],
+       [
+        -83.25419930268538,
+        -44.69375000322832
+       ],
+       [
+        -84.25419930268538,
+        -44.69375000322832
+       ],
+       [
+        -84.25419930268538,
+        -45.69375000322832
+       ]
+      ]
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0058",
+   "title": "Fake Wildfires 58",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-01T01:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -2.06,
+      -7.18
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    },
+    {
+     "date": "2026-10-01T07:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -2.86,
+      -6.78
+     ],
+     "magnitudeValue": 6227.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0059",
+   "title": "Fake Volcanoes 59",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "volcanoes",
+     "title": "Volcanoes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "SIVolcano",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-13T20:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -119.88,
+      -23.26
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0060",
+   "title": "Fake Wildfires 60",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-12T11:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -165.76,
+      -47.42
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    },
+    {
+     "date": "2026-10-12T17:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -166.56,
+      -47.02
+     ],
+     "magnitudeValue": 28633.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0061",
+   "title": "Fake Wildfires 61",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-18T06:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -12.01,
+      3.29
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0062",
+   "title": "Fake Wildfires 62",
+   "description": null,
+   "link": "",
+   "closed": "2026-12-16T00:00:00Z",
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-13T00:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -164.05,
+      2.37
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    },
+    {
+     "date": "2026-12-13T06:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -164.85,
+      2.77
+     ],
+     "magnitudeValue": 35313.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-12-13T12:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -165.65,
+      3.17
+     ],
+     "magnitudeValue": 27718.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0063",
+   "title": "Fake Wildfires 63",
+   "description": null,
+   "link": "",
+   "closed": "2026-11-02T07:00:00Z",
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-17T07:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      127.81,
+      12.21
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0064",
+   "title": "Fake Severe Storms 64",
+   "description": null,
+   "link": "",
+   "closed": "2026-12-14T15:00:00Z",
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-03T15:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      152.99,
+      30.2
+     ],
+     "magnitudeValue": 68.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-03T21:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      152.19,
+      30.6
+     ],
+     "magnitudeValue": 123.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-04T03:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      151.39,
+      31.0
+     ],
+     "magnitudeValue": 48.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-04T09:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      150.59,
+      31.4
+     ],
+     "magnitudeValue": 83.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-04T15:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      149.79,
+      31.8
+     ],
+     "magnitudeValue": 74.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-04T21:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      148.99,
+      32.2
+     ],
+     "magnitudeValue": 78.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-05T03:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      148.19,
+      32.6
+     ],
+     "magnitudeValue": 70.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0065",
+   "title": "Fake Wildfires 65",
+   "description": null,
+   "link": "",
+   "closed": "2026-11-24T03:00:00Z",
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-10T03:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -129.19,
+      60.8
+     ],
+     "magnitudeValue": 38088.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-11-10T09:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -129.99,
+      61.2
+     ],
+     "magnitudeValue": 8616.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-11-10T15:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -130.79,
+      61.6
+     ],
+     "magnitudeValue": 77324.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0066",
+   "title": "Fake Floods 66",
+   "description": null,
+   "link": "",
+   "closed": "2026-12-22T07:00:00Z",
+   "categories": [
+    {
+     "id": "floods",
+     "title": "Floods"
+    }
+   ],
+   "sources": [
+    {
+     "id": "GDACS",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-17T07:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -135.42,
+      49.33
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0067",
+   "title": "Fake Wildfires 67",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-19T02:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      3.73,
+      -31.27
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    },
+    {
+     "date": "2026-11-19T08:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      2.93,
+      -30.87
+     ],
+     "magnitudeValue": 3902.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0068",
+   "title": "Fake Volcanoes 68",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "volcanoes",
+     "title": "Volcanoes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "SIVolcano",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-13T22:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -100.83,
+      -44.93
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0069",
+   "title": "Fake Severe Storms 69",
+   "description": null,
+   "link": "",
+   "closed": "2026-10-20T11:00:00Z",
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-06T11:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      49.13,
+      -19.22
+     ],
+     "magnitudeValue": 146.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-06T17:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      48.33,
+      -18.82
+     ],
+     "magnitudeValue": 148.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-06T23:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      47.53,
+      -18.42
+     ],
+     "magnitudeValue": 100.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-07T05:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      46.73,
+      -18.02
+     ],
+     "magnitudeValue": 46.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0070",
+   "title": "Fake Severe Storms 70",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-15T07:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      105.41,
+      15.74
+     ],
+     "magnitudeValue": 91.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-15T13:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      104.61,
+      16.14
+     ],
+     "magnitudeValue": 101.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-15T19:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      103.81,
+      16.54
+     ],
+     "magnitudeValue": 115.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-16T01:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      103.01,
+      16.94
+     ],
+     "magnitudeValue": 80.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-16T07:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      102.21,
+      17.34
+     ],
+     "magnitudeValue": 45.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-16T13:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      101.41,
+      17.74
+     ],
+     "magnitudeValue": 51.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0071",
+   "title": "Fake Wildfires 71",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-20T00:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      17.13,
+      1.62
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    },
+    {
+     "date": "2026-10-20T06:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      16.33,
+      2.02
+     ],
+     "magnitudeValue": 18397.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0072",
+   "title": "Fake Wildfires 72",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-01T05:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      19.0,
+      -15.09
+     ],
+     "magnitudeValue": 74760.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-12-01T11:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      18.2,
+      -14.69
+     ],
+     "magnitudeValue": 2732.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0073",
+   "title": "Fake Severe Storms 73",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-31T23:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -98.6,
+      -21.22
+     ],
+     "magnitudeValue": 37.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-01T05:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -99.4,
+      -20.82
+     ],
+     "magnitudeValue": 93.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-01T11:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -100.2,
+      -20.42
+     ],
+     "magnitudeValue": 65.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-01T17:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -101.0,
+      -20.02
+     ],
+     "magnitudeValue": 103.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-01T23:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -101.8,
+      -19.62
+     ],
+     "magnitudeValue": 76.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-02T05:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -102.6,
+      -19.22
+     ],
+     "magnitudeValue": 46.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-02T11:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -103.4,
+      -18.82
+     ],
+     "magnitudeValue": 117.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-02T17:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -104.2,
+      -18.42
+     ],
+     "magnitudeValue": 94.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-02T23:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -105.0,
+      -18.02
+     ],
+     "magnitudeValue": 97.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-03T05:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -105.8,
+      -17.62
+     ],
+     "magnitudeValue": 110.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0074",
+   "title": "Fake Dust and Haze 74",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "dustHaze",
+     "title": "Dust and Haze"
+    }
+   ],
+   "sources": [
+    {
+     "id": "EO",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-12T07:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      134.91,
+      -6.93
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0075",
+   "title": "Fake Severe Storms 75",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-14T15:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -126.74,
+      -1.85
+     ],
+     "magnitudeValue": 144.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-14T21:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -127.54,
+      -1.45
+     ],
+     "magnitudeValue": 132.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-15T03:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -128.34,
+      -1.05
+     ],
+     "magnitudeValue": 90.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-15T09:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -129.14,
+      -0.65
+     ],
+     "magnitudeValue": 105.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-15T15:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -129.94,
+      -0.25
+     ],
+     "magnitudeValue": 92.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-15T21:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -130.74,
+      0.15
+     ],
+     "magnitudeValue": 30.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-16T03:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -131.54,
+      0.55
+     ],
+     "magnitudeValue": 39.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-16T09:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -132.34,
+      0.95
+     ],
+     "magnitudeValue": 80.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-16T15:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -133.14,
+      1.35
+     ],
+     "magnitudeValue": 149.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-16T21:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -133.94,
+      1.75
+     ],
+     "magnitudeValue": 148.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0076",
+   "title": "Fake Severe Storms 76",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-25T01:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -85.52,
+      -41.37
+     ],
+     "magnitudeValue": 49.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-25T07:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -86.32,
+      -40.97
+     ],
+     "magnitudeValue": 96.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-25T13:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -87.12,
+      -40.57
+     ],
+     "magnitudeValue": 117.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-25T19:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -87.92,
+      -40.17
+     ],
+     "magnitudeValue": 43.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-26T01:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -88.72,
+      -39.77
+     ],
+     "magnitudeValue": 150.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0077",
+   "title": "Fake Sea and Lake Ice 77",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "seaLakeIce",
+     "title": "Sea and Lake Ice"
+    }
+   ],
+   "sources": [
+    {
+     "id": "BYU_ICE",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-26T13:00:00Z",
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        126.29194472004525,
+        5.581843895205667
+       ],
+       [
+        127.29194472004525,
+        5.581843895205667
+       ],
+       [
+        127.29194472004525,
+        6.581843895205667
+       ],
+       [
+        126.29194472004525,
+        6.581843895205667
+       ],
+       [
+        126.29194472004525,
+        5.581843895205667
+       ]
+      ]
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0078",
+   "title": "Fake Sea and Lake Ice 78",
+   "description": null,
+   "link": "",
+   "closed": "2026-11-19T11:00:00Z",
+   "categories": [
+    {
+     "id": "seaLakeIce",
+     "title": "Sea and Lake Ice"
+    }
+   ],
+   "sources": [
+    {
+     "id": "BYU_ICE",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-15T11:00:00Z",
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        43.00073016889348,
+        11.031642850759525
+       ],
+       [
+        44.00073016889348,
+        11.031642850759525
+       ],
+       [
+        44.00073016889348,
+        12.031642850759525
+       ],
+       [
+        43.00073016889348,
+        12.031642850759525
+       ],
+       [
+        43.00073016889348,
+        11.031642850759525
+       ]
+      ]
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0079",
+   "title": "Fake Wildfires 79",
+   "description": null,
+   "link": "",
+   "closed": "2026-11-29T23:00:00Z",
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-14T23:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      150.8,
+      -31.04
+     ],
+     "magnitudeValue": 78882.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-11-15T05:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      150.0,
+      -30.64
+     ],
+     "magnitudeValue": 70548.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0080",
+   "title": "Fake Wildfires 80",
+   "description": null,
+   "link": "",
+   "closed": "2026-11-13T19:00:00Z",
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-12T19:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      115.4,
+      -24.71
+     ],
+     "magnitudeValue": 32482.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-11-13T01:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      114.6,
+      -24.31
+     ],
+     "magnitudeValue": 54076.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-11-13T07:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      113.8,
+      -23.91
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0081",
+   "title": "Fake Wildfires 81",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-02T02:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -142.43,
+      -26.52
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    },
+    {
+     "date": "2026-10-02T08:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -143.23,
+      -26.12
+     ],
+     "magnitudeValue": 4569.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0082",
+   "title": "Fake Sea and Lake Ice 82",
+   "description": null,
+   "link": "",
+   "closed": "2026-11-23T18:00:00Z",
+   "categories": [
+    {
+     "id": "seaLakeIce",
+     "title": "Sea and Lake Ice"
+    }
+   ],
+   "sources": [
+    {
+     "id": "BYU_ICE",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-06T18:00:00Z",
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -35.23820916304683,
+        -54.155816811077095
+       ],
+       [
+        -34.23820916304683,
+        -54.155816811077095
+       ],
+       [
+        -34.23820916304683,
+        -53.155816811077095
+       ],
+       [
+        -35.23820916304683,
+        -53.155816811077095
+       ],
+       [
+        -35.23820916304683,
+        -54.155816811077095
+       ]
+      ]
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0083",
+   "title": "Fake Wildfires 83",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-21T09:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -64.02,
+      47.5
+     ],
+     "magnitudeValue": 34836.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0084",
+   "title": "Fake Wildfires 84",
+   "description": null,
+   "link": "",
+   "closed": "2026-10-18T00:00:00Z",
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-05T00:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      114.4,
+      21.85
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0085",
+   "title": "Fake Wildfires 85",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-19T20:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -121.75,
+      -48.52
+     ],
+     "magnitudeValue": 59035.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0086",
+   "title": "Fake Dust and Haze 86",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "dustHaze",
+     "title": "Dust and Haze"
+    }
+   ],
+   "sources": [
+    {
+     "id": "EO",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-09T13:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      146.74,
+      -13.84
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0087",
+   "title": "Fake Floods 87",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "floods",
+     "title": "Floods"
+    }
+   ],
+   "sources": [
+    {
+     "id": "GDACS",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-19T06:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      55.91,
+      -7.67
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0088",
+   "title": "Fake Severe Storms 88",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-10T15:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -143.4,
+      -44.9
+     ],
+     "magnitudeValue": 143.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-10T21:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -144.2,
+      -44.5
+     ],
+     "magnitudeValue": 45.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-11T03:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -145.0,
+      -44.1
+     ],
+     "magnitudeValue": 101.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-11T09:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -145.8,
+      -43.7
+     ],
+     "magnitudeValue": 127.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-11T15:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -146.6,
+      -43.3
+     ],
+     "magnitudeValue": 56.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-11T21:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -147.4,
+      -42.9
+     ],
+     "magnitudeValue": 78.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-12T03:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -148.2,
+      -42.5
+     ],
+     "magnitudeValue": 75.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0089",
+   "title": "Fake Wildfires 89",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-29T13:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -153.25,
+      4.18
+     ],
+     "magnitudeValue": 58603.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-10-29T19:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -154.05,
+      4.58
+     ],
+     "magnitudeValue": 47842.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0090",
+   "title": "Fake Severe Storms 90",
+   "description": null,
+   "link": "",
+   "closed": "2026-10-11T02:00:00Z",
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-04T02:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -85.68,
+      23.18
+     ],
+     "magnitudeValue": 35.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-04T08:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -86.48,
+      23.58
+     ],
+     "magnitudeValue": 78.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-04T14:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -87.28,
+      23.98
+     ],
+     "magnitudeValue": 34.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-04T20:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -88.08,
+      24.38
+     ],
+     "magnitudeValue": 89.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-05T02:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -88.88,
+      24.78
+     ],
+     "magnitudeValue": 38.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-05T08:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -89.68,
+      25.18
+     ],
+     "magnitudeValue": 132.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-10-05T14:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -90.48,
+      25.58
+     ],
+     "magnitudeValue": 147.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0091",
+   "title": "Fake Floods 91",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "floods",
+     "title": "Floods"
+    }
+   ],
+   "sources": [
+    {
+     "id": "GDACS",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-07T05:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      133.15,
+      1.05
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0092",
+   "title": "Fake Sea and Lake Ice 92",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "seaLakeIce",
+     "title": "Sea and Lake Ice"
+    }
+   ],
+   "sources": [
+    {
+     "id": "BYU_ICE",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-18T06:00:00Z",
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -168.71765058238432,
+        39.45654656325294
+       ],
+       [
+        -167.71765058238432,
+        39.45654656325294
+       ],
+       [
+        -167.71765058238432,
+        40.45654656325294
+       ],
+       [
+        -168.71765058238432,
+        40.45654656325294
+       ],
+       [
+        -168.71765058238432,
+        39.45654656325294
+       ]
+      ]
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0093",
+   "title": "Fake Volcanoes 93",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "volcanoes",
+     "title": "Volcanoes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "SIVolcano",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-15T15:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      110.85,
+      -41.59
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0094",
+   "title": "Fake Severe Storms 94",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-04T07:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      140.6,
+      46.85
+     ],
+     "magnitudeValue": 148.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-04T13:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      139.8,
+      47.25
+     ],
+     "magnitudeValue": 93.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-04T19:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      139.0,
+      47.65
+     ],
+     "magnitudeValue": 53.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-05T01:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      138.2,
+      48.05
+     ],
+     "magnitudeValue": 31.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-05T07:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      137.4,
+      48.45
+     ],
+     "magnitudeValue": 132.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0095",
+   "title": "Fake Wildfires 95",
+   "description": null,
+   "link": "",
+   "closed": "2026-12-09T20:00:00Z",
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-03T20:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -89.71,
+      52.66
+     ],
+     "magnitudeValue": 78181.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-12-04T02:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -90.51,
+      53.06
+     ],
+     "magnitudeValue": 25962.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0096",
+   "title": "Fake Wildfires 96",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-14T19:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -158.49,
+      14.07
+     ],
+     "magnitudeValue": 56009.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-12-15T01:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -159.29,
+      14.47
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0097",
+   "title": "Fake Wildfires 97",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-13T09:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -137.22,
+      7.31
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    },
+    {
+     "date": "2026-12-13T15:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -138.02,
+      7.71
+     ],
+     "magnitudeValue": 17523.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-12-13T21:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -138.82,
+      8.11
+     ],
+     "magnitudeValue": 81404.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0098",
+   "title": "Fake Wildfires 98",
+   "description": null,
+   "link": "",
+   "closed": "2026-10-23T18:00:00Z",
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-15T18:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      106.76,
+      6.71
+     ],
+     "magnitudeValue": 34222.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-10-16T00:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      105.96,
+      7.11
+     ],
+     "magnitudeValue": 32531.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0099",
+   "title": "Fake Wildfires 99",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-10T09:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -59.05,
+      -5.49
+     ],
+     "magnitudeValue": 30427.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0100",
+   "title": "Fake Wildfires 100",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-25T14:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -135.21,
+      4.35
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0101",
+   "title": "Fake Wildfires 101",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-16T08:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -129.47,
+      -31.3
+     ],
+     "magnitudeValue": 9945.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-11-16T14:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -130.27,
+      -30.9
+     ],
+     "magnitudeValue": 23399.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-11-16T20:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -131.07,
+      -30.5
+     ],
+     "magnitudeValue": 34171.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0102",
+   "title": "Fake Sea and Lake Ice 102",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "seaLakeIce",
+     "title": "Sea and Lake Ice"
+    }
+   ],
+   "sources": [
+    {
+     "id": "BYU_ICE",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-23T12:00:00Z",
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        46.735479702726025,
+        33.71326280752939
+       ],
+       [
+        47.735479702726025,
+        33.71326280752939
+       ],
+       [
+        47.735479702726025,
+        34.71326280752939
+       ],
+       [
+        46.735479702726025,
+        34.71326280752939
+       ],
+       [
+        46.735479702726025,
+        33.71326280752939
+       ]
+      ]
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0103",
+   "title": "Fake Severe Storms 103",
+   "description": null,
+   "link": "",
+   "closed": "2026-12-17T14:00:00Z",
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-05T14:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -100.65,
+      -23.14
+     ],
+     "magnitudeValue": 123.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-05T20:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -101.45,
+      -22.74
+     ],
+     "magnitudeValue": 113.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-06T02:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -102.25,
+      -22.34
+     ],
+     "magnitudeValue": 146.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-06T08:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -103.05,
+      -21.94
+     ],
+     "magnitudeValue": 56.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-06T14:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -103.85,
+      -21.54
+     ],
+     "magnitudeValue": 134.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-06T20:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -104.65,
+      -21.14
+     ],
+     "magnitudeValue": 31.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-07T02:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -105.45,
+      -20.74
+     ],
+     "magnitudeValue": 134.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-07T08:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -106.25,
+      -20.34
+     ],
+     "magnitudeValue": 71.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0104",
+   "title": "Fake Wildfires 104",
+   "description": null,
+   "link": "",
+   "closed": "2026-12-02T13:00:00Z",
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-14T13:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -100.84,
+      44.41
+     ],
+     "magnitudeValue": 53599.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-11-14T19:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -101.64,
+      44.81
+     ],
+     "magnitudeValue": 51912.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-11-15T01:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -102.44,
+      45.21
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0105",
+   "title": "Fake Wildfires 105",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-03T03:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      106.33,
+      7.38
+     ],
+     "magnitudeValue": 74354.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0106",
+   "title": "Fake Severe Storms 106",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-21T04:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      49.12,
+      -6.16
+     ],
+     "magnitudeValue": 56.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-21T10:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      48.32,
+      -5.76
+     ],
+     "magnitudeValue": 150.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-21T16:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      47.52,
+      -5.36
+     ],
+     "magnitudeValue": 30.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-21T22:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      46.72,
+      -4.96
+     ],
+     "magnitudeValue": 85.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-22T04:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      45.92,
+      -4.56
+     ],
+     "magnitudeValue": 145.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-22T10:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      45.12,
+      -4.16
+     ],
+     "magnitudeValue": 50.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-12-22T16:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      44.32,
+      -3.76
+     ],
+     "magnitudeValue": 84.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0107",
+   "title": "Fake Severe Storms 107",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "severeStorms",
+     "title": "Severe Storms"
+    }
+   ],
+   "sources": [
+    {
+     "id": "JTWC",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-07T01:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      92.84,
+      -38.75
+     ],
+     "magnitudeValue": 100.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-07T07:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      92.04,
+      -38.35
+     ],
+     "magnitudeValue": 48.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-07T13:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      91.24,
+      -37.95
+     ],
+     "magnitudeValue": 112.0,
+     "magnitudeUnit": "kts"
+    },
+    {
+     "date": "2026-11-07T19:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      90.44,
+      -37.55
+     ],
+     "magnitudeValue": 133.0,
+     "magnitudeUnit": "kts"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0108",
+   "title": "Fake Wildfires 108",
+   "description": null,
+   "link": "",
+   "closed": "2026-10-21T04:00:00Z",
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "IRWIN",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-10-05T04:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      80.66,
+      -33.54
+     ],
+     "magnitudeValue": 68409.0,
+     "magnitudeUnit": "acres"
+    },
+    {
+     "date": "2026-10-05T10:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      79.86,
+      -33.14
+     ],
+     "magnitudeValue": 8894.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_0109",
+   "title": "Fake Floods 109",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "floods",
+     "title": "Floods"
+    }
+   ],
+   "sources": [
+    {
+     "id": "GDACS",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-11-28T06:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -126.94,
+      62.88
+     ],
+     "magnitudeValue": null,
+     "magnitudeUnit": null
+    }
+   ]
+  },
+  {
+   "id": "FAKE_9001",
+   "title": "Fake Wildfires 2 Fire",
+   "description": null,
+   "link": "",
+   "closed": null,
+   "categories": [
+    {
+     "id": "wildfires",
+     "title": "Wildfires"
+    }
+   ],
+   "sources": [
+    {
+     "id": "InciWeb",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-06T06:00:00Z",
+     "type": "Point",
+     "coordinates": [
+      -27.44,
+      12.64
+     ],
+     "magnitudeValue": 89491.0,
+     "magnitudeUnit": "acres"
+    }
+   ]
+  },
+  {
+   "id": "FAKE_9002",
+   "title": "Flood in Thailand 9002",
+   "description": null,
+   "link": "",
+   "closed": "2026-12-07T03:00:00Z",
+   "categories": [
+    {
+     "id": "floods",
+     "title": "Floods"
+    }
+   ],
+   "sources": [
+    {
+     "id": "GDACS",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-04T03:00:00Z",
+     "type": "Polygon",
+     "magnitudeValue": null,
+     "magnitudeUnit": null,
+     "coordinates": [
+      [
+       [
+        17.78,
+        97.74
+       ],
+       [
+        17.79,
+        97.75
+       ],
+       [
+        17.8,
+        97.74
+       ],
+       [
+        17.78,
+        97.74
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "FAKE_9003",
+   "title": "Iceberg Z99",
+   "description": null,
+   "link": "",
+   "closed": "2026-12-07T03:00:00Z",
+   "categories": [
+    {
+     "id": "seaLakeIce",
+     "title": "Sea and Lake Ice"
+    }
+   ],
+   "sources": [
+    {
+     "id": "NATICE",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-04T03:00:00Z",
+     "type": "Polygon",
+     "magnitudeValue": 500.0,
+     "magnitudeUnit": "NM^2",
+     "coordinates": [
+      [
+       [
+        -50,
+        -60
+       ],
+       [
+        -49.6,
+        -60
+       ],
+       [
+        -49.6,
+        -59.6
+       ],
+       [
+        -50,
+        -59.6
+       ],
+       [
+        -50,
+        -60
+       ]
+      ]
+     ]
+    },
+    {
+     "date": "2026-12-04T15:00:00Z",
+     "type": "Polygon",
+     "magnitudeValue": 420.0,
+     "magnitudeUnit": "NM^2",
+     "coordinates": [
+      [
+       [
+        -49,
+        -60.5
+       ],
+       [
+        -48.6,
+        -60.5
+       ],
+       [
+        -48.6,
+        -60.1
+       ],
+       [
+        -49,
+        -60.1
+       ],
+       [
+        -49,
+        -60.5
+       ]
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "FAKE_9004",
+   "title": "Krakatau Volcano, Indonesia",
+   "description": null,
+   "link": "",
+   "closed": "2026-12-07T03:00:00Z",
+   "categories": [
+    {
+     "id": "volcanoes",
+     "title": "Volcanoes"
+    }
+   ],
+   "sources": [
+    {
+     "id": "SIVolcano",
+     "url": ""
+    }
+   ],
+   "geometry": [
+    {
+     "date": "2026-12-04T03:00:00Z",
+     "type": "Point",
+     "magnitudeValue": null,
+     "magnitudeUnit": null,
+     "coordinates": [
+      105.42,
+      -6.1
+     ]
+    }
+   ]
+  }
+ ]
+}

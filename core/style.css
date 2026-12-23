@@ -1,0 +1,430 @@
+/* ============================================================
+   สไตล์หลักของแดชบอร์ดน้ำท่วม (ใช้ได้ทั้งโหมดสว่างและมืด)
+   ตัวแปรสี --page --surface --text ฯลฯ ถูกฉีดจาก theme.py ตามโหมดที่เลือก
+   ============================================================ */
+html { font-size: 17px; }
+html, body, [class*="css"], .stApp { font-family: 'IBM Plex Sans Thai', 'Noto Sans Thai', sans-serif; }
+.stApp { background: var(--page); color: var(--text); }
+.block-container { padding-top: .9rem; padding-bottom: 3.5rem; max-width: 1320px; }
+
+h1, h2, h3, h4, p, span, div, label, li, td, th { color: var(--text); }
+h1 { font-size: 34px; font-weight: 700; line-height: 1.35; }
+h2 { font-size: 26px; font-weight: 600; margin-top: 1.6rem; line-height: 1.4; }
+h3 { font-size: 21px; font-weight: 600; line-height: 1.4; }
+h4 { font-size: 18px; font-weight: 600; }
+.stMarkdown p, .stMarkdown li { font-size: 17px; line-height: 1.8; }
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p {
+  font-size: 15px !important; color: var(--muted) !important; line-height: 1.7;
+}
+.stRadio label, .stCheckbox label, .stSelectbox label, .stMultiSelect label, .stSlider label,
+.stTextInput label, .stToggle label { font-size: 16px !important; }
+
+/* ---------- แถบแบรนด์และเครื่องมือ ---------- */
+.st-key-fdtools { border-bottom: 1px solid var(--border); padding-bottom: 10px; margin-bottom: 12px; }
+.fd-brand { display: flex; align-items: center; gap: 14px; }
+.fd-brand .mark {
+  width: 50px; height: 50px; border-radius: 14px; flex: none;
+  background: linear-gradient(135deg, var(--water), var(--deep2));
+  display: inline-flex; align-items: center; justify-content: center; box-shadow: var(--shadow);
+}
+.fd-brand .ttl { font-size: 23px; font-weight: 700; line-height: 1.3; }
+.fd-brand .sub { font-size: 14.5px; color: var(--muted); line-height: 1.5; }
+.fd-chip {
+  display: inline-block; font-size: 13px; padding: 2px 10px; border-radius: 999px;
+  border: 1px solid var(--teal); color: var(--teal); margin-left: 8px; vertical-align: middle;
+}
+
+/* ---------- เมนู 6 กลุ่ม ---------- */
+.st-key-fdnav { margin-bottom: 6px; }
+.st-key-fdnav div[data-testid="stPageLink"] a, .st-key-fdsub div[data-testid="stPageLink"] a {
+  border: 1px solid var(--border); background: var(--surface); text-decoration: none;
+  transition: transform .15s, border-color .15s, background .15s; justify-content: center;
+}
+.st-key-fdnav div[data-testid="stPageLink"] a {
+  min-height: 54px; border-radius: 14px; font-weight: 600; box-shadow: var(--shadow);
+}
+.st-key-fdnav div[data-testid="stPageLink"] a p { font-size: 16.5px; font-weight: 600; margin: 0; }
+.st-key-fdsub div[data-testid="stPageLink"] a { min-height: 42px; border-radius: 999px; padding: 0 10px; }
+.st-key-fdsub div[data-testid="stPageLink"] a p { font-size: 15px; margin: 0; white-space: nowrap; }
+.st-key-fdnav div[data-testid="stPageLink"] a:hover,
+.st-key-fdsub div[data-testid="stPageLink"] a:hover { transform: translateY(-1px); border-color: var(--water); }
+/* ตัวหนังสือในเมนูต้องไม่ถูกตัด: เมนูหลักขึ้นบรรทัดใหม่ได้ เมนูย่อยเป็นปุ่มกว้างตามความยาวข้อความและขึ้นแถวใหม่เมื่อเต็ม */
+.st-key-fdnav div[data-testid="stPageLink"] a p, .st-key-fdsub div[data-testid="stPageLink"] a p {
+  white-space: normal !important; overflow: visible !important; text-overflow: clip !important;
+  text-align: center; line-height: 1.25; word-break: keep-all; overflow-wrap: anywhere;
+}
+.st-key-fdnav div[data-testid="stPageLink"] a { padding: 6px 10px; }
+.st-key-fdsub [data-testid="stHorizontalBlock"] { flex-wrap: wrap !important; gap: 8px !important; }
+.st-key-fdsub [data-testid="stColumn"] { flex: 0 0 auto !important; width: auto !important; min-width: 0 !important; }
+.st-key-fdsub div[data-testid="stPageLink"] a { padding: 6px 16px; white-space: normal; }
+.fd-crumb { font-size: 15px; color: var(--muted); margin: 8px 0 4px; }
+.fd-crumb b { color: var(--text); }
+.fd-crumb .cur { color: var(--water); font-weight: 600; }
+
+/* ---------- แถบหัวหน้า พร้อมคลื่น ---------- */
+.fd-hero {
+  position: relative; overflow: hidden; border-radius: 18px;
+  background: linear-gradient(160deg, var(--deep) 0%, var(--deep2) 100%);
+  padding: 28px 32px 66px; margin-bottom: 16px; box-shadow: var(--shadow);
+}
+.fd-hero .kicker { color: #F8DCC8; font-size: 15px; margin-bottom: 8px; }
+.fd-hero .lead { color: #FFFFFF; font-size: 25px; line-height: 1.7; font-weight: 600; max-width: 980px; }
+.fd-hero .sub { color: #F3D6C2; font-size: 14.5px; margin-top: 10px; }
+.fd-wave { position: absolute; left: 0; bottom: -1px; width: 220%; height: 56px; }
+.fd-wave.back { bottom: 10px; animation: fdslide 16s linear infinite reverse; opacity: .55; }
+.fd-wave.front { animation: fdslide 10s linear infinite; }
+@keyframes fdslide { to { transform: translateX(-50%); } }
+
+/* ---------- การ์ดตัวเลข ---------- */
+.fd-stat {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 16px;
+  border-top: 5px solid var(--accent, var(--water)); padding: 14px 16px 15px;
+  box-shadow: var(--shadow); height: 100%;
+  animation: fdrise .62s cubic-bezier(.2,.8,.25,1) both;
+}
+.fd-stat .lab { font-size: 15px; color: var(--muted); }
+.fd-stat .val { font-size: 36px; font-weight: 700; line-height: 1.2; margin-top: 3px; }
+.fd-stat .unit { font-size: 14px; color: var(--muted); }
+.fd-stat .cmp { font-size: 14px; color: var(--muted); margin-top: 5px; line-height: 1.55; }
+@keyframes fdrise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+
+/* ---------- การ์ดไฮไลต์ ---------- */
+.fd-hl {
+  background: var(--surface); border: 1px solid var(--border);
+  border-left: 6px solid var(--accent, var(--water)); border-radius: 0 14px 14px 0;
+  padding: 14px 18px; height: 100%; box-shadow: var(--shadow);
+  animation: fdrise .62s cubic-bezier(.2,.8,.25,1) both;
+}
+.fd-hl .t { font-size: 14.5px; font-weight: 600; color: var(--accent, var(--water)); }
+.fd-hl .b { font-size: 17px; line-height: 1.7; margin-top: 4px; }
+
+/* ---------- ป้ายข้อมูล ---------- */
+.fd-tag {
+  display: inline-block; font-size: 13px; padding: 2px 10px; border-radius: 8px;
+  border: 1px solid var(--accent, var(--water)); color: var(--accent, var(--water));
+  background: transparent; margin-right: 6px; margin-top: 7px;
+}
+
+/* ---------- กล่องคำถาม/คำตอบเหนือกราฟ ---------- */
+.fd-q { background: var(--surface2); border: 1px solid var(--border); border-radius: 14px; padding: 14px 18px; margin: 8px 0 12px; }
+.fd-q .q { font-size: 15px; color: var(--muted); }
+.fd-q .a { font-size: 19.5px; font-weight: 600; margin-top: 4px; line-height: 1.65; }
+
+/* ---------- บล็อกใต้กราฟ ---------- */
+.fd-ex { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 14px 18px; margin-top: 10px; font-size: 17px; line-height: 1.8; }
+.fd-ex b { color: var(--water); font-weight: 700; }
+.fd-ex .lim { color: var(--muted); font-size: 14.5px; }
+
+/* ---------- แถบบอกว่าหน้านี้ไม่มีตัวกรอง ---------- */
+.fd-note { background: var(--water-soft); border: 1px solid var(--border); border-radius: 12px; padding: 10px 16px; font-size: 15px; margin-bottom: 12px; }
+
+/* ---------- บล็อก ปัญหาที่พบ -> แนวทางแก้ ---------- */
+.fd-find { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 18px 22px; margin: 12px 0; box-shadow: var(--shadow); }
+.fd-find .hd { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.fd-find .no { width: 30px; height: 30px; border-radius: 50%; background: var(--water); color: #FFFFFF; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; flex: none; }
+.fd-find .pb { font-size: 19.5px; font-weight: 700; line-height: 1.5; }
+.fd-find .row { display: grid; grid-template-columns: 170px 1fr; gap: 6px 16px; margin-top: 12px; font-size: 16.5px; line-height: 1.75; }
+.fd-find .k { color: var(--muted); font-size: 15px; padding-top: 2px; }
+.fd-find ul { margin: 0; padding-left: 22px; }
+.fd-find .good { color: var(--teal); font-weight: 600; }
+.fd-find .down { color: var(--water); font-weight: 600; }
+
+/* ---------- ตาราง HTML ของเรา (สีตามโหมดได้) ---------- */
+.fd-tbl-wrap { overflow: auto; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+.fd-tbl { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 15px; }
+.fd-tbl th { position: sticky; top: 0; z-index: 1; background: var(--surface2); text-align: left; padding: 10px 14px; font-weight: 600; border-bottom: 1px solid var(--border); white-space: nowrap; }
+.fd-tbl td { padding: 9px 14px; border-bottom: 1px solid var(--border); line-height: 1.55; vertical-align: top; }
+.fd-tbl tr:nth-child(even) td { background: var(--zebra); }
+.fd-tbl td.n, .fd-tbl th.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fd-ok { color: var(--teal); font-weight: 600; }
+.fd-bad { color: var(--danger); font-weight: 600; }
+.fd-mu { color: var(--muted); }
+.fd-warn { color: var(--amber); font-weight: 600; }
+
+/* ---------- สูตรและต้นไม้ตัวชี้วัด ---------- */
+.fd-formula { background: var(--surface2); border: 1px solid var(--border); border-radius: 14px; padding: 16px 22px; font-size: 19px; line-height: 2.1; text-align: center; }
+.fd-formula .op { color: var(--water); font-weight: 700; padding: 0 10px; }
+.fd-formula .sub { display: block; font-size: 14.5px; color: var(--muted); line-height: 1.5; }
+.fd-formula .term { display: inline-block; vertical-align: top; padding: 0 6px; }
+.fd-tree { display: grid; gap: 14px; }
+.fd-tree .lv { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.fd-tree .nd { background: var(--surface); border: 1px solid var(--border); border-top: 5px solid var(--accent, var(--water)); border-radius: 14px; padding: 12px 18px; min-width: 210px; text-align: center; box-shadow: var(--shadow); }
+.fd-tree .nd .l { font-size: 15px; color: var(--muted); }
+.fd-tree .nd .v { font-size: 27px; font-weight: 700; line-height: 1.3; }
+.fd-tree .nd .u { font-size: 13.5px; color: var(--muted); }
+.fd-tree .ar { text-align: center; color: var(--muted); font-size: 22px; line-height: 1; }
+
+/* ---------- วิดเจ็ตของ Streamlit ---------- */
+.stButton button, .stDownloadButton button {
+  border: 1px solid var(--border); border-radius: 12px; background: var(--surface);
+  color: var(--text); font-size: 15.5px; min-height: 44px;
+}
+.stButton button:hover, .stDownloadButton button:hover { border-color: var(--water); color: var(--water); }
+div[data-testid="stDataFrame"] { border: 1px solid var(--border); border-radius: 12px; }
+button[data-baseweb="tab"] p { font-size: 16.5px; font-weight: 600; }
+details[data-testid="stExpander"] summary p { font-size: 16.5px; font-weight: 600; }
+
+@media (prefers-reduced-motion: reduce) {
+  .fd-wave, .fd-stat, .fd-hl { animation: none !important; }
+}
+
+/* ---------- ปุ่มสลับโหมดสี (segmented control ของ Streamlit 1.66) ---------- */
+button[data-variant="segmented_control"] {
+  background: var(--surface) !important; color: var(--text) !important;
+  border: 1px solid var(--border) !important; min-height: 44px;
+}
+button[data-variant="segmented_control"] p, button[data-variant="segmented_control"] div,
+button[data-variant="segmented_control"] span { color: inherit !important; font-size: 16px; font-weight: 600; }
+button[data-variant="segmented_control"][aria-checked="true"] {
+  background: var(--water) !important; color: var(--on-water) !important; border-color: var(--water) !important;
+}
+
+/* ---------- ไอคอน และตัวหนังสือที่ Streamlit ลดความทึบไว้ ---------- */
+[data-testid="stIconMaterial"] { color: inherit !important; }
+.st-key-fdnav div[data-testid="stPageLink"] a, .st-key-fdsub div[data-testid="stPageLink"] a { color: var(--text); }
+[data-testid="stCaptionContainer"], [data-testid="stWidgetLabel"], [data-testid="stWidgetLabel"] p { opacity: 1 !important; }
+
+/* ============================================================
+   ตกแต่งธีมน้ำท่วม + แอนิเมชัน (รอบ 3)
+   ทุกแอนิเมชันปิดเองเมื่อผู้ใช้ตั้งค่า "ลดการเคลื่อนไหว" ในเครื่อง
+   ============================================================ */
+/* พื้นหลังหน้า: คลื่นจาง ๆ ติดขอบล่างจอ */
+.stApp::after {
+  content: ""; position: fixed; left: 0; right: 0; bottom: 0; height: 90px; pointer-events: none; z-index: 0;
+  background: radial-gradient(120% 90px at 50% 100%, var(--water-soft) 0%, transparent 70%);
+  opacity: .55;
+}
+
+/* แถบหัว: ฝนตก + ฟองน้ำลอย + แสงสะท้อนผิวน้ำ */
+.fd-hero::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,.10) 45%, transparent 60%);
+  background-size: 250% 100%; animation: fdshine 7s ease-in-out infinite;
+}
+@keyframes fdshine { 0% { background-position: 120% 0; } 100% { background-position: -120% 0; } }
+.fd-rain { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.fd-rain i {
+  position: absolute; top: -30px; width: 2px; height: 22px; border-radius: 2px;
+  background: linear-gradient(to bottom, rgba(255,255,255,0), rgba(190,225,250,.75));
+  animation: fdrain linear infinite;
+}
+@keyframes fdrain { to { transform: translateY(260px); opacity: 0; } }
+.fd-bub {
+  position: absolute; bottom: 18px; border-radius: 50%; pointer-events: none;
+  border: 1.5px solid rgba(220,240,255,.55); background: rgba(255,255,255,.06);
+  animation: fdbub ease-in infinite;
+}
+@keyframes fdbub { 0% { transform: translateY(0) scale(.6); opacity: 0; } 15% { opacity: .9; } 100% { transform: translateY(-150px) scale(1.1); opacity: 0; } }
+.fd-hero .kicker::before { content: "🌍 "; }
+.fd-hero .lead { animation: fdrise .7s .05s cubic-bezier(.2,.8,.25,1) both; position: relative; z-index: 1; }
+.fd-hero .kicker, .fd-hero .sub { position: relative; z-index: 1; }
+
+/* หัวข้อใหญ่: หยดน้ำหน้า + เส้นระดับน้ำที่ไหลยาวออก */
+.stMarkdown h2 { position: relative; padding-left: 26px; }
+.stMarkdown h2::before {
+  content: ""; position: absolute; left: 2px; top: .62em; width: 14px; height: 14px;
+  background: var(--water); border-radius: 0 50% 50% 50%; transform: rotate(45deg);
+}
+.stMarkdown h2::after {
+  content: ""; display: block; height: 3px; width: 120px; margin-top: 6px; border-radius: 3px;
+  background: linear-gradient(90deg, var(--water), var(--teal), transparent);
+  animation: fdgrow .9s cubic-bezier(.2,.8,.25,1) both;
+}
+@keyframes fdgrow { from { width: 0; } to { width: 120px; } }
+
+/* การ์ดตัวเลข: ขึ้นทีละใบ + ยกขึ้นเมื่อชี้ + แถบน้ำด้านล่าง */
+[data-testid="stColumn"]:nth-child(2) .fd-stat, [data-testid="stColumn"]:nth-child(2) .fd-hl { animation-delay: .08s; }
+[data-testid="stColumn"]:nth-child(3) .fd-stat, [data-testid="stColumn"]:nth-child(3) .fd-hl { animation-delay: .16s; }
+[data-testid="stColumn"]:nth-child(4) .fd-stat, [data-testid="stColumn"]:nth-child(4) .fd-hl { animation-delay: .24s; }
+[data-testid="stColumn"]:nth-child(5) .fd-stat, [data-testid="stColumn"]:nth-child(5) .fd-hl { animation-delay: .32s; }
+.fd-stat { position: relative; overflow: hidden; transition: transform .2s, box-shadow .2s; }
+.fd-stat:hover, .fd-hl:hover, .fd-find:hover { transform: translateY(-3px); }
+.fd-hl, .fd-find { transition: transform .2s; }
+.fd-stat::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; opacity: .22;
+  background: repeating-linear-gradient(90deg, var(--accent, var(--water)) 0 14px, transparent 14px 22px);
+  background-size: 44px 6px; animation: fdflow 2.4s linear infinite;
+}
+@keyframes fdflow { to { background-position: 44px 0; } }
+.fd-stat .val { animation: fdpop .7s .15s cubic-bezier(.2,.9,.3,1.25) both; display: inline-block; }
+@keyframes fdpop { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: none; } }
+
+/* กราฟ ตาราง กล่องอธิบาย ค่อย ๆ โผล่ */
+[data-testid="stPlotlyChart"], .fd-tbl-wrap, .fd-ex, .fd-q, .fd-find, .fd-formula, .fd-tree {
+  animation: fdrise .6s cubic-bezier(.2,.8,.25,1) both;
+}
+.fd-q { border-left: 5px solid var(--water); }
+
+/* ป้ายข้อมูลถึง/เวอร์ชัน ใต้แถบแบรนด์ */
+.fd-ver { display: inline-flex; gap: 8px; flex-wrap: wrap; align-items: center; font-size: 13.5px; color: var(--muted); margin: 2px 0 4px; }
+.fd-ver span { border: 1px solid var(--border); border-radius: 999px; padding: 1px 10px; background: var(--surface); }
+.fd-ver .live { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--teal); margin-right: 5px; animation: fdpulse 1.8s ease-in-out infinite; }
+@keyframes fdpulse { 0%, 100% { box-shadow: 0 0 0 0 var(--teal); } 50% { box-shadow: 0 0 0 5px transparent; } }
+
+/* ท้ายหน้า: เวลาโหลด + ที่มา */
+.fd-foot { margin-top: 34px; border-top: 1px solid var(--border); padding-top: 12px; font-size: 14px; color: var(--muted); display: flex; gap: 18px; flex-wrap: wrap; }
+.fd-foot b { color: var(--text); }
+
+/* การ์ดขั้นตอน/การ์ดลิงก์ ที่หน้าต่าง ๆ ใช้ได้ */
+.fd-step { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 16px 18px; box-shadow: var(--shadow); height: 100%; animation: fdrise .6s both; }
+.fd-step .n { width: 34px; height: 34px; border-radius: 50%; background: var(--water); color: var(--on-water); display: inline-flex; align-items: center; justify-content: center; font-weight: 700; }
+.fd-step .t { font-weight: 700; font-size: 17.5px; margin-top: 8px; }
+.fd-step .d { color: var(--muted); font-size: 15px; line-height: 1.7; margin-top: 4px; }
+
+/* หน้าเข้าสู่ระบบ */
+.fd-login-hero { background: linear-gradient(160deg, var(--deep) 0%, var(--deep2) 100%); border-radius: 22px; padding: 34px 34px 80px; position: relative; overflow: hidden; box-shadow: var(--shadow); min-height: 520px; }
+.fd-login-hero h1, .fd-login-hero p, .fd-login-hero div, .fd-login-hero span { color: #FFFFFF; }
+.fd-login-hero .big { font-size: 40px; font-weight: 700; line-height: 1.3; margin: 10px 0 8px; position: relative; z-index: 1; }
+.fd-login-hero .s { color: #F3D6C2; font-size: 16px; line-height: 1.8; position: relative; z-index: 1; }
+.fd-login-kpi { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 22px; position: relative; z-index: 1; }
+.fd-login-kpi div.k { background: rgba(255,255,255,.10); border: 1px solid rgba(255,255,255,.22); border-radius: 14px; padding: 12px 14px; animation: fdrise .6s both; }
+.fd-login-kpi .k .l { font-size: 14px; color: #F3D6C2; }
+.fd-login-kpi .k .v { font-size: 28px; font-weight: 700; }
+.fd-demo { border: 1.5px dashed var(--amber); background: var(--surface2); border-radius: 14px; padding: 12px 16px; font-size: 15px; line-height: 1.9; }
+.fd-demo code { font-size: 15px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .fd-hero::before, .fd-rain i, .fd-bub, .fd-stat::after, .fd-stat .val, .stMarkdown h2::after,
+  [data-testid="stPlotlyChart"], .fd-tbl-wrap, .fd-ex, .fd-q, .fd-find, .fd-step, .fd-ver .live,
+  .fd-hero .lead, .fd-login-kpi div.k { animation: none !important; }
+}
+
+/* ชิปจังหวัดที่เลือกในตัวกรอง: ตัวอักษรต้องตัดกับพื้นสีน้ำ (ผ่าน 4.5:1 ทั้งสองโหมด) */
+[data-baseweb="tag"] { background: var(--water) !important; }
+[data-baseweb="tag"] span, [data-baseweb="tag"] svg { color: var(--on-water) !important; fill: var(--on-water) !important; }
+/* Streamlit 1.66 ใช้ [data-tag] สำหรับชิปที่เลือก */
+[data-testid="stMultiSelectTagsContainer"] [data-tag] { background: var(--water) !important; }
+[data-testid="stMultiSelectTagsContainer"] [data-tag] *, [data-testid="stMultiSelectTagsContainer"] [data-tag] {
+  color: var(--on-water) !important;
+}
+/* เลขข้อในบล็อกข้อค้นพบ */
+.fd-find .no, .fd-find .no * { color: var(--on-water) !important; }
+/* ลิงก์ในเนื้อหา */
+.stMarkdown a, .stMarkdown a * { color: var(--water) !important; }
+/* หัวกล่องกดขยาย: พื้นตามธีม ทั้งตอนชี้และตอนเปิด */
+details[data-testid="stExpander"] summary, details[data-testid="stExpander"] summary:hover,
+details[data-testid="stExpander"][open] summary { background: var(--surface) !important; color: var(--text) !important; }
+details[data-testid="stExpander"] { background: var(--surface); border-color: var(--border) !important; }
+.stExpander summary, .stExpander summary:hover, .stExpander details[open] > summary { background: var(--surface) !important; color: var(--text) !important; }
+.stExpander summary *, .stExpander summary:hover * { color: var(--text) !important; }
+.stExpander details { background: var(--surface); border-color: var(--border) !important; }
+
+/* ---------- แผนผังต้นไม้แนวนอน ---------- */
+.ht-wrap { overflow-x: auto; padding: 14px 6px 18px; background: var(--surface2); border: 1px solid var(--border); border-radius: 18px; animation: fdrise .6s both; }
+.ht { display: flex; align-items: center; }
+.ht-kids { display: flex; flex-direction: column; position: relative; margin-left: 34px; }
+.ht-kids::before { content: ""; position: absolute; left: -34px; top: 50%; width: 34px; border-top: 1.5px solid var(--muted); opacity: .6; }
+.ht-kid { position: relative; padding: 6px 0 6px 26px; }
+.ht-kid::before { content: ""; position: absolute; left: 0; top: 50%; width: 26px; border-top: 1.5px solid var(--muted); opacity: .6; }
+.ht-kid::after { content: ""; position: absolute; left: 0; top: 0; bottom: 0; border-left: 1.5px solid var(--muted); opacity: .6; }
+.ht-kid:first-child::after { top: 50%; }
+.ht-kid:last-child::after { bottom: 50%; }
+.ht-kid:only-child::after { display: none; }
+.ht-card { min-width: 230px; max-width: 290px; background: var(--surface); border: 1.5px solid var(--accent, var(--water)); border-radius: 14px; padding: 10px 16px; box-shadow: var(--shadow); transition: transform .2s; animation: fdrise .55s both; }
+.ht-card:hover { transform: translateY(-2px); }
+.ht-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.ht-lab { font-weight: 700; font-size: 16px; line-height: 1.45; }
+.ht-dot { width: 11px; height: 11px; border-radius: 50%; background: var(--accent, var(--water)); flex: none; }
+.ht-val { color: var(--muted); font-size: 15.5px; margin-top: 2px; font-variant-numeric: tabular-nums; }
+.ht-sub { color: var(--muted); font-size: 13.5px; line-height: 1.5; margin-top: 2px; }
+.ht-legend { display: flex; gap: 18px; flex-wrap: wrap; font-size: 14px; color: var(--muted); margin: 0 0 10px 6px; }
+.ht-legend span { color: var(--muted); }
+.ht-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; }
+@media (prefers-reduced-motion: reduce) { .ht-wrap, .ht-card { animation: none !important; } }
+
+/* ---------- ปุ่มที่มาของตัวเลข ---------- */
+.fd-src-t { font-size: 14px; color: var(--muted); margin: 6px 0 2px; }
+[class*="st-key-fdsrc_"] div[data-testid="stPageLink"] a {
+  border: 1px dashed var(--water); border-radius: 999px; background: var(--surface); min-height: 38px;
+  justify-content: center; transition: background .15s, transform .15s;
+}
+[class*="st-key-fdsrc_"] div[data-testid="stPageLink"] a p { font-size: 14.5px; color: var(--water) !important; margin: 0; font-weight: 600; }
+[class*="st-key-fdsrc_"] div[data-testid="stPageLink"] a:hover { background: var(--water-soft); transform: translateY(-1px); }
+
+/* ---------- หัวหน้า: คำถามของหน้านี้ + คำตอบสั้น + 3 การ์ด ---------- */
+.fd-brief { display: grid; grid-template-columns: 1fr 1.25fr; gap: 0; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 18px; padding: 22px 26px; box-shadow: var(--shadow); margin: 6px 0 14px; animation: fdrise .6s both; }
+.fd-brief .bq { padding-right: 24px; border-right: 1px solid var(--border); }
+.fd-brief .ba { padding-left: 24px; }
+.fd-brief .k { color: var(--teal); font-size: 14.5px; font-weight: 600; margin-bottom: 6px; }
+.fd-brief .q { font-size: 21px; font-weight: 700; line-height: 1.6; }
+.fd-brief .a { font-size: 19px; font-weight: 600; line-height: 1.7; }
+.fd-pill { display: inline-block; border: 1px solid var(--accent); color: var(--accent) !important; border-radius: 999px; padding: 0 10px; font-size: 13.5px; margin-left: 6px; background: var(--surface2); }
+[class*="st-key-fdbc_"] { background: var(--surface); border: 1.5px solid var(--border); border-radius: 18px; padding: 18px 20px 16px; box-shadow: var(--shadow); height: 100%; animation: fdrise .6s both; transition: transform .2s; }
+[class*="st-key-fdbc_"]:hover { transform: translateY(-3px); }
+[class*="st-key-fdbc_ต้องระวัง"] { border-color: var(--danger); }
+.fd-bcard .fd-pill2 { display: inline-block; font-size: 14px; font-weight: 700; padding: 1px 12px; border-radius: 999px; color: var(--accent) !important; background: var(--surface2); border: 1px solid var(--accent); }
+.fd-bcard .t { font-size: 19px; font-weight: 700; margin-top: 12px; line-height: 1.5; }
+.fd-bcard .d { color: var(--muted); font-size: 15.5px; line-height: 1.7; margin-top: 6px; }
+[class*="st-key-fdbc_"] div[data-testid="stPageLink"] a { border: 1px solid var(--border); border-radius: 12px; display: inline-flex; padding: 4px 16px; background: var(--surface); margin-top: 6px; }
+[class*="st-key-fdbc_"] div[data-testid="stPageLink"] a p { font-weight: 600; margin: 0; }
+@media (max-width: 760px) { .fd-brief { grid-template-columns: 1fr; } .fd-brief .bq { border-right: 0; border-bottom: 1px solid var(--border); padding: 0 0 14px; } .fd-brief .ba { padding: 14px 0 0; } }
+
+/* ---------- จอเล็ก (มือถือ): เมนู 6 กลุ่มเหลือ 2 คอลัมน์ หน้าย่อยเลื่อนแนวนอน ไม่ดันเนื้อหาลงไปไกล ---------- */
+@media (max-width: 640px) {
+  .st-key-fdnav [data-testid="stHorizontalBlock"] { flex-wrap: wrap !important; gap: 8px !important; }
+  .st-key-fdnav [data-testid="stColumn"] { width: calc(50% - 4px) !important; flex: 0 0 calc(50% - 4px) !important; min-width: 0 !important; }
+  .st-key-fdnav div[data-testid="stPageLink"] a { min-height: 44px; }
+  .st-key-fdnav div[data-testid="stPageLink"] a p { font-size: 14.5px; }
+  .st-key-fdsub [data-testid="stHorizontalBlock"] { flex-wrap: nowrap !important; overflow-x: auto; gap: 6px !important; padding-bottom: 4px; }
+  .st-key-fdsub [data-testid="stColumn"] { flex: 0 0 auto !important; width: auto !important; min-width: 0 !important; }
+  .st-key-fdtools [data-testid="stHorizontalBlock"] { flex-wrap: wrap !important; }
+  .fd-hero { padding: 20px 18px 60px; }
+  .fd-hero .lead { font-size: 19px; }
+  .fd-stat .val { font-size: 28px; }
+  h1 { font-size: 26px; } h2 { font-size: 21px; }
+}
+/* กล่องโค้ด: สีไฮไลต์บางสีจางเกินไป ให้ใช้สีตัวอักษรหลักทั้งหมด */
+[data-testid="stCode"] code, [data-testid="stCode"] code span, .stCode code span { color: var(--text) !important; }
+[data-testid="stCode"] pre { background: var(--surface2) !important; }
+
+/* ===== แอนิเมชันเปิดหน้า: ทุกส่วนของหน้าลอยขึ้นทีละชิ้น (app.py ครอบหน้าด้วย container ที่มี key ตามชื่อหน้า) ===== */
+@keyframes fdpage {
+  from { opacity: 0; transform: translateY(22px) scale(.985); filter: blur(3px); }
+  to   { opacity: 1; transform: none; filter: none; }
+}
+[class*="st-key-pg_"] > * { animation: fdpage .6s cubic-bezier(.2,.8,.25,1) both; }
+[class*="st-key-pg_"] > *:nth-child(2)  { animation-delay: .05s; }
+[class*="st-key-pg_"] > *:nth-child(3)  { animation-delay: .10s; }
+[class*="st-key-pg_"] > *:nth-child(4)  { animation-delay: .15s; }
+[class*="st-key-pg_"] > *:nth-child(5)  { animation-delay: .20s; }
+[class*="st-key-pg_"] > *:nth-child(6)  { animation-delay: .25s; }
+[class*="st-key-pg_"] > *:nth-child(7)  { animation-delay: .30s; }
+[class*="st-key-pg_"] > *:nth-child(8)  { animation-delay: .35s; }
+[class*="st-key-pg_"] > *:nth-child(9)  { animation-delay: .40s; }
+[class*="st-key-pg_"] > *:nth-child(10) { animation-delay: .45s; }
+[class*="st-key-pg_"] > *:nth-child(n+11) { animation-delay: .5s; }
+
+/* ===== มิติ 3 มิติ: การ์ดมีความลึก เอียงตามเมาส์ และกราฟ 3D ลอยจากพื้น ===== */
+.fd-stat, .fd-hl, .fd-q, .fd-step, .fd-find {
+  transform-style: preserve-3d;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.45), var(--shadow), 0 2px 0 var(--border);
+}
+.fd-stat:hover, .fd-step:hover {
+  transform: perspective(820px) rotateX(4deg) rotateY(-5deg) translateY(-5px) !important;
+  box-shadow: 0 22px 38px rgba(20,33,61,.22), 0 3px 0 var(--water);
+}
+.fd-stat:hover .val { transform: translateZ(26px); }
+.fd-stat .val { transition: transform .2s; }
+.fd-3d-note { font-size: 14px; color: var(--muted); margin: 2px 0 8px; }
+.stPlotlyChart { border-radius: 16px; }
+
+@media (prefers-reduced-motion: reduce) {
+  [class*="st-key-pg_"] > * { animation: none !important; }
+  .fd-stat:hover, .fd-step:hover { transform: none !important; }
+}
+
+/* ===== เมนู 7 กลุ่ม: ขึ้นบรรทัดใหม่เองเมื่อจอไม่พอ (จอแคบใช้กฎเดิมด้านบน 2 คอลัมน์) ===== */
+@media (min-width: 641px) {
+  .st-key-fdnav [data-testid="stHorizontalBlock"] { flex-wrap: wrap !important; gap: 8px !important; }
+  .st-key-fdnav [data-testid="stColumn"] { flex: 1 1 128px !important; min-width: 128px !important; width: auto !important; }
+  .st-key-fdnav div[data-testid="stPageLink"] a p { font-size: 15.5px; }
+  .st-key-fdtools [data-testid="stHorizontalBlock"] { flex-wrap: wrap !important; row-gap: 6px !important; }
+}
+
+/* แถบเครื่องมือบนสุด: ปุ่มภาษาและโหมดสีต้องไม่ถูกตัดทุกขนาดจอ ถ้าที่ไม่พอให้ขึ้นบรรทัดใหม่ */
+.st-key-fdtools [data-testid="stHorizontalBlock"] { flex-wrap: wrap !important; row-gap: 6px !important; }
+.st-key-fdtools [data-testid="stColumn"]:nth-child(1) { flex: 1 1 280px !important; min-width: 240px !important; }
+.st-key-fdtools [data-testid="stColumn"]:nth-child(2) { flex: 0 0 auto !important; min-width: 150px !important; width: auto !important; }
+.st-key-fdtools [data-testid="stColumn"]:nth-child(3) { flex: 0 0 auto !important; min-width: 126px !important; width: auto !important; }
+.st-key-fdtools [data-testid="stColumn"]:nth-child(4) { flex: 0 0 auto !important; min-width: 150px !important; width: auto !important; }

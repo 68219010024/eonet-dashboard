@@ -1,0 +1,15 @@
+# ไฟล์ชั่วคราวและแคช
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# ของส่วนตัว / ความลับ ห้ามขึ้น GitHub
+.claude/
+**/secrets.toml
+
+# checkpoint ของโน้ตบุ๊ก
+.ipynb_checkpoints/
+
+# ไฟล์ผลลัพธ์ที่โน้ตบุ๊กสร้าง (สร้างใหม่ได้ทุกครั้ง)
+notebooks/output/

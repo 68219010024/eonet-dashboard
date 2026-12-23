@@ -1,0 +1,2936 @@
+month,category,country,source,events
+2011-08,seaLakeIce,,BYU_ICE,10
+2012-02,seaLakeIce,,BYU_ICE,2
+2012-05,seaLakeIce,,BYU_ICE,1
+2013-07,seaLakeIce,,BYU_ICE,1
+2014-07,seaLakeIce,,BYU_ICE,1
+2014-09,seaLakeIce,,BYU_ICE,1
+2015-01,severeStorms,,UNISYS,7
+2015-01,volcanoes,Indonesia,SIVolcano,1
+2015-01,volcanoes,Russia,SIVolcano,2
+2015-02,severeStorms,,UNISYS,6
+2015-02,volcanoes,Indonesia,EO,1
+2015-02,volcanoes,Russia,SIVolcano,1
+2015-03,floods,,GDACS,1
+2015-03,floods,,ReliefWeb,1
+2015-03,severeStorms,,UNISYS,9
+2015-03,volcanoes,Costa Rica,SIVolcano,1
+2015-03,volcanoes,Peru,SIVolcano,1
+2015-04,floods,,ReliefWeb,1
+2015-04,severeStorms,,UNISYS,6
+2015-04,volcanoes,Chile,EO,1
+2015-04,volcanoes,Colombia,SIVolcano,1
+2015-04,volcanoes,Ecuador,SIVolcano,1
+2015-05,floods,,EO,1
+2015-05,floods,,ReliefWeb,1
+2015-05,severeStorms,,UNISYS,5
+2015-05,tempExtremes,,EO,1
+2015-05,volcanoes,,EO,1
+2015-05,volcanoes,Japan,SIVolcano,1
+2015-05,volcanoes,Nicaragua,SIVolcano,1
+2015-05,volcanoes,Philippines,SIVolcano,1
+2015-05,waterColor,,EO,1
+2015-05,waterColor,,ไม่ระบุ,2
+2015-05,wildfires,,EO,2
+2015-05,wildfires,,InciWeb,2
+2015-05,wildfires,United States,InciWeb,1
+2015-06,dustHaze,,EO,1
+2015-06,floods,,ReliefWeb,4
+2015-06,severeStorms,,EO,1
+2015-06,severeStorms,,UNISYS,6
+2015-06,volcanoes,Guatemala,EO,1
+2015-06,volcanoes,Nicaragua,SIVolcano,1
+2015-06,waterColor,,EO,1
+2015-06,waterColor,,MRR,1
+2015-06,wildfires,,EO,2
+2015-06,wildfires,,ไม่ระบุ,1
+2015-06,wildfires,Australia,ไม่ระบุ,2
+2015-06,wildfires,United States,EO,3
+2015-06,wildfires,United States,InciWeb,21
+2015-07,dustHaze,,MRR,1
+2015-07,severeStorms,,UNISYS,14
+2015-07,volcanoes,,MRR,1
+2015-07,volcanoes,Indonesia,SIVolcano,1
+2015-07,waterColor,,EO,1
+2015-07,wildfires,Australia,MRR,1
+2015-07,wildfires,United States,CALFIRE,1
+2015-07,wildfires,United States,EO,3
+2015-07,wildfires,United States,InciWeb,27
+2015-08,dustHaze,,EO,2
+2015-08,dustHaze,China,EO,1
+2015-08,floods,,ReliefWeb,1
+2015-08,severeStorms,,EO,2
+2015-08,severeStorms,,HDDS,1
+2015-08,severeStorms,,UNISYS,11
+2015-08,volcanoes,Ecuador,SIVolcano,1
+2015-08,volcanoes,Russia,SIVolcano,1
+2015-08,wildfires,,EO,1
+2015-08,wildfires,,InciWeb,2
+2015-08,wildfires,United States,EO,1
+2015-08,wildfires,United States,InciWeb,75
+2015-09,drought,,ReliefWeb,1
+2015-09,severeStorms,,EO,3
+2015-09,severeStorms,,UNISYS,9
+2015-09,volcanoes,Japan,SIVolcano,1
+2015-09,volcanoes,Nicaragua,SIVolcano,1
+2015-09,wildfires,,CALFIRE,1
+2015-09,wildfires,United States,CALFIRE,2
+2015-09,wildfires,United States,InciWeb,3
+2015-10,floods,,EO,2
+2015-10,floods,,ReliefWeb,2
+2015-10,severeStorms,,EO,4
+2015-10,severeStorms,,UNISYS,7
+2015-10,volcanoes,,EO,1
+2015-10,volcanoes,Chile,SIVolcano,1
+2015-10,volcanoes,Costa Rica,SIVolcano,1
+2015-10,volcanoes,Indonesia,EO,1
+2015-10,wildfires,United States,InciWeb,6
+2015-11,dustHaze,,CALFIRE,1
+2015-11,dustHaze,Chad,MRR,1
+2015-11,floods,,IDC,1
+2015-11,severeStorms,,UNISYS,7
+2015-11,volcanoes,Indonesia,SIVolcano,1
+2015-11,volcanoes,Philippines,SIVolcano,1
+2015-11,waterColor,,EO,1
+2015-11,wildfires,Australia,EO,1
+2015-12,dustHaze,,EO,1
+2015-12,earthquakes,,IDC,1
+2015-12,floods,,EO,2
+2015-12,floods,,GDACS,2
+2015-12,floods,,ไม่ระบุ,1
+2015-12,severeStorms,,UNISYS,4
+2015-12,tempExtremes,Mongolia,EO,1
+2015-12,volcanoes,Italy,EO,1
+2015-12,volcanoes,Nicaragua,EO,1
+2015-12,volcanoes,Nicaragua,SIVolcano,1
+2015-12,wildfires,United States,CALFIRE,1
+2016-01,manmade,India,EO,1
+2016-01,manmade,Libya,EO,1
+2016-01,seaLakeIce,,BYU_ICE,1
+2016-01,severeStorms,,EO,2
+2016-01,severeStorms,,UNISYS,4
+2016-01,snow,,EO,1
+2016-01,tempExtremes,,CEMS,1
+2016-01,volcanoes,,SIVolcano,1
+2016-01,volcanoes,Chile,SIVolcano,1
+2016-01,volcanoes,El Salvador,EO,1
+2016-01,volcanoes,Indonesia,SIVolcano,1
+2016-01,volcanoes,Mexico,EO,1
+2016-01,wildfires,,EO,1
+2016-01,wildfires,,ไม่ระบุ,1
+2016-01,wildfires,Australia,EO,1
+2016-02,floods,,CEMS,1
+2016-02,manmade,,ไม่ระบุ,1
+2016-02,seaLakeIce,,BYU_ICE,1
+2016-02,severeStorms,,CEMS,1
+2016-02,severeStorms,,UNISYS,4
+2016-02,tempExtremes,,ReliefWeb,1
+2016-02,volcanoes,Costa Rica,SIVolcano,1
+2016-02,volcanoes,Guatemala,SIVolcano,1
+2016-02,volcanoes,Japan,SIVolcano,1
+2016-02,volcanoes,Philippines,SIVolcano,1
+2016-02,wildfires,,EO,1
+2016-02,wildfires,United States,InciWeb,3
+2016-03,severeStorms,,UNISYS,3
+2016-03,volcanoes,,SIVolcano,1
+2016-03,volcanoes,Ecuador,SIVolcano,1
+2016-03,volcanoes,Indonesia,EO,1
+2016-03,volcanoes,Indonesia,SIVolcano,1
+2016-03,volcanoes,Japan,SIVolcano,1
+2016-03,volcanoes,Papua New Guinea,SIVolcano,2
+2016-03,volcanoes,Russia,SIVolcano,1
+2016-03,waterColor,,MRR,1
+2016-03,wildfires,United States,EO,1
+2016-03,wildfires,United States,InciWeb,2
+2016-04,dustHaze,,ไม่ระบุ,1
+2016-04,floods,,IDC,1
+2016-04,floods,,ReliefWeb,2
+2016-04,floods,Iran,IDC,1
+2016-04,floods,United States,EO,1
+2016-04,seaLakeIce,,EO,1
+2016-04,severeStorms,,IDC,1
+2016-04,severeStorms,,ReliefWeb,3
+2016-04,severeStorms,,UNISYS,1
+2016-04,tempExtremes,,ไม่ระบุ,1
+2016-04,volcanoes,,EO,1
+2016-04,volcanoes,Nicaragua,SIVolcano,1
+2016-04,volcanoes,Papua New Guinea,SIVolcano,1
+2016-04,volcanoes,Russia,SIVolcano,1
+2016-04,waterColor,,EO,1
+2016-04,waterColor,,MRR,1
+2016-04,wildfires,,EO,1
+2016-04,wildfires,,IDC,1
+2016-04,wildfires,,InciWeb,1
+2016-04,wildfires,Canada,BCWILDFIRE,4
+2016-04,wildfires,United States,InciWeb,7
+2016-05,floods,,CEMS,1
+2016-05,floods,,EO,1
+2016-05,floods,,IDC,2
+2016-05,severeStorms,,UNISYS,3
+2016-05,tempExtremes,,ไม่ระบุ,1
+2016-05,volcanoes,,SIVolcano,1
+2016-05,volcanoes,Guatemala,SIVolcano,1
+2016-05,volcanoes,Indonesia,EO,1
+2016-05,waterColor,,EO,1
+2016-05,wildfires,Canada,EO,1
+2016-05,wildfires,United States,InciWeb,16
+2016-06,floods,,CEMS,2
+2016-06,floods,,EO,1
+2016-06,floods,,ReliefWeb,3
+2016-06,floods,,ไม่ระบุ,1
+2016-06,manmade,Iraq,EO,1
+2016-06,severeStorms,,IDC,1
+2016-06,severeStorms,,UNISYS,3
+2016-06,waterColor,United States,EO,1
+2016-06,wildfires,,CEMS,1
+2016-06,wildfires,,InciWeb,4
+2016-06,wildfires,United States,EO,1
+2016-06,wildfires,United States,InciWeb,31
+2016-07,dustHaze,,EO,1
+2016-07,floods,,IDC,1
+2016-07,floods,,ReliefWeb,3
+2016-07,severeStorms,,CEMS,1
+2016-07,severeStorms,,EO,1
+2016-07,severeStorms,,GDACS,1
+2016-07,severeStorms,,UNISYS,11
+2016-07,snow,,EO,1
+2016-07,tempExtremes,,EO,1
+2016-07,volcanoes,Chile,SIVolcano,1
+2016-07,volcanoes,Russia,SIVolcano,2
+2016-07,wildfires,,BCWILDFIRE,1
+2016-07,wildfires,,CALFIRE,1
+2016-07,wildfires,,EO,1
+2016-07,wildfires,,InciWeb,42
+2016-07,wildfires,United States,CALFIRE,1
+2016-08,earthquakes,,CEMS,1
+2016-08,earthquakes,,GDACS,1
+2016-08,floods,,CEMS,2
+2016-08,floods,,EO,1
+2016-08,floods,,PDC,1
+2016-08,floods,,ReliefWeb,2
+2016-08,severeStorms,,EO,5
+2016-08,severeStorms,,UNISYS,17
+2016-08,volcanoes,Indonesia,SIVolcano,2
+2016-08,wildfires,,CEMS,2
+2016-08,wildfires,,DFES_WA,1
+2016-08,wildfires,,EO,2
+2016-08,wildfires,,InciWeb,36
+2016-08,wildfires,United States,CALFIRE,4
+2016-08,wildfires,United States,InciWeb,1
+2016-09,floods,,ReliefWeb,1
+2016-09,severeStorms,,CEMS,3
+2016-09,severeStorms,,EO,1
+2016-09,severeStorms,,ReliefWeb,1
+2016-09,severeStorms,,UNISYS,10
+2016-09,volcanoes,,SIVolcano,1
+2016-09,volcanoes,Costa Rica,SIVolcano,1
+2016-09,volcanoes,Indonesia,SIVolcano,1
+2016-09,volcanoes,New Zealand,SIVolcano,1
+2016-09,volcanoes,Russia,EO,1
+2016-09,wildfires,,DFES_WA,1
+2016-09,wildfires,,InciWeb,12
+2016-09,wildfires,Greece,CEMS,1
+2016-09,wildfires,United States,CALFIRE,5
+2016-10,earthquakes,,CEMS,1
+2016-10,floods,,CEMS,1
+2016-10,floods,,IDC,1
+2016-10,floods,,ReliefWeb,1
+2016-10,severeStorms,,IDC,1
+2016-10,severeStorms,,ReliefWeb,1
+2016-10,severeStorms,,UNISYS,7
+2016-10,volcanoes,Japan,SIVolcano,1
+2016-10,volcanoes,Papua New Guinea,SIVolcano,1
+2016-10,volcanoes,Russia,SIVolcano,1
+2016-10,wildfires,,InciWeb,10
+2016-10,wildfires,Georgia,InciWeb,1
+2016-11,drought,,PDC,1
+2016-11,floods,,CEMS,1
+2016-11,floods,,IDC,1
+2016-11,floods,,ReliefWeb,1
+2016-11,severeStorms,,UNISYS,7
+2016-11,volcanoes,Indonesia,SIVolcano,1
+2016-11,volcanoes,Papua New Guinea,SIVolcano,1
+2016-11,volcanoes,Peru,EO,1
+2016-11,volcanoes,Peru,SIVolcano,1
+2016-11,volcanoes,Russia,SIVolcano,1
+2016-11,wildfires,,EO,1
+2016-11,wildfires,,InciWeb,12
+2016-11,wildfires,Georgia,InciWeb,1
+2016-11,wildfires,United States,IRWIN,1
+2016-12,drought,,PDC,1
+2016-12,dustHaze,,EO,1
+2016-12,dustHaze,,ไม่ระบุ,1
+2016-12,earthquakes,,IDC,1
+2016-12,severeStorms,,EO,1
+2016-12,severeStorms,,UNISYS,3
+2016-12,tempExtremes,,GLIDE,1
+2016-12,volcanoes,Italy,SIVolcano,1
+2016-12,volcanoes,Russia,SIVolcano,2
+2016-12,volcanoes,United States,EO,1
+2016-12,wildfires,,DFES_WA,1
+2016-12,wildfires,,EO,2
+2016-12,wildfires,,PDC,1
+2017-01,floods,,ReliefWeb,3
+2017-01,severeStorms,,UNISYS,2
+2017-01,tempExtremes,,ReliefWeb,1
+2017-01,volcanoes,Ecuador,SIVolcano,1
+2017-01,volcanoes,El Salvador,SIVolcano,1
+2017-01,volcanoes,Ethiopia,EO,1
+2017-01,volcanoes,Indonesia,SIVolcano,2
+2017-01,volcanoes,Nicaragua,SIVolcano,1
+2017-01,volcanoes,Russia,EO,1
+2017-01,volcanoes,Russia,SIVolcano,1
+2017-01,volcanoes,Tonga,EO,1
+2017-01,wildfires,,CEMS,1
+2017-01,wildfires,,InciWeb,1
+2017-02,earthquakes,,IDC,1
+2017-02,severeStorms,,EO,1
+2017-02,severeStorms,,UNISYS,5
+2017-02,tempExtremes,,AU_BOM,1
+2017-02,wildfires,,PDC,1
+2017-02,wildfires,New Zealand,EO,1
+2017-03,floods,,CEMS,2
+2017-03,severeStorms,,CEMS,1
+2017-03,severeStorms,,UNISYS,5
+2017-03,volcanoes,Chile,SIVolcano,1
+2017-03,volcanoes,Indonesia,SIVolcano,2
+2017-03,volcanoes,Japan,SIVolcano,1
+2017-03,volcanoes,Papua New Guinea,SIVolcano,1
+2017-03,volcanoes,Russia,EO,1
+2017-03,volcanoes,Russia,SIVolcano,1
+2017-03,wildfires,,EO,1
+2017-03,wildfires,,InciWeb,3
+2017-03,wildfires,Chile,PDC,1
+2017-03,wildfires,United States,InciWeb,1
+2017-04,floods,,CEMS,1
+2017-04,floods,,IDC,1
+2017-04,seaLakeIce,,NATICE,2
+2017-04,severeStorms,,EO,3
+2017-04,severeStorms,,UNISYS,4
+2017-04,volcanoes,Costa Rica,SIVolcano,1
+2017-04,volcanoes,Papua New Guinea,SIVolcano,1
+2017-04,wildfires,,InciWeb,4
+2017-04,wildfires,Georgia,EO,1
+2017-04,wildfires,Honduras,PDC,1
+2017-04,wildfires,United States,CALFIRE,1
+2017-05,floods,,CEMS,1
+2017-05,floods,,EO,1
+2017-05,floods,,GDACS,1
+2017-05,floods,,IDC,3
+2017-05,seaLakeIce,,NATICE,1
+2017-05,severeStorms,,EO,1
+2017-05,severeStorms,,GDACS,1
+2017-05,severeStorms,,UNISYS,4
+2017-05,wildfires,,BCWILDFIRE,1
+2017-05,wildfires,,InciWeb,8
+2017-05,wildfires,Canada,MBFIRE,1
+2017-05,wildfires,Russia,IDC,1
+2017-05,wildfires,United States,CALFIRE,2
+2017-05,wildfires,United States,PDC,1
+2017-06,floods,,IDC,2
+2017-06,floods,,ReliefWeb,2
+2017-06,landslides,,IDC,1
+2017-06,severeStorms,,UNISYS,5
+2017-06,tempExtremes,,EO,1
+2017-06,volcanoes,Costa Rica,SIVolcano,1
+2017-06,volcanoes,Indonesia,SIVolcano,1
+2017-06,volcanoes,Japan,SIVolcano,1
+2017-06,volcanoes,Papua New Guinea,SIVolcano,1
+2017-06,volcanoes,Russia,SIVolcano,1
+2017-06,wildfires,,CEMS,2
+2017-06,wildfires,,EO,3
+2017-06,wildfires,,IDC,1
+2017-06,wildfires,,InciWeb,43
+2017-06,wildfires,,PDC,1
+2017-06,wildfires,Canada,MBFIRE,1
+2017-06,wildfires,Spain,CEMS,1
+2017-06,wildfires,United States,CALFIRE,4
+2017-06,wildfires,United States,IRWIN,1
+2017-07,floods,,CEMS,1
+2017-07,floods,,ReliefWeb,3
+2017-07,seaLakeIce,,EO,1
+2017-07,seaLakeIce,,NATICE,1
+2017-07,severeStorms,,EO,2
+2017-07,severeStorms,,UNISYS,13
+2017-07,volcanoes,,SIVolcano,2
+2017-07,volcanoes,Ecuador,SIVolcano,1
+2017-07,volcanoes,Indonesia,SIVolcano,1
+2017-07,volcanoes,Russia,SIVolcano,1
+2017-07,waterColor,,EO,3
+2017-07,wildfires,,CEMS,3
+2017-07,wildfires,,EO,2
+2017-07,wildfires,,InciWeb,78
+2017-07,wildfires,,PDC,4
+2017-07,wildfires,Canada,BCWILDFIRE,37
+2017-07,wildfires,Canada,MBFIRE,13
+2017-07,wildfires,France,CEMS,1
+2017-07,wildfires,Italy,CEMS,1
+2017-07,wildfires,Spain,CEMS,1
+2017-07,wildfires,United States,CALFIRE,12
+2017-07,wildfires,United States,InciWeb,1
+2017-08,earthquakes,,IDC,2
+2017-08,floods,,CEMS,2
+2017-08,floods,,IDC,3
+2017-08,floods,,ReliefWeb,1
+2017-08,severeStorms,,CEMS,3
+2017-08,severeStorms,,EO,1
+2017-08,severeStorms,,GDACS,1
+2017-08,severeStorms,,ReliefWeb,1
+2017-08,severeStorms,,UNISYS,8
+2017-08,volcanoes,Chile,SIVolcano,1
+2017-08,volcanoes,Guatemala,SIVolcano,1
+2017-08,volcanoes,Indonesia,SIVolcano,1
+2017-08,volcanoes,Nicaragua,SIVolcano,1
+2017-08,wildfires,,CEMS,4
+2017-08,wildfires,,InciWeb,72
+2017-08,wildfires,,PDC,1
+2017-08,wildfires,,ไม่ระบุ,1
+2017-08,wildfires,Bolivia,PDC,1
+2017-08,wildfires,Canada,BCWILDFIRE,7
+2017-08,wildfires,Canada,MBFIRE,33
+2017-08,wildfires,United States,CALFIRE,4
+2017-09,earthquakes,,CEMS,2
+2017-09,floods,,CEMS,1
+2017-09,seaLakeIce,,EO,1
+2017-09,severeStorms,,CEMS,1
+2017-09,severeStorms,,EO,1
+2017-09,severeStorms,,UNISYS,8
+2017-09,volcanoes,Ecuador,SIVolcano,1
+2017-09,volcanoes,Indonesia,EO,1
+2017-09,volcanoes,Russia,SIVolcano,1
+2017-09,volcanoes,Vanuatu,EO,1
+2017-09,wildfires,,CALFIRE,2
+2017-09,wildfires,,CEMS,2
+2017-09,wildfires,,InciWeb,18
+2017-09,wildfires,,PDC,1
+2017-09,wildfires,Canada,BCWILDFIRE,1
+2017-09,wildfires,United States,CALFIRE,1
+2017-09,wildfires,United States,PDC,1
+2017-10,dustHaze,,EO,2
+2017-10,manmade,India,EO,1
+2017-10,severeStorms,,CEMS,1
+2017-10,severeStorms,,EO,1
+2017-10,severeStorms,,ReliefWeb,1
+2017-10,severeStorms,,UNISYS,6
+2017-10,volcanoes,,SIVolcano,1
+2017-10,volcanoes,Ecuador,SIVolcano,1
+2017-10,volcanoes,Indonesia,SIVolcano,1
+2017-10,volcanoes,Italy,SIVolcano,1
+2017-10,volcanoes,Japan,SIVolcano,1
+2017-10,waterColor,,EO,1
+2017-10,wildfires,,CEMS,3
+2017-10,wildfires,,InciWeb,2
+2017-10,wildfires,,PDC,6
+2017-10,wildfires,United States,CALFIRE,14
+2017-11,earthquakes,,CEMS,1
+2017-11,earthquakes,,IDC,1
+2017-11,floods,Greece,CEMS,1
+2017-11,severeStorms,,EO,2
+2017-11,severeStorms,,UNISYS,4
+2017-11,volcanoes,,SIVolcano,1
+2017-11,volcanoes,Costa Rica,SIVolcano,1
+2017-11,volcanoes,Indonesia,SIVolcano,1
+2017-11,volcanoes,United States,SIVolcano,2
+2017-11,waterColor,,EO,1
+2017-11,wildfires,,InciWeb,1
+2017-12,floods,,CEMS,2
+2017-12,severeStorms,,GDACS,2
+2017-12,severeStorms,,UNISYS,2
+2017-12,tempExtremes,,EO,1
+2017-12,volcanoes,Chile,SIVolcano,1
+2017-12,volcanoes,Philippines,SIVolcano,1
+2017-12,volcanoes,Russia,SIVolcano,2
+2017-12,volcanoes,United States,SIVolcano,1
+2017-12,volcanoes,Vanuatu,SIVolcano,1
+2017-12,wildfires,,CALFIRE,2
+2017-12,wildfires,Chile,PDC,1
+2017-12,wildfires,United States,CALFIRE,2
+2018-01,floods,,CEMS,3
+2018-01,floods,,ReliefWeb,1
+2018-01,seaLakeIce,,EO,1
+2018-01,severeStorms,,CEMS,1
+2018-01,severeStorms,,EO,1
+2018-01,severeStorms,,UNISYS,4
+2018-01,severeStorms,Germany,CEMS,1
+2018-01,tempExtremes,,GLIDE,1
+2018-01,volcanoes,,SIVolcano,1
+2018-01,volcanoes,Costa Rica,SIVolcano,1
+2018-01,volcanoes,El Salvador,SIVolcano,1
+2018-01,volcanoes,Japan,SIVolcano,2
+2018-01,volcanoes,Papua New Guinea,IDC,1
+2018-01,volcanoes,Philippines,EO,1
+2018-01,wildfires,,CEMS,1
+2018-01,wildfires,,EO,1
+2018-01,wildfires,Australia,EO,1
+2018-02,drought,,GLIDE,1
+2018-02,earthquakes,,CEMS,1
+2018-02,earthquakes,,NASA_DISP,1
+2018-02,floods,,CEMS,1
+2018-02,floods,,EO,1
+2018-02,floods,,GLIDE,1
+2018-02,floods,,IDC,1
+2018-02,severeStorms,,CEMS,1
+2018-02,severeStorms,,UNISYS,3
+2018-02,tempExtremes,,EO,1
+2018-02,volcanoes,Ecuador,SIVolcano,1
+2018-02,volcanoes,Indonesia,SIVolcano,2
+2018-02,volcanoes,Papua New Guinea,SIVolcano,1
+2018-02,wildfires,,InciWeb,1
+2018-02,wildfires,United States,CALFIRE,1
+2018-03,floods,,CEMS,2
+2018-03,floods,,GLIDE,1
+2018-03,floods,,ReliefWeb,1
+2018-03,severeStorms,,CEMS,1
+2018-03,severeStorms,,EO,1
+2018-03,severeStorms,,GDACS,2
+2018-03,severeStorms,,IDC,1
+2018-03,severeStorms,,UNISYS,4
+2018-03,volcanoes,Indonesia,SIVolcano,1
+2018-03,volcanoes,Italy,SIVolcano,1
+2018-03,volcanoes,Japan,EO,1
+2018-03,volcanoes,Japan,SIVolcano,2
+2018-03,wildfires,,InciWeb,2
+2018-03,wildfires,,PDC,1
+2018-04,dustHaze,,EO,1
+2018-04,floods,,CEMS,1
+2018-04,floods,,EO,1
+2018-04,floods,,IDC,1
+2018-04,floods,,NASA_DISP,1
+2018-04,severeStorms,,EO,1
+2018-04,severeStorms,,UNISYS,3
+2018-04,volcanoes,,SIVolcano,1
+2018-04,volcanoes,Indonesia,SIVolcano,3
+2018-04,volcanoes,Nicaragua,SIVolcano,1
+2018-04,volcanoes,Papua New Guinea,SIVolcano,1
+2018-04,volcanoes,United States,AVO,1
+2018-04,wildfires,,CEMS,1
+2018-04,wildfires,,EO,1
+2018-04,wildfires,,InciWeb,12
+2018-04,wildfires,,PDC,1
+2018-04,wildfires,Canada,MBFIRE,1
+2018-04,wildfires,United States,CALFIRE,1
+2018-05,drought,,GLIDE,1
+2018-05,floods,,CEMS,1
+2018-05,floods,,FEMA,1
+2018-05,floods,,IDC,2
+2018-05,floods,,ReliefWeb,1
+2018-05,severeStorms,,EO,3
+2018-05,severeStorms,,UNISYS,1
+2018-05,volcanoes,Guatemala,SIVolcano,1
+2018-05,volcanoes,Indonesia,SIVolcano,1
+2018-05,wildfires,,InciWeb,11
+2018-05,wildfires,,PDC,1
+2018-05,wildfires,Canada,ABFIRE,1
+2018-05,wildfires,Canada,BCWILDFIRE,8
+2018-05,wildfires,Canada,EO,1
+2018-05,wildfires,Canada,MBFIRE,13
+2018-05,wildfires,United States,CALFIRE,2
+2018-06,dustHaze,,EO,1
+2018-06,severeStorms,,EO,3
+2018-06,severeStorms,,GDACS,1
+2018-06,severeStorms,,NOAA_NHC,5
+2018-06,severeStorms,,UNISYS,4
+2018-06,volcanoes,,NASA_DISP,1
+2018-06,volcanoes,,SIVolcano,2
+2018-06,volcanoes,Ecuador,SIVolcano,1
+2018-06,volcanoes,Indonesia,SIVolcano,2
+2018-06,volcanoes,Nicaragua,SIVolcano,1
+2018-06,volcanoes,Papua New Guinea,SIVolcano,3
+2018-06,volcanoes,Vanuatu,SIVolcano,1
+2018-06,wildfires,,CEMS,1
+2018-06,wildfires,,EO,1
+2018-06,wildfires,,IDC,1
+2018-06,wildfires,,InciWeb,26
+2018-06,wildfires,,PDC,3
+2018-06,wildfires,Canada,ABFIRE,1
+2018-06,wildfires,Canada,BCWILDFIRE,2
+2018-06,wildfires,Canada,MBFIRE,9
+2018-06,wildfires,Italy,PDC,1
+2018-06,wildfires,United States,CALFIRE,10
+2018-06,wildfires,United States,EO,1
+2018-06,wildfires,United States,IRWIN,1
+2018-06,wildfires,United States,PDC,1
+2018-07,drought,,EO,1
+2018-07,floods,,ReliefWeb,1
+2018-07,floods,Laos,GDACS,1
+2018-07,severeStorms,,EO,4
+2018-07,severeStorms,,GDACS,1
+2018-07,severeStorms,,JTWC,2
+2018-07,severeStorms,,NOAA_NHC,2
+2018-07,volcanoes,Chile,SIVolcano,2
+2018-07,volcanoes,Costa Rica,SIVolcano,2
+2018-07,volcanoes,Indonesia,SIVolcano,3
+2018-07,volcanoes,Papua New Guinea,SIVolcano,1
+2018-07,volcanoes,Russia,SIVolcano,1
+2018-07,volcanoes,Vanuatu,SIVolcano,1
+2018-07,wildfires,,CEMS,3
+2018-07,wildfires,,EO,1
+2018-07,wildfires,,InciWeb,82
+2018-07,wildfires,,PDC,1
+2018-07,wildfires,Canada,ABFIRE,1
+2018-07,wildfires,Canada,BCWILDFIRE,22
+2018-07,wildfires,Canada,MBFIRE,14
+2018-07,wildfires,Canada,PDC,1
+2018-07,wildfires,Germany,CEMS,1
+2018-07,wildfires,Greece,CEMS,1
+2018-07,wildfires,United States,CALFIRE,7
+2018-07,wildfires,United States,InciWeb,2
+2018-07,wildfires,United States,PDC,2
+2018-08,drought,,ReliefWeb,1
+2018-08,floods,,EO,1
+2018-08,floods,,FloodList,1
+2018-08,floods,,ReliefWeb,1
+2018-08,floods,Venezuela,IDC,1
+2018-08,floods,Vietnam,IDC,1
+2018-08,severeStorms,,CEMS,1
+2018-08,severeStorms,,EO,3
+2018-08,severeStorms,,GDACS,3
+2018-08,severeStorms,,JTWC,6
+2018-08,severeStorms,,NOAA_NHC,5
+2018-08,snow,,EO,1
+2018-08,volcanoes,Ecuador,SIVolcano,1
+2018-08,volcanoes,Italy,EO,1
+2018-08,volcanoes,Japan,SIVolcano,1
+2018-08,volcanoes,Papua New Guinea,NASA_DISP,1
+2018-08,volcanoes,Russia,SIVolcano,1
+2018-08,wildfires,,CEMS,1
+2018-08,wildfires,,EO,1
+2018-08,wildfires,,InciWeb,48
+2018-08,wildfires,,PDC,1
+2018-08,wildfires,Bolivia,PDC,1
+2018-08,wildfires,Canada,ABFIRE,2
+2018-08,wildfires,Canada,BCWILDFIRE,38
+2018-08,wildfires,Canada,MBFIRE,3
+2018-08,wildfires,Germany,CEMS,1
+2018-08,wildfires,Spain,PDC,1
+2018-08,wildfires,United States,CALFIRE,5
+2018-08,wildfires,United States,PDC,1
+2018-09,earthquakes,,CEMS,1
+2018-09,floods,,CEMS,1
+2018-09,severeStorms,,CEMS,1
+2018-09,severeStorms,,EO,1
+2018-09,severeStorms,,GDACS,1
+2018-09,severeStorms,,JTWC,6
+2018-09,severeStorms,,NOAA_NHC,6
+2018-09,severeStorms,,ไม่ระบุ,1
+2018-09,volcanoes,,SIVolcano,1
+2018-09,volcanoes,Indonesia,SIVolcano,2
+2018-09,volcanoes,Papua New Guinea,SIVolcano,3
+2018-09,volcanoes,Russia,SIVolcano,2
+2018-09,volcanoes,United States,SIVolcano,1
+2018-09,wildfires,,EO,2
+2018-09,wildfires,,InciWeb,12
+2018-09,wildfires,Indonesia,PDC,2
+2018-09,wildfires,Italy,CEMS,1
+2018-09,wildfires,United States,CALFIRE,3
+2018-10,dustHaze,,EO,1
+2018-10,floods,,CEMS,2
+2018-10,landslides,,CEMS,1
+2018-10,severeStorms,,CEMS,1
+2018-10,severeStorms,,EO,2
+2018-10,severeStorms,,GDACS,3
+2018-10,severeStorms,,JTWC,2
+2018-10,severeStorms,,NOAA_NHC,2
+2018-10,volcanoes,Indonesia,GDACS,1
+2018-10,volcanoes,Indonesia,SIVolcano,2
+2018-10,volcanoes,Japan,SIVolcano,1
+2018-10,wildfires,,InciWeb,2
+2018-10,wildfires,,PDC,2
+2018-10,wildfires,Ecuador,PDC,1
+2018-10,wildfires,Greece,PDC,1
+2018-10,wildfires,United States,CALFIRE,1
+2018-10,wildfires,United States,IRWIN,1
+2018-11,seaLakeIce,,EO,1
+2018-11,severeStorms,,JTWC,4
+2018-11,volcanoes,Ecuador,SIVolcano,1
+2018-11,volcanoes,Indonesia,SIVolcano,1
+2018-11,volcanoes,Japan,SIVolcano,1
+2018-11,volcanoes,Philippines,SIVolcano,1
+2018-11,wildfires,United States,CALFIRE,4
+2018-12,severeStorms,,IDC,1
+2018-12,severeStorms,,JTWC,4
+2018-12,volcanoes,,SIVolcano,1
+2018-12,volcanoes,Mexico,EO,1
+2018-12,volcanoes,Papua New Guinea,SIVolcano,1
+2018-12,volcanoes,Vanuatu,SIVolcano,1
+2018-12,wildfires,Canada,ABFIRE,1
+2019-01,seaLakeIce,,NATICE,1
+2019-01,severeStorms,,JTWC,4
+2019-01,volcanoes,,SIVolcano,1
+2019-01,volcanoes,Chile,SIVolcano,2
+2019-01,volcanoes,Ecuador,SIVolcano,1
+2019-01,volcanoes,India,SIVolcano,1
+2019-01,volcanoes,Indonesia,SIVolcano,3
+2019-01,volcanoes,Italy,SIVolcano,1
+2019-01,volcanoes,Russia,SIVolcano,1
+2019-01,wildfires,United States,PDC,1
+2019-02,seaLakeIce,,NATICE,1
+2019-02,severeStorms,,JTWC,5
+2019-02,volcanoes,,SIVolcano,1
+2019-02,volcanoes,Costa Rica,SIVolcano,1
+2019-02,volcanoes,Indonesia,SIVolcano,2
+2019-02,volcanoes,Russia,SIVolcano,1
+2019-02,wildfires,,CEMS,1
+2019-02,wildfires,,PDC,2
+2019-02,wildfires,Australia,PDC,1
+2019-02,wildfires,Chile,PDC,2
+2019-02,wildfires,France,PDC,1
+2019-02,wildfires,New Zealand,PDC,2
+2019-02,wildfires,South Africa,PDC,2
+2019-02,wildfires,United Kingdom,PDC,1
+2019-03,seaLakeIce,,NATICE,26
+2019-03,severeStorms,,CEMS,1
+2019-03,severeStorms,,JTWC,5
+2019-03,volcanoes,Chile,SIVolcano,1
+2019-03,volcanoes,Ecuador,SIVolcano,1
+2019-03,wildfires,,PDC,6
+2019-03,wildfires,Australia,PDC,3
+2019-03,wildfires,Chile,PDC,5
+2019-03,wildfires,Colombia,PDC,1
+2019-03,wildfires,Kenya,PDC,1
+2019-03,wildfires,Spain,PDC,1
+2019-04,severeStorms,,JTWC,4
+2019-04,volcanoes,Japan,SIVolcano,1
+2019-04,volcanoes,Russia,SIVolcano,1
+2019-04,wildfires,,InciWeb,1
+2019-04,wildfires,,PDC,5
+2019-04,wildfires,Canada,MBFIRE,4
+2019-04,wildfires,Venezuela,PDC,1
+2019-05,severeStorms,,EO,1
+2019-05,severeStorms,,JTWC,2
+2019-05,severeStorms,,NOAA_NHC,1
+2019-05,volcanoes,Indonesia,SIVolcano,2
+2019-05,volcanoes,Russia,SIVolcano,1
+2019-05,wildfires,,InciWeb,4
+2019-05,wildfires,,PDC,8
+2019-05,wildfires,Canada,ABFIRE,7
+2019-05,wildfires,Canada,BCWILDFIRE,3
+2019-05,wildfires,Canada,MBFIRE,3
+2019-05,wildfires,Chile,PDC,1
+2019-05,wildfires,United States,CALFIRE,1
+2019-06,severeStorms,,EO,1
+2019-06,severeStorms,,JTWC,2
+2019-06,severeStorms,,NOAA_NHC,1
+2019-06,volcanoes,,SIVolcano,1
+2019-06,volcanoes,Guatemala,SIVolcano,1
+2019-06,volcanoes,Indonesia,SIVolcano,2
+2019-06,volcanoes,Papua New Guinea,NASA_DISP,1
+2019-06,volcanoes,Peru,SIVolcano,1
+2019-06,volcanoes,Russia,EO,1
+2019-06,wildfires,,InciWeb,18
+2019-06,wildfires,,PDC,2
+2019-06,wildfires,Canada,ABFIRE,1
+2019-06,wildfires,Canada,MBFIRE,5
+2019-06,wildfires,Germany,PDC,1
+2019-06,wildfires,Spain,PDC,2
+2019-06,wildfires,United States,CALFIRE,6
+2019-06,wildfires,United States,InciWeb,1
+2019-07,severeStorms,,JTWC,5
+2019-07,severeStorms,,NASA_DISP,1
+2019-07,severeStorms,,NOAA_NHC,1
+2019-07,volcanoes,Ecuador,SIVolcano,1
+2019-07,volcanoes,Indonesia,SIVolcano,2
+2019-07,volcanoes,Nicaragua,SIVolcano,1
+2019-07,wildfires,,EO,1
+2019-07,wildfires,,InciWeb,22
+2019-07,wildfires,,PDC,6
+2019-07,wildfires,Canada,ABFIRE,8
+2019-07,wildfires,Canada,BCWILDFIRE,1
+2019-07,wildfires,Canada,MBFIRE,5
+2019-07,wildfires,Canada,PDC,3
+2019-07,wildfires,Germany,PDC,1
+2019-07,wildfires,Greece,PDC,1
+2019-07,wildfires,Italy,PDC,2
+2019-07,wildfires,Spain,PDC,1
+2019-07,wildfires,United States,InciWeb,4
+2019-07,wildfires,United States,PDC,1
+2019-08,severeStorms,,EO,3
+2019-08,severeStorms,,JTWC,3
+2019-08,severeStorms,,NOAA_NHC,4
+2019-08,volcanoes,Indonesia,SIVolcano,1
+2019-08,volcanoes,Japan,SIVolcano,1
+2019-08,volcanoes,Papua New Guinea,SIVolcano,1
+2019-08,volcanoes,Russia,SIVolcano,2
+2019-08,volcanoes,Tonga,SIVolcano,1
+2019-08,wildfires,,EO,1
+2019-08,wildfires,,InciWeb,36
+2019-08,wildfires,,PDC,6
+2019-08,wildfires,Canada,BCWILDFIRE,1
+2019-08,wildfires,Chile,PDC,3
+2019-08,wildfires,Greece,PDC,1
+2019-08,wildfires,Italy,PDC,1
+2019-08,wildfires,Spain,PDC,1
+2019-08,wildfires,United States,IRWIN,1
+2019-08,wildfires,United States,PDC,2
+2019-09,seaLakeIce,,EO,1
+2019-09,seaLakeIce,,NATICE,1
+2019-09,severeStorms,,JTWC,12
+2019-09,severeStorms,,NOAA_NHC,7
+2019-09,volcanoes,,SIVolcano,1
+2019-09,volcanoes,Colombia,SIVolcano,1
+2019-09,wildfires,,InciWeb,12
+2019-09,wildfires,,PDC,2
+2019-09,wildfires,Chile,PDC,1
+2019-09,wildfires,Greece,PDC,1
+2019-09,wildfires,United States,InciWeb,3
+2019-09,wildfires,United States,PDC,3
+2019-10,severeStorms,,EO,1
+2019-10,severeStorms,,GDACS,1
+2019-10,severeStorms,,JTWC,5
+2019-10,severeStorms,,NOAA_NHC,4
+2019-10,volcanoes,,SIVolcano,1
+2019-10,volcanoes,Nicaragua,SIVolcano,1
+2019-10,volcanoes,Russia,SIVolcano,1
+2019-10,volcanoes,United States,EO,1
+2019-10,wildfires,,InciWeb,1
+2019-10,wildfires,,PDC,5
+2019-10,wildfires,Australia,PDC,2
+2019-10,wildfires,Chile,PDC,4
+2019-10,wildfires,Peru,PDC,1
+2019-10,wildfires,United States,EO,1
+2019-10,wildfires,United States,InciWeb,2
+2019-10,wildfires,United States,PDC,16
+2019-11,severeStorms,,JTWC,9
+2019-11,severeStorms,,NOAA_NHC,1
+2019-11,wildfires,,InciWeb,1
+2019-11,wildfires,Australia,PDC,3
+2019-11,wildfires,Chile,PDC,6
+2019-11,wildfires,United States,InciWeb,1
+2019-11,wildfires,United States,PDC,1
+2019-12,severeStorms,,GDACS,3
+2019-12,severeStorms,,JTWC,4
+2019-12,volcanoes,Japan,SIVolcano,1
+2019-12,volcanoes,New Zealand,SIVolcano,1
+2019-12,volcanoes,Russia,SIVolcano,1
+2019-12,volcanoes,United States,SIVolcano,1
+2019-12,wildfires,,PDC,1
+2019-12,wildfires,Australia,PDC,4
+2019-12,wildfires,Chile,PDC,10
+2019-12,wildfires,United States,PDC,1
+2020-01,severeStorms,,GDACS,3
+2020-01,severeStorms,,JTWC,1
+2020-01,volcanoes,Ecuador,SIVolcano,1
+2020-01,volcanoes,Indonesia,SIVolcano,1
+2020-01,volcanoes,Japan,SIVolcano,1
+2020-01,volcanoes,Philippines,EO,1
+2020-01,wildfires,,PDC,5
+2020-01,wildfires,Australia,PDC,2
+2020-01,wildfires,Chile,PDC,10
+2020-02,seaLakeIce,,NATICE,2
+2020-02,severeStorms,,GDACS,8
+2020-02,severeStorms,,JTWC,1
+2020-02,volcanoes,,SIVolcano,1
+2020-02,volcanoes,El Salvador,SIVolcano,1
+2020-02,volcanoes,Papua New Guinea,SIVolcano,1
+2020-02,wildfires,,PDC,1
+2020-02,wildfires,Australia,PDC,3
+2020-02,wildfires,Chile,PDC,17
+2020-02,wildfires,Spain,PDC,1
+2020-03,severeStorms,,GDACS,3
+2020-03,volcanoes,Guatemala,EO,1
+2020-03,volcanoes,Guatemala,SIVolcano,1
+2020-03,volcanoes,Indonesia,SIVolcano,1
+2020-03,volcanoes,Italy,SIVolcano,1
+2020-03,volcanoes,Papua New Guinea,SIVolcano,2
+2020-03,volcanoes,Vanuatu,SIVolcano,1
+2020-03,wildfires,Chile,PDC,10
+2020-03,wildfires,China,PDC,1
+2020-03,wildfires,United States,PDC,1
+2020-04,seaLakeIce,,NATICE,2
+2020-04,severeStorms,,GDACS,3
+2020-04,volcanoes,Russia,SIVolcano,2
+2020-04,wildfires,,InciWeb,1
+2020-04,wildfires,Canada,MBFIRE,1
+2020-04,wildfires,Chile,PDC,6
+2020-04,wildfires,Netherlands,PDC,1
+2020-05,severeStorms,,GDACS,6
+2020-05,volcanoes,Costa Rica,SIVolcano,1
+2020-05,volcanoes,Indonesia,SIVolcano,1
+2020-05,volcanoes,Papua New Guinea,SIVolcano,1
+2020-05,wildfires,,InciWeb,5
+2020-05,wildfires,,PDC,2
+2020-05,wildfires,Canada,MBFIRE,4
+2020-05,wildfires,Chile,PDC,3
+2020-05,wildfires,United States,InciWeb,1
+2020-05,wildfires,United States,PDC,2
+2020-06,severeStorms,,EO,1
+2020-06,severeStorms,,GDACS,4
+2020-06,volcanoes,Costa Rica,SIVolcano,1
+2020-06,volcanoes,Japan,EO,1
+2020-06,volcanoes,United States,SIVolcano,1
+2020-06,wildfires,,InciWeb,30
+2020-06,wildfires,,PDC,2
+2020-06,wildfires,Canada,MBFIRE,1
+2020-06,wildfires,United States,IRWIN,1
+2020-06,wildfires,United States,InciWeb,2
+2020-06,wildfires,United States,PDC,14
+2020-07,seaLakeIce,,NATICE,3
+2020-07,severeStorms,,EO,3
+2020-07,severeStorms,,GDACS,4
+2020-07,volcanoes,,SIVolcano,1
+2020-07,volcanoes,Chile,SIVolcano,1
+2020-07,volcanoes,Indonesia,SIVolcano,1
+2020-07,volcanoes,Italy,SIVolcano,1
+2020-07,volcanoes,Japan,SIVolcano,1
+2020-07,volcanoes,Nicaragua,SIVolcano,1
+2020-07,volcanoes,Papua New Guinea,SIVolcano,1
+2020-07,wildfires,,InciWeb,28
+2020-07,wildfires,,PDC,3
+2020-07,wildfires,Canada,MBFIRE,1
+2020-07,wildfires,Greece,PDC,1
+2020-07,wildfires,Portugal,PDC,1
+2020-07,wildfires,United States,InciWeb,7
+2020-07,wildfires,United States,PDC,10
+2020-08,severeStorms,,EO,4
+2020-08,severeStorms,,GDACS,14
+2020-08,volcanoes,Chile,SIVolcano,1
+2020-08,volcanoes,Indonesia,SIVolcano,2
+2020-08,volcanoes,Papua New Guinea,SIVolcano,2
+2020-08,wildfires,,EO,1
+2020-08,wildfires,,InciWeb,88
+2020-08,wildfires,,PDC,2
+2020-08,wildfires,Canada,BCWILDFIRE,3
+2020-08,wildfires,Canada,PDC,2
+2020-08,wildfires,France,PDC,1
+2020-08,wildfires,Peru,PDC,1
+2020-08,wildfires,Spain,PDC,1
+2020-08,wildfires,United States,CALFIRE,1
+2020-08,wildfires,United States,IRWIN,1
+2020-08,wildfires,United States,InciWeb,13
+2020-08,wildfires,United States,PDC,19
+2020-09,severeStorms,,EO,3
+2020-09,severeStorms,,GDACS,14
+2020-09,wildfires,,InciWeb,30
+2020-09,wildfires,,PDC,18
+2020-09,wildfires,Greece,PDC,1
+2020-09,wildfires,United States,IRWIN,2
+2020-09,wildfires,United States,InciWeb,14
+2020-09,wildfires,United States,PDC,8
+2020-10,severeStorms,,EO,3
+2020-10,severeStorms,,GDACS,8
+2020-10,volcanoes,Nicaragua,SIVolcano,1
+2020-10,volcanoes,Russia,SIVolcano,3
+2020-10,volcanoes,United States,SIVolcano,1
+2020-10,wildfires,,InciWeb,8
+2020-10,wildfires,,PDC,6
+2020-10,wildfires,Canada,PDC,1
+2020-10,wildfires,Chile,PDC,1
+2020-10,wildfires,New Zealand,PDC,1
+2020-10,wildfires,United States,InciWeb,1
+2020-10,wildfires,United States,PDC,5
+2020-11,severeStorms,,EO,4
+2020-11,severeStorms,,GDACS,7
+2020-11,volcanoes,India,SIVolcano,1
+2020-11,volcanoes,New Zealand,SIVolcano,1
+2020-11,wildfires,,InciWeb,2
+2020-11,wildfires,,PDC,5
+2020-11,wildfires,Algeria,PDC,1
+2020-11,wildfires,Australia,PDC,1
+2020-11,wildfires,Chile,PDC,1
+2020-11,wildfires,United States,IRWIN,1
+2020-11,wildfires,United States,PDC,1
+2020-12,seaLakeIce,,EO,2
+2020-12,seaLakeIce,,NATICE,1
+2020-12,severeStorms,,GDACS,7
+2020-12,volcanoes,Colombia,SIVolcano,1
+2020-12,volcanoes,Indonesia,EO,1
+2020-12,volcanoes,Indonesia,SIVolcano,1
+2020-12,volcanoes,Nicaragua,SIVolcano,1
+2020-12,volcanoes,Papua New Guinea,SIVolcano,1
+2020-12,volcanoes,Russia,SIVolcano,1
+2020-12,volcanoes,United States,EO,1
+2020-12,wildfires,,InciWeb,1
+2020-12,wildfires,,PDC,2
+2020-12,wildfires,Chile,PDC,4
+2020-12,wildfires,United States,PDC,3
+2021-01,seaLakeIce,,NATICE,7
+2021-01,severeStorms,,EO,1
+2021-01,severeStorms,,GDACS,9
+2021-01,volcanoes,Indonesia,SIVolcano,3
+2021-01,volcanoes,Papua New Guinea,SIVolcano,1
+2021-01,volcanoes,Russia,SIVolcano,1
+2021-01,volcanoes,Vanuatu,SIVolcano,1
+2021-01,wildfires,,PDC,2
+2021-01,wildfires,Australia,PDC,1
+2021-01,wildfires,Chile,PDC,8
+2021-01,wildfires,United States,PDC,7
+2021-02,seaLakeIce,,NATICE,7
+2021-02,severeStorms,,GDACS,5
+2021-02,severeStorms,,JTWC,1
+2021-02,volcanoes,Chile,SIVolcano,1
+2021-02,volcanoes,Nicaragua,SIVolcano,1
+2021-02,volcanoes,United States,SIVolcano,1
+2021-02,wildfires,,InciWeb,1
+2021-02,wildfires,,PDC,1
+2021-02,wildfires,Australia,PDC,1
+2021-02,wildfires,Chile,PDC,3
+2021-02,wildfires,Japan,PDC,1
+2021-02,wildfires,Spain,PDC,2
+2021-03,seaLakeIce,,NATICE,2
+2021-03,severeStorms,,GDACS,3
+2021-03,volcanoes,Iceland,EO,1
+2021-03,volcanoes,Nicaragua,SIVolcano,1
+2021-03,volcanoes,Papua New Guinea,SIVolcano,2
+2021-03,volcanoes,United States,SIVolcano,1
+2021-03,wildfires,,InciWeb,2
+2021-03,wildfires,Argentina,PDC,1
+2021-03,wildfires,Chile,PDC,5
+2021-03,wildfires,Mexico,PDC,1
+2021-03,wildfires,United States,InciWeb,1
+2021-04,severeStorms,,EO,1
+2021-04,severeStorms,,GDACS,3
+2021-04,volcanoes,,EO,1
+2021-04,volcanoes,,SIVolcano,1
+2021-04,volcanoes,Papua New Guinea,SIVolcano,1
+2021-04,wildfires,,InciWeb,8
+2021-04,wildfires,,PDC,5
+2021-04,wildfires,Canada,MBFIRE,4
+2021-04,wildfires,Chile,PDC,1
+2021-04,wildfires,Italy,PDC,1
+2021-04,wildfires,South Africa,PDC,1
+2021-04,wildfires,United States,InciWeb,1
+2021-04,wildfires,United States,PDC,2
+2021-05,seaLakeIce,,NATICE,4
+2021-05,severeStorms,,EO,3
+2021-05,severeStorms,,GDACS,4
+2021-05,volcanoes,,GDACS,1
+2021-05,volcanoes,Indonesia,SIVolcano,1
+2021-05,volcanoes,Nicaragua,SIVolcano,1
+2021-05,volcanoes,Vanuatu,SIVolcano,1
+2021-05,wildfires,,InciWeb,13
+2021-05,wildfires,,PDC,3
+2021-05,wildfires,Canada,MBFIRE,12
+2021-05,wildfires,Canada,PDC,2
+2021-05,wildfires,United States,PDC,5
+2021-06,seaLakeIce,,NATICE,5
+2021-06,severeStorms,,GDACS,8
+2021-06,volcanoes,Costa Rica,SIVolcano,2
+2021-06,volcanoes,Indonesia,SIVolcano,1
+2021-06,volcanoes,Papua New Guinea,SIVolcano,2
+2021-06,volcanoes,Russia,SIVolcano,1
+2021-06,wildfires,,InciWeb,30
+2021-06,wildfires,,PDC,6
+2021-06,wildfires,Canada,BCWILDFIRE,12
+2021-06,wildfires,Canada,MBFIRE,3
+2021-06,wildfires,Canada,PDC,1
+2021-06,wildfires,France,PDC,1
+2021-06,wildfires,United States,InciWeb,15
+2021-06,wildfires,United States,PDC,7
+2021-07,severeStorms,,GDACS,7
+2021-07,volcanoes,Indonesia,SIVolcano,1
+2021-07,volcanoes,Papua New Guinea,SIVolcano,1
+2021-07,volcanoes,Russia,SIVolcano,2
+2021-07,wildfires,,InciWeb,51
+2021-07,wildfires,,PDC,7
+2021-07,wildfires,Canada,BCWILDFIRE,37
+2021-07,wildfires,Canada,MBFIRE,62
+2021-07,wildfires,Canada,PDC,14
+2021-07,wildfires,Chile,PDC,1
+2021-07,wildfires,France,PDC,1
+2021-07,wildfires,Lebanon,PDC,1
+2021-07,wildfires,Russia,PDC,1
+2021-07,wildfires,Spain,PDC,4
+2021-07,wildfires,Tunisia,PDC,1
+2021-07,wildfires,United States,EO,1
+2021-07,wildfires,United States,IRWIN,1
+2021-07,wildfires,United States,InciWeb,24
+2021-07,wildfires,United States,PDC,26
+2021-08,seaLakeIce,,NATICE,2
+2021-08,severeStorms,,EO,1
+2021-08,severeStorms,,GDACS,15
+2021-08,volcanoes,,SIVolcano,1
+2021-08,volcanoes,Colombia,SIVolcano,1
+2021-08,volcanoes,Japan,EO,1
+2021-08,volcanoes,Japan,SIVolcano,1
+2021-08,volcanoes,New Zealand,SIVolcano,1
+2021-08,volcanoes,Papua New Guinea,SIVolcano,1
+2021-08,volcanoes,Russia,SIVolcano,1
+2021-08,volcanoes,United States,SIVolcano,1
+2021-08,volcanoes,Vanuatu,SIVolcano,1
+2021-08,wildfires,,InciWeb,24
+2021-08,wildfires,,PDC,30
+2021-08,wildfires,Canada,BCWILDFIRE,3
+2021-08,wildfires,Canada,MBFIRE,9
+2021-08,wildfires,Canada,PDC,6
+2021-08,wildfires,Greece,PDC,4
+2021-08,wildfires,Italy,PDC,3
+2021-08,wildfires,North Macedonia,PDC,1
+2021-08,wildfires,United States,InciWeb,8
+2021-08,wildfires,United States,PDC,19
+2021-09,severeStorms,,EO,1
+2021-09,severeStorms,,GDACS,14
+2021-09,volcanoes,,SIVolcano,1
+2021-09,volcanoes,Spain,SIVolcano,1
+2021-09,wildfires,,InciWeb,1
+2021-09,wildfires,,PDC,9
+2021-10,severeStorms,,GDACS,7
+2021-10,volcanoes,,SIVolcano,1
+2021-10,volcanoes,Indonesia,SIVolcano,3
+2021-10,volcanoes,Japan,SIVolcano,1
+2021-10,volcanoes,Papua New Guinea,EO,1
+2021-10,volcanoes,Papua New Guinea,SIVolcano,1
+2021-10,wildfires,,PDC,8
+2021-10,wildfires,Canada,MBFIRE,2
+2021-11,seaLakeIce,,NATICE,1
+2021-11,severeStorms,,GDACS,5
+2021-11,volcanoes,Papua New Guinea,SIVolcano,1
+2021-11,wildfires,,PDC,6
+2021-12,severeStorms,,GDACS,3
+2021-12,severeStorms,,JTWC,1
+2021-12,volcanoes,,SIVolcano,1
+2021-12,volcanoes,Nicaragua,SIVolcano,1
+2021-12,volcanoes,Russia,SIVolcano,1
+2021-12,volcanoes,Tonga,EO,1
+2021-12,wildfires,,PDC,2
+2022-01,seaLakeIce,,NATICE,1
+2022-01,severeStorms,,GDACS,5
+2022-01,volcanoes,,SIVolcano,1
+2022-01,volcanoes,Costa Rica,SIVolcano,1
+2022-01,volcanoes,India,SIVolcano,1
+2022-01,volcanoes,Japan,SIVolcano,1
+2022-01,volcanoes,Vanuatu,SIVolcano,2
+2022-01,wildfires,,PDC,6
+2022-01,wildfires,United States,PDC,1
+2022-02,severeStorms,,EO,1
+2022-02,severeStorms,,GDACS,5
+2022-02,volcanoes,Chile,SIVolcano,1
+2022-02,volcanoes,Colombia,SIVolcano,1
+2022-02,volcanoes,Indonesia,SIVolcano,2
+2022-02,volcanoes,Mexico,EO,1
+2022-02,volcanoes,Nicaragua,SIVolcano,1
+2022-02,volcanoes,Papua New Guinea,SIVolcano,1
+2022-02,volcanoes,Russia,SIVolcano,1
+2022-02,wildfires,,PDC,2
+2022-03,seaLakeIce,,NATICE,5
+2022-03,severeStorms,,GDACS,7
+2022-03,volcanoes,Chile,SIVolcano,1
+2022-03,volcanoes,Colombia,SIVolcano,1
+2022-03,volcanoes,Japan,SIVolcano,1
+2022-03,volcanoes,Philippines,SIVolcano,1
+2022-03,volcanoes,Russia,SIVolcano,2
+2022-04,seaLakeIce,,NATICE,1
+2022-04,severeStorms,,GDACS,4
+2022-04,volcanoes,Colombia,SIVolcano,1
+2022-04,volcanoes,Indonesia,SIVolcano,1
+2022-04,volcanoes,Papua New Guinea,SIVolcano,1
+2022-04,volcanoes,Russia,SIVolcano,1
+2022-04,wildfires,,InciWeb,5
+2022-05,severeStorms,,GDACS,4
+2022-05,volcanoes,Indonesia,SIVolcano,1
+2022-05,volcanoes,Italy,EO,1
+2022-05,volcanoes,Vanuatu,SIVolcano,1
+2022-05,wildfires,,InciWeb,9
+2022-06,seaLakeIce,,NATICE,2
+2022-06,severeStorms,,GDACS,3
+2022-06,volcanoes,,SIVolcano,1
+2022-06,volcanoes,Japan,SIVolcano,1
+2022-06,volcanoes,Nicaragua,SIVolcano,1
+2022-06,volcanoes,Papua New Guinea,SIVolcano,1
+2022-06,volcanoes,Russia,SIVolcano,3
+2022-06,wildfires,,InciWeb,15
+2022-06,wildfires,United States,IRWIN,1
+2022-07,severeStorms,,GDACS,5
+2022-07,severeStorms,,JTWC,3
+2022-07,volcanoes,Costa Rica,SIVolcano,1
+2022-07,volcanoes,Indonesia,SIVolcano,1
+2022-07,volcanoes,Japan,SIVolcano,1
+2022-07,volcanoes,Russia,SIVolcano,1
+2022-07,wildfires,,CALFIRE,1
+2022-07,wildfires,,InciWeb,35
+2022-07,wildfires,Canada,BCWILDFIRE,4
+2022-07,wildfires,United States,IRWIN,1
+2022-08,severeStorms,,EO,1
+2022-08,severeStorms,,GDACS,7
+2022-08,volcanoes,Chile,SIVolcano,1
+2022-08,volcanoes,Colombia,SIVolcano,1
+2022-08,volcanoes,Iceland,SIVolcano,1
+2022-08,volcanoes,Italy,SIVolcano,1
+2022-08,volcanoes,Papua New Guinea,SIVolcano,2
+2022-08,volcanoes,Russia,SIVolcano,1
+2022-08,volcanoes,United States,SIVolcano,1
+2022-08,volcanoes,Vanuatu,SIVolcano,1
+2022-08,wildfires,,InciWeb,42
+2022-08,wildfires,Canada,BCWILDFIRE,7
+2022-08,wildfires,United States,InciWeb,4
+2022-09,severeStorms,,EO,4
+2022-09,severeStorms,,GDACS,14
+2022-09,volcanoes,France,SIVolcano,1
+2022-09,volcanoes,New Zealand,SIVolcano,1
+2022-09,volcanoes,Russia,SIVolcano,1
+2022-09,volcanoes,Tonga,EO,1
+2022-09,wildfires,,InciWeb,20
+2022-09,wildfires,Canada,BCWILDFIRE,1
+2022-09,wildfires,United States,IRWIN,1
+2022-10,seaLakeIce,,NATICE,1
+2022-10,severeStorms,,EO,1
+2022-10,severeStorms,,GDACS,9
+2022-10,severeStorms,,JTWC,1
+2022-10,volcanoes,Chile,SIVolcano,1
+2022-10,volcanoes,Ecuador,SIVolcano,1
+2022-10,volcanoes,Indonesia,SIVolcano,2
+2022-10,volcanoes,Japan,SIVolcano,1
+2022-10,volcanoes,Papua New Guinea,SIVolcano,2
+2022-10,volcanoes,Philippines,SIVolcano,1
+2022-10,volcanoes,Russia,SIVolcano,2
+2022-10,wildfires,,InciWeb,2
+2022-11,severeStorms,,GDACS,4
+2022-11,volcanoes,El Salvador,SIVolcano,1
+2022-11,volcanoes,Italy,SIVolcano,1
+2022-11,volcanoes,United States,SIVolcano,1
+2022-12,seaLakeIce,,NATICE,3
+2022-12,severeStorms,,GDACS,4
+2022-12,severeStorms,,JTWC,1
+2022-12,volcanoes,Chile,SIVolcano,1
+2022-12,volcanoes,Colombia,SIVolcano,1
+2022-12,volcanoes,India,SIVolcano,1
+2022-12,volcanoes,United States,SIVolcano,1
+2023-01,seaLakeIce,,NATICE,1
+2023-01,severeStorms,,EO,1
+2023-01,severeStorms,,JTWC,1
+2023-01,volcanoes,Indonesia,SIVolcano,3
+2023-01,volcanoes,Russia,SIVolcano,1
+2023-01,volcanoes,Vanuatu,SIVolcano,1
+2023-02,seaLakeIce,,NATICE,1
+2023-02,severeStorms,,EO,2
+2023-02,severeStorms,,GDACS,2
+2023-02,severeStorms,,JTWC,1
+2023-02,volcanoes,Vanuatu,SIVolcano,1
+2023-03,severeStorms,,GDACS,1
+2023-03,severeStorms,,JTWC,1
+2023-03,volcanoes,El Salvador,SIVolcano,1
+2023-03,volcanoes,Indonesia,SIVolcano,1
+2023-03,volcanoes,Japan,SIVolcano,1
+2023-03,volcanoes,Papua New Guinea,SIVolcano,1
+2023-03,volcanoes,Russia,SIVolcano,1
+2023-03,volcanoes,United States,SIVolcano,1
+2023-03,wildfires,United States,IRWIN,1
+2023-04,seaLakeIce,,NATICE,1
+2023-04,severeStorms,,GDACS,1
+2023-04,severeStorms,,JTWC,1
+2023-04,volcanoes,Costa Rica,SIVolcano,1
+2023-04,volcanoes,Indonesia,SIVolcano,1
+2023-04,volcanoes,Japan,SIVolcano,1
+2023-04,wildfires,,InciWeb,1
+2023-04,wildfires,United States,IRWIN,1
+2023-04,wildfires,United States,InciWeb,1
+2023-05,seaLakeIce,,NATICE,9
+2023-05,severeStorms,,GDACS,3
+2023-05,volcanoes,India,SIVolcano,1
+2023-05,volcanoes,Papua New Guinea,SIVolcano,1
+2023-05,wildfires,United States,IRWIN,3
+2023-05,wildfires,United States,InciWeb,2
+2023-06,seaLakeIce,,NATICE,1
+2023-06,severeStorms,,EO,1
+2023-06,severeStorms,,GDACS,2
+2023-06,severeStorms,,JTWC,2
+2023-06,severeStorms,,NOAA_NHC,3
+2023-06,volcanoes,Indonesia,SIVolcano,1
+2023-06,volcanoes,Peru,SIVolcano,1
+2023-06,volcanoes,Philippines,SIVolcano,1
+2023-06,wildfires,United States,IRWIN,2
+2023-07,severeStorms,,GDACS,3
+2023-07,severeStorms,,JTWC,2
+2023-07,volcanoes,France,SIVolcano,1
+2023-07,volcanoes,Iceland,EO,1
+2023-07,volcanoes,Indonesia,SIVolcano,1
+2023-07,volcanoes,Italy,SIVolcano,1
+2023-07,volcanoes,Japan,SIVolcano,1
+2023-07,volcanoes,Nicaragua,SIVolcano,1
+2023-07,volcanoes,Papua New Guinea,SIVolcano,3
+2023-07,volcanoes,Russia,EO,1
+2023-07,volcanoes,Russia,SIVolcano,1
+2023-07,volcanoes,United States,EO,1
+2023-07,wildfires,,InciWeb,2
+2023-07,wildfires,United States,IRWIN,16
+2023-08,severeStorms,,EO,2
+2023-08,severeStorms,,GDACS,13
+2023-08,severeStorms,,JTWC,2
+2023-08,wildfires,,InciWeb,3
+2023-08,wildfires,United States,IRWIN,40
+2023-08,wildfires,United States,InciWeb,2
+2023-09,seaLakeIce,,NATICE,2
+2023-09,severeStorms,,EO,2
+2023-09,severeStorms,,GDACS,9
+2023-09,volcanoes,,SIVolcano,1
+2023-09,volcanoes,Chile,SIVolcano,1
+2023-09,volcanoes,United States,SIVolcano,1
+2023-09,wildfires,,InciWeb,1
+2023-09,wildfires,United States,IRWIN,8
+2023-10,seaLakeIce,,NATICE,1
+2023-10,severeStorms,,EO,3
+2023-10,severeStorms,,GDACS,9
+2023-10,volcanoes,Japan,SIVolcano,1
+2023-10,volcanoes,Russia,SIVolcano,1
+2023-10,volcanoes,Tonga,SIVolcano,1
+2023-10,wildfires,United States,IRWIN,3
+2023-11,severeStorms,,EO,1
+2023-11,severeStorms,,JTWC,2
+2023-11,volcanoes,,SIVolcano,1
+2023-11,volcanoes,Indonesia,SIVolcano,2
+2023-11,volcanoes,Italy,SIVolcano,1
+2023-11,volcanoes,Papua New Guinea,SIVolcano,2
+2023-11,wildfires,,InciWeb,2
+2023-11,wildfires,United States,IRWIN,5
+2023-12,seaLakeIce,,NATICE,1
+2023-12,severeStorms,,JTWC,4
+2023-12,volcanoes,Australia,SIVolcano,1
+2023-12,volcanoes,Iceland,Earthdata,1
+2023-12,volcanoes,Indonesia,EO,1
+2023-12,volcanoes,Indonesia,SIVolcano,1
+2023-12,volcanoes,Vanuatu,SIVolcano,2
+2023-12,wildfires,United States,IRWIN,4
+2024-01,seaLakeIce,,NATICE,1
+2024-01,severeStorms,,JTWC,5
+2024-01,volcanoes,Ethiopia,SIVolcano,1
+2024-01,wildfires,United States,IRWIN,1
+2024-02,seaLakeIce,,NATICE,3
+2024-02,severeStorms,,JTWC,7
+2024-02,volcanoes,Chile,SIVolcano,1
+2024-02,wildfires,,InciWeb,4
+2024-02,wildfires,United States,IRWIN,29
+2024-03,severeStorms,,JTWC,4
+2024-03,volcanoes,Costa Rica,SIVolcano,1
+2024-03,volcanoes,Ecuador,EO,1
+2024-03,volcanoes,India,SIVolcano,1
+2024-03,volcanoes,Vanuatu,SIVolcano,1
+2024-03,wildfires,United States,IRWIN,45
+2024-04,seaLakeIce,,NATICE,1
+2024-04,severeStorms,,JTWC,2
+2024-04,volcanoes,Indonesia,EO,1
+2024-04,volcanoes,Italy,SIVolcano,1
+2024-04,volcanoes,Papua New Guinea,SIVolcano,1
+2024-04,volcanoes,Russia,SIVolcano,1
+2024-04,volcanoes,Tonga,SIVolcano,1
+2024-04,volcanoes,Vanuatu,SIVolcano,1
+2024-04,wildfires,United States,IRWIN,42
+2024-05,seaLakeIce,,EO,1
+2024-05,seaLakeIce,,NATICE,1
+2024-05,severeStorms,,JTWC,5
+2024-05,volcanoes,Chile,SIVolcano,1
+2024-05,volcanoes,Indonesia,SIVolcano,2
+2024-05,volcanoes,New Zealand,SIVolcano,1
+2024-05,volcanoes,Nicaragua,SIVolcano,1
+2024-05,volcanoes,Peru,SIVolcano,1
+2024-05,wildfires,Bolivia,GDACS,1
+2024-05,wildfires,Brazil,GDACS,1
+2024-05,wildfires,Mexico,GDACS,1
+2024-05,wildfires,Russia,GDACS,4
+2024-05,wildfires,United States,IRWIN,465
+2024-06,severeStorms,,Earthdata,1
+2024-06,severeStorms,,NOAA_NHC,1
+2024-06,volcanoes,Italy,SIVolcano,1
+2024-06,volcanoes,Papua New Guinea,SIVolcano,1
+2024-06,volcanoes,Russia,SIVolcano,1
+2024-06,volcanoes,Tonga,EO,1
+2024-06,volcanoes,Vanuatu,SIVolcano,1
+2024-06,wildfires,Angola,GDACS,7
+2024-06,wildfires,Australia,GDACS,35
+2024-06,wildfires,Bolivia,GDACS,7
+2024-06,wildfires,Botswana,GDACS,2
+2024-06,wildfires,Brazil,GDACS,14
+2024-06,wildfires,Canada,GDACS,13
+2024-06,wildfires,China,GDACS,1
+2024-06,wildfires,Democratic Republic of Congo,GDACS,58
+2024-06,wildfires,Paraguay,GDACS,3
+2024-06,wildfires,Russia,GDACS,166
+2024-06,wildfires,Tanzania,GDACS,2
+2024-06,wildfires,United States,Earthdata,1
+2024-06,wildfires,United States,GDACS,5
+2024-06,wildfires,United States,IRWIN,1093
+2024-06,wildfires,Zambia,GDACS,1
+2024-07,severeStorms,,JTWC,5
+2024-07,severeStorms,,NOAA_NHC,1
+2024-07,volcanoes,,SIVolcano,1
+2024-07,volcanoes,Ethiopia,SIVolcano,1
+2024-07,volcanoes,Russia,SIVolcano,1
+2024-07,wildfires,Albania,GDACS,1
+2024-07,wildfires,Angola,GDACS,61
+2024-07,wildfires,Argentina,GDACS,1
+2024-07,wildfires,Australia,GDACS,57
+2024-07,wildfires,Bolivia,GDACS,54
+2024-07,wildfires,Botswana,GDACS,2
+2024-07,wildfires,Brazil,GDACS,86
+2024-07,wildfires,Bulgaria,GDACS,1
+2024-07,wildfires,Canada,GDACS,104
+2024-07,wildfires,Congo,GDACS,2
+2024-07,wildfires,Democratic Republic of Congo,GDACS,165
+2024-07,wildfires,Malawi,GDACS,1
+2024-07,wildfires,Mozambique,GDACS,22
+2024-07,wildfires,Namibia,GDACS,8
+2024-07,wildfires,North Macedonia,GDACS,2
+2024-07,wildfires,Paraguay,GDACS,3
+2024-07,wildfires,Russia,GDACS,103
+2024-07,wildfires,South Africa,GDACS,5
+2024-07,wildfires,Tanzania,GDACS,12
+2024-07,wildfires,United States,GDACS,26
+2024-07,wildfires,United States,IRWIN,239
+2024-07,wildfires,Zambia,GDACS,52
+2024-07,wildfires,Zimbabwe,GDACS,3
+2024-08,seaLakeIce,,NATICE,2
+2024-08,severeStorms,,EO,2
+2024-08,severeStorms,,JTWC,12
+2024-08,volcanoes,,SIVolcano,1
+2024-08,volcanoes,Iceland,SIVolcano,1
+2024-08,volcanoes,Japan,SIVolcano,1
+2024-08,volcanoes,Russia,SIVolcano,1
+2024-08,volcanoes,Vanuatu,SIVolcano,1
+2024-08,wildfires,,GDACS,1
+2024-08,wildfires,Angola,GDACS,237
+2024-08,wildfires,Argentina,GDACS,1
+2024-08,wildfires,Australia,GDACS,78
+2024-08,wildfires,Bolivia,GDACS,72
+2024-08,wildfires,Botswana,GDACS,7
+2024-08,wildfires,Brazil,GDACS,251
+2024-08,wildfires,Canada,GDACS,73
+2024-08,wildfires,Democratic Republic of Congo,GDACS,98
+2024-08,wildfires,Ecuador,GDACS,1
+2024-08,wildfires,Ethiopia,GDACS,1
+2024-08,wildfires,Georgia,IRWIN,1
+2024-08,wildfires,Mozambique,GDACS,19
+2024-08,wildfires,Namibia,GDACS,7
+2024-08,wildfires,North Macedonia,GDACS,2
+2024-08,wildfires,Papua New Guinea,GDACS,1
+2024-08,wildfires,Paraguay,GDACS,8
+2024-08,wildfires,Peru,GDACS,1
+2024-08,wildfires,Portugal,GDACS,1
+2024-08,wildfires,Russia,GDACS,32
+2024-08,wildfires,Serbia,GDACS,1
+2024-08,wildfires,South Africa,GDACS,20
+2024-08,wildfires,Tanzania,GDACS,18
+2024-08,wildfires,Turkey,GDACS,1
+2024-08,wildfires,Ukraine,GDACS,1
+2024-08,wildfires,United States,GDACS,18
+2024-08,wildfires,United States,IRWIN,104
+2024-08,wildfires,Zambia,GDACS,78
+2024-08,wildfires,Zimbabwe,GDACS,2
+2024-09,severeStorms,,EO,1
+2024-09,severeStorms,,Earthdata,2
+2024-09,severeStorms,,JTWC,7
+2024-09,severeStorms,,NOAA_NHC,5
+2024-09,volcanoes,Japan,SIVolcano,1
+2024-09,volcanoes,Papua New Guinea,SIVolcano,2
+2024-09,volcanoes,United States,SIVolcano,1
+2024-09,wildfires,Angola,GDACS,42
+2024-09,wildfires,Argentina,GDACS,5
+2024-09,wildfires,Australia,GDACS,94
+2024-09,wildfires,Bolivia,GDACS,48
+2024-09,wildfires,Botswana,GDACS,19
+2024-09,wildfires,Brazil,GDACS,207
+2024-09,wildfires,Colombia,GDACS,1
+2024-09,wildfires,Democratic Republic of Congo,GDACS,10
+2024-09,wildfires,Greece,GDACS,1
+2024-09,wildfires,Madagascar,GDACS,1
+2024-09,wildfires,Mozambique,GDACS,76
+2024-09,wildfires,Namibia,GDACS,6
+2024-09,wildfires,Paraguay,GDACS,8
+2024-09,wildfires,Portugal,GDACS,9
+2024-09,wildfires,Russia,GDACS,6
+2024-09,wildfires,South Africa,GDACS,14
+2024-09,wildfires,Tanzania,GDACS,20
+2024-09,wildfires,Ukraine,GDACS,1
+2024-09,wildfires,United States,GDACS,14
+2024-09,wildfires,United States,IRWIN,85
+2024-09,wildfires,Zambia,GDACS,30
+2024-09,wildfires,Zimbabwe,GDACS,2
+2024-10,severeStorms,,Earthdata,1
+2024-10,severeStorms,,JTWC,6
+2024-10,severeStorms,,NOAA_NHC,3
+2024-10,volcanoes,,SIVolcano,1
+2024-10,volcanoes,New Zealand,SIVolcano,1
+2024-10,volcanoes,Papua New Guinea,SIVolcano,1
+2024-10,volcanoes,Philippines,SIVolcano,2
+2024-10,wildfires,Angola,GDACS,6
+2024-10,wildfires,Argentina,GDACS,2
+2024-10,wildfires,Australia,GDACS,192
+2024-10,wildfires,Bolivia,GDACS,7
+2024-10,wildfires,Botswana,GDACS,5
+2024-10,wildfires,Brazil,GDACS,35
+2024-10,wildfires,Burkina Faso,GDACS,1
+2024-10,wildfires,Democratic Republic of Congo,GDACS,1
+2024-10,wildfires,Kazakhstan,GDACS,3
+2024-10,wildfires,Madagascar,GDACS,3
+2024-10,wildfires,Malawi,GDACS,5
+2024-10,wildfires,Mali,GDACS,1
+2024-10,wildfires,Mongolia,GDACS,3
+2024-10,wildfires,Mozambique,GDACS,8
+2024-10,wildfires,Namibia,GDACS,2
+2024-10,wildfires,Nigeria,GDACS,1
+2024-10,wildfires,Paraguay,GDACS,3
+2024-10,wildfires,Russia,GDACS,12
+2024-10,wildfires,Tanzania,GDACS,2
+2024-10,wildfires,United States,GDACS,2
+2024-10,wildfires,United States,IRWIN,62
+2024-10,wildfires,Zambia,GDACS,1
+2024-11,severeStorms,,EO,1
+2024-11,severeStorms,,JTWC,8
+2024-11,severeStorms,,NOAA_NHC,2
+2024-11,volcanoes,Iceland,SIVolcano,1
+2024-11,volcanoes,Indonesia,SIVolcano,1
+2024-11,wildfires,Australia,GDACS,99
+2024-11,wildfires,Benin,GDACS,5
+2024-11,wildfires,Brazil,GDACS,9
+2024-11,wildfires,Burkina Faso,GDACS,9
+2024-11,wildfires,Chad,GDACS,1
+2024-11,wildfires,Iceland,GDACS,1
+2024-11,wildfires,India,GDACS,3
+2024-11,wildfires,Mali,GDACS,5
+2024-11,wildfires,Niger,GDACS,4
+2024-11,wildfires,Nigeria,GDACS,1
+2024-11,wildfires,Sudan,GDACS,11
+2024-11,wildfires,United States,IRWIN,39
+2024-12,severeStorms,,JTWC,3
+2024-12,volcanoes,Indonesia,SIVolcano,1
+2024-12,volcanoes,Nicaragua,SIVolcano,1
+2024-12,volcanoes,Tonga,EO,1
+2024-12,volcanoes,United States,EO,1
+2024-12,volcanoes,Vanuatu,SIVolcano,1
+2024-12,wildfires,Australia,GDACS,34
+2024-12,wildfires,Benin,GDACS,4
+2024-12,wildfires,Burkina Faso,GDACS,4
+2024-12,wildfires,Central African Republic,GDACS,39
+2024-12,wildfires,Chad,GDACS,2
+2024-12,wildfires,Cote d'Ivoire,GDACS,5
+2024-12,wildfires,Democratic Republic of Congo,GDACS,1
+2024-12,wildfires,Ethiopia,GDACS,1
+2024-12,wildfires,Ghana,GDACS,12
+2024-12,wildfires,Madagascar,GDACS,3
+2024-12,wildfires,Mali,GDACS,2
+2024-12,wildfires,Niger,GDACS,1
+2024-12,wildfires,Nigeria,GDACS,5
+2024-12,wildfires,Senegal,GDACS,3
+2024-12,wildfires,South Africa,GDACS,1
+2024-12,wildfires,Sudan,GDACS,87
+2024-12,wildfires,United States,IRWIN,22
+2025-01,floods,Indonesia,GDACS,1
+2025-01,seaLakeIce,,NATICE,2
+2025-01,severeStorms,,JTWC,5
+2025-01,volcanoes,Colombia,SIVolcano,1
+2025-01,volcanoes,Nicaragua,SIVolcano,1
+2025-01,wildfires,Argentina,GDACS,7
+2025-01,wildfires,Australia,GDACS,62
+2025-01,wildfires,Benin,GDACS,2
+2025-01,wildfires,Burkina Faso,GDACS,3
+2025-01,wildfires,Cambodia,GDACS,1
+2025-01,wildfires,Central African Republic,GDACS,76
+2025-01,wildfires,Chad,GDACS,2
+2025-01,wildfires,Chile,GDACS,1
+2025-01,wildfires,Colombia,GDACS,1
+2025-01,wildfires,Democratic Republic of Congo,GDACS,10
+2025-01,wildfires,Ethiopia,GDACS,1
+2025-01,wildfires,Ghana,GDACS,4
+2025-01,wildfires,Guinea,GDACS,1
+2025-01,wildfires,Kenya,GDACS,2
+2025-01,wildfires,Mali,GDACS,1
+2025-01,wildfires,Mauritania,GDACS,1
+2025-01,wildfires,Mexico,GDACS,1
+2025-01,wildfires,Nigeria,GDACS,10
+2025-01,wildfires,Senegal,GDACS,3
+2025-01,wildfires,Sudan,GDACS,55
+2025-01,wildfires,United States,GDACS,2
+2025-01,wildfires,United States,IRWIN,55
+2025-01,wildfires,Venezuela,GDACS,1
+2025-02,seaLakeIce,,NATICE,2
+2025-02,severeStorms,,JTWC,11
+2025-02,volcanoes,,SIVolcano,1
+2025-02,volcanoes,Indonesia,SIVolcano,1
+2025-02,wildfires,Argentina,GDACS,1
+2025-02,wildfires,Australia,GDACS,23
+2025-02,wildfires,Cameroon,GDACS,4
+2025-02,wildfires,Central African Republic,GDACS,4
+2025-02,wildfires,Chad,GDACS,2
+2025-02,wildfires,Colombia,GDACS,2
+2025-02,wildfires,Democratic Republic of Congo,GDACS,3
+2025-02,wildfires,Ethiopia,GDACS,9
+2025-02,wildfires,Georgia,IRWIN,3
+2025-02,wildfires,Guinea,GDACS,1
+2025-02,wildfires,India,GDACS,1
+2025-02,wildfires,Liberia,GDACS,1
+2025-02,wildfires,Mali,GDACS,2
+2025-02,wildfires,Mexico,GDACS,2
+2025-02,wildfires,Myanmar,GDACS,2
+2025-02,wildfires,Russia,GDACS,2
+2025-02,wildfires,Senegal,GDACS,3
+2025-02,wildfires,South Africa,GDACS,1
+2025-02,wildfires,Sudan,GDACS,9
+2025-02,wildfires,United States,IRWIN,112
+2025-02,wildfires,Venezuela,GDACS,5
+2025-03,floods,Ecuador,GDACS,1
+2025-03,severeStorms,,JTWC,4
+2025-03,volcanoes,Costa Rica,SIVolcano,1
+2025-03,volcanoes,Papua New Guinea,SIVolcano,2
+2025-03,wildfires,,GDACS,4
+2025-03,wildfires,Argentina,GDACS,1
+2025-03,wildfires,Australia,GDACS,5
+2025-03,wildfires,Central African Republic,GDACS,6
+2025-03,wildfires,Chile,GDACS,3
+2025-03,wildfires,China,GDACS,1
+2025-03,wildfires,Colombia,GDACS,1
+2025-03,wildfires,Democratic Republic of Congo,GDACS,1
+2025-03,wildfires,Ethiopia,GDACS,5
+2025-03,wildfires,Georgia,IRWIN,3
+2025-03,wildfires,India,GDACS,12
+2025-03,wildfires,Japan,GDACS,1
+2025-03,wildfires,Laos,GDACS,6
+2025-03,wildfires,Mexico,GDACS,4
+2025-03,wildfires,Mongolia,GDACS,1
+2025-03,wildfires,Myanmar,GDACS,26
+2025-03,wildfires,Nigeria,GDACS,2
+2025-03,wildfires,South Africa,GDACS,2
+2025-03,wildfires,Sudan,GDACS,3
+2025-03,wildfires,Thailand,GDACS,3
+2025-03,wildfires,United States,GDACS,3
+2025-03,wildfires,United States,IRWIN,228
+2025-03,wildfires,Venezuela,GDACS,5
+2025-04,floods,Algeria,GDACS,1
+2025-04,floods,Australia,GDACS,1
+2025-04,floods,Bolivia,GDACS,1
+2025-04,floods,Bosnia and Herzegovina,GDACS,1
+2025-04,floods,Bulgaria,GDACS,1
+2025-04,floods,Canada,GDACS,1
+2025-04,floods,Colombia,GDACS,1
+2025-04,floods,Czech Republic,GDACS,1
+2025-04,floods,Democratic Republic of Congo,GDACS,1
+2025-04,floods,India,GDACS,1
+2025-04,floods,Italy,GDACS,1
+2025-04,floods,Malaysia,GDACS,1
+2025-04,floods,Myanmar,GDACS,1
+2025-04,floods,New Zealand,GDACS,1
+2025-04,floods,Peru,GDACS,1
+2025-04,floods,Philippines,GDACS,1
+2025-04,floods,Poland,GDACS,1
+2025-04,floods,South Africa,GDACS,1
+2025-04,floods,Thailand,GDACS,1
+2025-04,floods,United States,GDACS,1
+2025-04,seaLakeIce,,NATICE,3
+2025-04,severeStorms,,JTWC,3
+2025-04,volcanoes,Costa Rica,SIVolcano,1
+2025-04,volcanoes,Iceland,SIVolcano,1
+2025-04,volcanoes,Indonesia,SIVolcano,1
+2025-04,volcanoes,Mexico,SIVolcano,1
+2025-04,volcanoes,Papua New Guinea,SIVolcano,1
+2025-04,volcanoes,Philippines,SIVolcano,1
+2025-04,volcanoes,Russia,SIVolcano,1
+2025-04,wildfires,Australia,GDACS,25
+2025-04,wildfires,Chad,GDACS,1
+2025-04,wildfires,Cuba,GDACS,2
+2025-04,wildfires,Georgia,IRWIN,1
+2025-04,wildfires,Kazakhstan,GDACS,1
+2025-04,wildfires,Laos,GDACS,1
+2025-04,wildfires,Mexico,GDACS,10
+2025-04,wildfires,Mongolia,GDACS,2
+2025-04,wildfires,Russia,GDACS,38
+2025-04,wildfires,Sudan,GDACS,1
+2025-04,wildfires,United States,IRWIN,166
+2025-05,floods,,GDACS,1
+2025-05,floods,Afghanistan,GDACS,1
+2025-05,floods,Algeria,GDACS,1
+2025-05,floods,Argentina,GDACS,2
+2025-05,floods,Australia,GDACS,1
+2025-05,floods,Austria,GDACS,1
+2025-05,floods,Bangladesh,GDACS,1
+2025-05,floods,Brazil,GDACS,2
+2025-05,floods,Cambodia,GDACS,1
+2025-05,floods,Canada,GDACS,1
+2025-05,floods,China,GDACS,1
+2025-05,floods,Colombia,GDACS,1
+2025-05,floods,Costa Rica,GDACS,1
+2025-05,floods,Cote d'Ivoire,GDACS,1
+2025-05,floods,Croatia,GDACS,1
+2025-05,floods,Dominican Republic,GDACS,1
+2025-05,floods,El Salvador,GDACS,1
+2025-05,floods,France,GDACS,2
+2025-05,floods,Germany,GDACS,2
+2025-05,floods,Ghana,GDACS,1
+2025-05,floods,Haiti,GDACS,1
+2025-05,floods,India,GDACS,1
+2025-05,floods,Indonesia,GDACS,2
+2025-05,floods,Italy,GDACS,1
+2025-05,floods,Jordan,GDACS,1
+2025-05,floods,Kenya,GDACS,1
+2025-05,floods,Mexico,GDACS,3
+2025-05,floods,Moldova,GDACS,1
+2025-05,floods,Nigeria,GDACS,1
+2025-05,floods,Pakistan,GDACS,1
+2025-05,floods,Paraguay,GDACS,1
+2025-05,floods,Peru,GDACS,1
+2025-05,floods,Romania,GDACS,2
+2025-05,floods,Serbia,GDACS,1
+2025-05,floods,Slovakia,GDACS,2
+2025-05,floods,Slovenia,GDACS,1
+2025-05,floods,Somalia,GDACS,1
+2025-05,floods,Spain,GDACS,1
+2025-05,floods,Tanzania,GDACS,1
+2025-05,floods,Thailand,GDACS,2
+2025-05,floods,Turkey,GDACS,1
+2025-05,floods,Vietnam,GDACS,1
+2025-05,severeStorms,,JTWC,2
+2025-05,volcanoes,Russia,SIVolcano,1
+2025-05,wildfires,Australia,GDACS,77
+2025-05,wildfires,Canada,GDACS,57
+2025-05,wildfires,Democratic Republic of Congo,GDACS,3
+2025-05,wildfires,Georgia,IRWIN,1
+2025-05,wildfires,Mexico,GDACS,11
+2025-05,wildfires,Mongolia,GDACS,1
+2025-05,wildfires,Myanmar,GDACS,1
+2025-05,wildfires,Russia,GDACS,128
+2025-05,wildfires,Sudan,GDACS,2
+2025-05,wildfires,United States,GDACS,1
+2025-05,wildfires,United States,IRWIN,57
+2025-06,floods,,GDACS,1
+2025-06,floods,Afghanistan,GDACS,1
+2025-06,floods,Algeria,GDACS,1
+2025-06,floods,Andorra,GDACS,1
+2025-06,floods,Australia,GDACS,1
+2025-06,floods,Austria,GDACS,1
+2025-06,floods,Brazil,GDACS,1
+2025-06,floods,Cameroon,GDACS,1
+2025-06,floods,Chile,GDACS,1
+2025-06,floods,China,GDACS,1
+2025-06,floods,Colombia,GDACS,1
+2025-06,floods,Czech Republic,GDACS,1
+2025-06,floods,Democratic Republic of Congo,GDACS,1
+2025-06,floods,Ecuador,GDACS,1
+2025-06,floods,El Salvador,GDACS,1
+2025-06,floods,France,GDACS,3
+2025-06,floods,Germany,GDACS,1
+2025-06,floods,Guatemala,GDACS,1
+2025-06,floods,India,GDACS,1
+2025-06,floods,Italy,GDACS,1
+2025-06,floods,Kyrgyzstan,GDACS,1
+2025-06,floods,Mexico,GDACS,1
+2025-06,floods,Nepal,GDACS,1
+2025-06,floods,New Zealand,GDACS,1
+2025-06,floods,Nigeria,GDACS,1
+2025-06,floods,Pakistan,GDACS,1
+2025-06,floods,Peru,GDACS,1
+2025-06,floods,Philippines,GDACS,2
+2025-06,floods,Poland,GDACS,1
+2025-06,floods,South Africa,GDACS,1
+2025-06,floods,Spain,GDACS,3
+2025-06,floods,Thailand,GDACS,1
+2025-06,floods,Turkey,GDACS,1
+2025-06,floods,United States,GDACS,1
+2025-06,floods,Uruguay,GDACS,1
+2025-06,floods,Venezuela,GDACS,1
+2025-06,floods,Vietnam,GDACS,1
+2025-06,severeStorms,,JTWC,7
+2025-06,severeStorms,,NOAA_NHC,2
+2025-06,volcanoes,Japan,SIVolcano,1
+2025-06,wildfires,Albania,GDACS,1
+2025-06,wildfires,Angola,GDACS,1
+2025-06,wildfires,Australia,GDACS,59
+2025-06,wildfires,Canada,GDACS,52
+2025-06,wildfires,China,GDACS,1
+2025-06,wildfires,Democratic Republic of Congo,GDACS,6
+2025-06,wildfires,Georgia,IRWIN,3
+2025-06,wildfires,Greece,GDACS,2
+2025-06,wildfires,Mexico,GDACS,1
+2025-06,wildfires,Russia,GDACS,24
+2025-06,wildfires,Tanzania,GDACS,1
+2025-06,wildfires,Turkey,GDACS,1
+2025-06,wildfires,United Kingdom,GDACS,1
+2025-06,wildfires,United States,GDACS,5
+2025-06,wildfires,United States,IRWIN,102
+2025-07,floods,,GDACS,1
+2025-07,floods,Belarus,GDACS,2
+2025-07,floods,Croatia,GDACS,1
+2025-07,floods,Czech Republic,GDACS,1
+2025-07,floods,Fiji,GDACS,1
+2025-07,floods,France,GDACS,3
+2025-07,floods,Germany,GDACS,2
+2025-07,floods,Guatemala,GDACS,1
+2025-07,floods,India,GDACS,2
+2025-07,floods,Indonesia,GDACS,1
+2025-07,floods,Iran,GDACS,1
+2025-07,floods,Italy,GDACS,2
+2025-07,floods,Japan,GDACS,1
+2025-07,floods,Kyrgyzstan,GDACS,1
+2025-07,floods,Laos,GDACS,2
+2025-07,floods,Mexico,GDACS,1
+2025-07,floods,Moldova,GDACS,1
+2025-07,floods,Nepal,GDACS,1
+2025-07,floods,New Zealand,GDACS,1
+2025-07,floods,Nigeria,GDACS,1
+2025-07,floods,Pakistan,GDACS,1
+2025-07,floods,Philippines,GDACS,2
+2025-07,floods,Poland,GDACS,2
+2025-07,floods,Romania,GDACS,2
+2025-07,floods,Senegal,GDACS,1
+2025-07,floods,South Korea,GDACS,1
+2025-07,floods,South Sudan,GDACS,1
+2025-07,floods,Spain,GDACS,2
+2025-07,floods,Sudan,GDACS,2
+2025-07,floods,Thailand,GDACS,1
+2025-07,floods,Turkey,GDACS,2
+2025-07,floods,Ukraine,GDACS,2
+2025-07,floods,United States,GDACS,1
+2025-07,floods,Venezuela,GDACS,2
+2025-07,floods,Vietnam,GDACS,1
+2025-07,floods,Yemen,GDACS,1
+2025-07,seaLakeIce,,NATICE,4
+2025-07,severeStorms,,JTWC,12
+2025-07,severeStorms,,NOAA_NHC,1
+2025-07,volcanoes,El Salvador,SIVolcano,1
+2025-07,volcanoes,Iceland,SIVolcano,1
+2025-07,volcanoes,Nicaragua,SIVolcano,1
+2025-07,wildfires,Albania,GDACS,2
+2025-07,wildfires,Angola,GDACS,27
+2025-07,wildfires,Australia,GDACS,62
+2025-07,wildfires,Bolivia,GDACS,6
+2025-07,wildfires,Bosnia and Herzegovina,GDACS,1
+2025-07,wildfires,Brazil,GDACS,6
+2025-07,wildfires,Bulgaria,GDACS,2
+2025-07,wildfires,Canada,GDACS,130
+2025-07,wildfires,Democratic Republic of Congo,GDACS,42
+2025-07,wildfires,Greece,GDACS,1
+2025-07,wildfires,Indonesia,GDACS,2
+2025-07,wildfires,North Macedonia,GDACS,3
+2025-07,wildfires,Portugal,GDACS,2
+2025-07,wildfires,Russia,GDACS,6
+2025-07,wildfires,South Africa,GDACS,1
+2025-07,wildfires,Spain,GDACS,1
+2025-07,wildfires,Syria,GDACS,3
+2025-07,wildfires,Tanzania,GDACS,3
+2025-07,wildfires,Turkey,GDACS,4
+2025-07,wildfires,United States,GDACS,15
+2025-07,wildfires,United States,IRWIN,126
+2025-07,wildfires,Zambia,GDACS,1
+2025-08,floods,,GDACS,1
+2025-08,floods,Afghanistan,GDACS,1
+2025-08,floods,Argentina,GDACS,1
+2025-08,floods,Australia,GDACS,2
+2025-08,floods,Austria,GDACS,1
+2025-08,floods,Bosnia and Herzegovina,GDACS,1
+2025-08,floods,Brazil,GDACS,1
+2025-08,floods,Cameroon,GDACS,1
+2025-08,floods,Canada,GDACS,1
+2025-08,floods,Central African Republic,GDACS,1
+2025-08,floods,China,GDACS,1
+2025-08,floods,Colombia,GDACS,2
+2025-08,floods,Croatia,GDACS,1
+2025-08,floods,Democratic Republic of Congo,GDACS,1
+2025-08,floods,El Salvador,GDACS,1
+2025-08,floods,France,GDACS,1
+2025-08,floods,Guinea,GDACS,1
+2025-08,floods,Hungary,GDACS,1
+2025-08,floods,Iceland,GDACS,1
+2025-08,floods,India,GDACS,1
+2025-08,floods,Indonesia,GDACS,1
+2025-08,floods,Italy,GDACS,1
+2025-08,floods,Japan,GDACS,2
+2025-08,floods,Laos,GDACS,2
+2025-08,floods,Mauritania,GDACS,1
+2025-08,floods,Mexico,GDACS,1
+2025-08,floods,Myanmar,GDACS,2
+2025-08,floods,Netherlands,GDACS,1
+2025-08,floods,Nigeria,GDACS,1
+2025-08,floods,North Macedonia,GDACS,1
+2025-08,floods,Pakistan,GDACS,1
+2025-08,floods,Philippines,GDACS,1
+2025-08,floods,Poland,GDACS,1
+2025-08,floods,Romania,GDACS,1
+2025-08,floods,Senegal,GDACS,1
+2025-08,floods,Slovenia,GDACS,1
+2025-08,floods,South Korea,GDACS,1
+2025-08,floods,Spain,GDACS,1
+2025-08,floods,Sudan,GDACS,1
+2025-08,floods,Thailand,GDACS,1
+2025-08,floods,Uganda,GDACS,1
+2025-08,floods,Venezuela,GDACS,1
+2025-08,floods,Vietnam,GDACS,2
+2025-08,floods,Yemen,GDACS,1
+2025-08,seaLakeIce,,NATICE,1
+2025-08,severeStorms,,EO,2
+2025-08,severeStorms,,JTWC,8
+2025-08,severeStorms,,NOAA_NHC,2
+2025-08,volcanoes,Colombia,SIVolcano,1
+2025-08,volcanoes,Indonesia,SIVolcano,1
+2025-08,volcanoes,New Zealand,SIVolcano,1
+2025-08,volcanoes,Papua New Guinea,SIVolcano,1
+2025-08,volcanoes,Russia,EO,1
+2025-08,volcanoes,Russia,SIVolcano,1
+2025-08,wildfires,Albania,GDACS,1
+2025-08,wildfires,Angola,GDACS,46
+2025-08,wildfires,Australia,GDACS,122
+2025-08,wildfires,Bolivia,GDACS,3
+2025-08,wildfires,Botswana,GDACS,3
+2025-08,wildfires,Brazil,GDACS,66
+2025-08,wildfires,Canada,GDACS,37
+2025-08,wildfires,Democratic Republic of Congo,GDACS,43
+2025-08,wildfires,France,GDACS,2
+2025-08,wildfires,Greece,GDACS,2
+2025-08,wildfires,Italy,GDACS,1
+2025-08,wildfires,Kazakhstan,GDACS,1
+2025-08,wildfires,Montenegro,GDACS,2
+2025-08,wildfires,Mozambique,GDACS,20
+2025-08,wildfires,Portugal,GDACS,7
+2025-08,wildfires,Russia,GDACS,1
+2025-08,wildfires,Spain,GDACS,13
+2025-08,wildfires,Tanzania,GDACS,9
+2025-08,wildfires,United States,GDACS,16
+2025-08,wildfires,United States,IRWIN,118
+2025-08,wildfires,Zambia,GDACS,68
+2025-08,wildfires,Zimbabwe,GDACS,2
+2025-09,floods,,GDACS,2
+2025-09,floods,Algeria,GDACS,1
+2025-09,floods,Azerbaijan,GDACS,1
+2025-09,floods,Bangladesh,GDACS,1
+2025-09,floods,Belgium,GDACS,1
+2025-09,floods,Brazil,GDACS,1
+2025-09,floods,Cambodia,GDACS,1
+2025-09,floods,Canada,GDACS,1
+2025-09,floods,China,GDACS,1
+2025-09,floods,Colombia,GDACS,2
+2025-09,floods,Costa Rica,GDACS,2
+2025-09,floods,Croatia,GDACS,1
+2025-09,floods,Cuba,GDACS,1
+2025-09,floods,Dominican Republic,GDACS,1
+2025-09,floods,El Salvador,GDACS,1
+2025-09,floods,France,GDACS,2
+2025-09,floods,Georgia,GDACS,1
+2025-09,floods,Germany,GDACS,1
+2025-09,floods,Guatemala,GDACS,2
+2025-09,floods,Haiti,GDACS,1
+2025-09,floods,Honduras,GDACS,1
+2025-09,floods,Iceland,GDACS,1
+2025-09,floods,Indonesia,GDACS,1
+2025-09,floods,Iran,GDACS,1
+2025-09,floods,Italy,GDACS,1
+2025-09,floods,Japan,GDACS,2
+2025-09,floods,Laos,GDACS,1
+2025-09,floods,Malaysia,GDACS,1
+2025-09,floods,Nicaragua,GDACS,1
+2025-09,floods,Philippines,GDACS,1
+2025-09,floods,Poland,GDACS,1
+2025-09,floods,Senegal,GDACS,1
+2025-09,floods,Slovenia,GDACS,1
+2025-09,floods,South Korea,GDACS,1
+2025-09,floods,Spain,GDACS,2
+2025-09,floods,Sudan,GDACS,1
+2025-09,floods,Thailand,GDACS,1
+2025-09,floods,Turkey,GDACS,1
+2025-09,floods,Ukraine,GDACS,1
+2025-09,floods,United States,GDACS,1
+2025-09,floods,Vietnam,GDACS,1
+2025-09,floods,Yemen,GDACS,1
+2025-09,seaLakeIce,,NATICE,4
+2025-09,severeStorms,,JTWC,10
+2025-09,severeStorms,,NOAA_NHC,3
+2025-09,volcanoes,Japan,SIVolcano,1
+2025-09,volcanoes,Philippines,SIVolcano,1
+2025-09,wildfires,Angola,GDACS,11
+2025-09,wildfires,Australia,GDACS,97
+2025-09,wildfires,Bolivia,GDACS,4
+2025-09,wildfires,Botswana,GDACS,5
+2025-09,wildfires,Brazil,GDACS,110
+2025-09,wildfires,Canada,GDACS,3
+2025-09,wildfires,Madagascar,GDACS,2
+2025-09,wildfires,Mozambique,GDACS,5
+2025-09,wildfires,Namibia,GDACS,7
+2025-09,wildfires,South Africa,GDACS,1
+2025-09,wildfires,Tanzania,GDACS,3
+2025-09,wildfires,United States,GDACS,5
+2025-09,wildfires,United States,IRWIN,55
+2025-09,wildfires,Zambia,GDACS,10
+2025-10,floods,,GDACS,2
+2025-10,floods,Algeria,GDACS,2
+2025-10,floods,Argentina,GDACS,1
+2025-10,floods,Bhutan,GDACS,1
+2025-10,floods,Brazil,GDACS,1
+2025-10,floods,Bulgaria,GDACS,1
+2025-10,floods,Canada,GDACS,1
+2025-10,floods,Chad,GDACS,1
+2025-10,floods,China,GDACS,2
+2025-10,floods,Colombia,GDACS,1
+2025-10,floods,Costa Rica,GDACS,1
+2025-10,floods,Cuba,GDACS,1
+2025-10,floods,Democratic Republic of Congo,GDACS,1
+2025-10,floods,Dominican Republic,GDACS,1
+2025-10,floods,El Salvador,GDACS,1
+2025-10,floods,France,GDACS,2
+2025-10,floods,Georgia,GDACS,1
+2025-10,floods,Guatemala,GDACS,2
+2025-10,floods,India,GDACS,1
+2025-10,floods,Italy,GDACS,1
+2025-10,floods,Kenya,GDACS,1
+2025-10,floods,Malaysia,GDACS,3
+2025-10,floods,Nepal,GDACS,1
+2025-10,floods,New Zealand,GDACS,1
+2025-10,floods,North Macedonia,GDACS,1
+2025-10,floods,Panama,GDACS,2
+2025-10,floods,Papua New Guinea,GDACS,1
+2025-10,floods,Philippines,GDACS,2
+2025-10,floods,Portugal,GDACS,1
+2025-10,floods,Romania,GDACS,1
+2025-10,floods,Spain,GDACS,2
+2025-10,floods,Sudan,GDACS,1
+2025-10,floods,Turkey,GDACS,1
+2025-10,floods,Uganda,GDACS,1
+2025-10,floods,United States,GDACS,1
+2025-10,floods,Venezuela,GDACS,1
+2025-10,floods,Vietnam,GDACS,1
+2025-10,seaLakeIce,,NATICE,2
+2025-10,severeStorms,,JTWC,11
+2025-10,severeStorms,,NOAA_NHC,4
+2025-10,wildfires,Australia,GDACS,39
+2025-10,wildfires,Botswana,GDACS,2
+2025-10,wildfires,Brazil,GDACS,5
+2025-10,wildfires,United States,IRWIN,20
+2025-11,floods,Albania,GDACS,1
+2025-11,floods,Angola,GDACS,1
+2025-11,floods,Australia,GDACS,2
+2025-11,floods,Bolivia,GDACS,1
+2025-11,floods,Brazil,GDACS,1
+2025-11,floods,Bulgaria,GDACS,1
+2025-11,floods,Cambodia,GDACS,1
+2025-11,floods,Costa Rica,GDACS,1
+2025-11,floods,Democratic Republic of Congo,GDACS,1
+2025-11,floods,France,GDACS,1
+2025-11,floods,India,GDACS,1
+2025-11,floods,Indonesia,GDACS,1
+2025-11,floods,Iran,GDACS,1
+2025-11,floods,Iraq,GDACS,1
+2025-11,floods,Ireland,GDACS,1
+2025-11,floods,Israel,GDACS,2
+2025-11,floods,Jordan,GDACS,1
+2025-11,floods,Lebanon,GDACS,1
+2025-11,floods,Libya,GDACS,1
+2025-11,floods,Malaysia,GDACS,2
+2025-11,floods,Mexico,GDACS,2
+2025-11,floods,Montenegro,GDACS,1
+2025-11,floods,North Macedonia,GDACS,1
+2025-11,floods,Panama,GDACS,1
+2025-11,floods,Philippines,GDACS,1
+2025-11,floods,Portugal,GDACS,2
+2025-11,floods,Serbia,GDACS,1
+2025-11,floods,Slovakia,GDACS,1
+2025-11,floods,Slovenia,GDACS,1
+2025-11,floods,South Africa,GDACS,2
+2025-11,floods,Sri Lanka,GDACS,2
+2025-11,floods,Thailand,GDACS,1
+2025-11,floods,Turkey,GDACS,1
+2025-11,floods,United States,GDACS,1
+2025-11,floods,Vietnam,GDACS,1
+2025-11,severeStorms,,JTWC,6
+2025-11,volcanoes,Chile,SIVolcano,1
+2025-11,volcanoes,Ethiopia,EO,1
+2025-11,volcanoes,India,SIVolcano,1
+2025-11,volcanoes,Papua New Guinea,SIVolcano,1
+2025-11,wildfires,Argentina,GDACS,6
+2025-11,wildfires,Australia,GDACS,74
+2025-11,wildfires,Azerbaijan,GDACS,1
+2025-11,wildfires,Benin,GDACS,6
+2025-11,wildfires,Brazil,GDACS,2
+2025-11,wildfires,Burkina Faso,GDACS,6
+2025-11,wildfires,Cameroon,GDACS,2
+2025-11,wildfires,Central African Republic,GDACS,5
+2025-11,wildfires,Chad,GDACS,9
+2025-11,wildfires,China,GDACS,1
+2025-11,wildfires,Cote d'Ivoire,GDACS,3
+2025-11,wildfires,Democratic Republic of Congo,GDACS,2
+2025-11,wildfires,Ecuador,GDACS,1
+2025-11,wildfires,Ethiopia,GDACS,1
+2025-11,wildfires,Ghana,GDACS,3
+2025-11,wildfires,India,GDACS,10
+2025-11,wildfires,Madagascar,GDACS,4
+2025-11,wildfires,Mali,GDACS,2
+2025-11,wildfires,Mauritania,GDACS,3
+2025-11,wildfires,Mozambique,GDACS,3
+2025-11,wildfires,Namibia,GDACS,2
+2025-11,wildfires,Nigeria,GDACS,11
+2025-11,wildfires,South Africa,GDACS,2
+2025-11,wildfires,Sudan,GDACS,113
+2025-11,wildfires,Tanzania,GDACS,3
+2025-11,wildfires,Uganda,GDACS,2
+2025-11,wildfires,United States,IRWIN,26
+2025-12,floods,Afghanistan,GDACS,1
+2025-12,floods,Algeria,GDACS,1
+2025-12,floods,Argentina,GDACS,2
+2025-12,floods,Australia,GDACS,1
+2025-12,floods,Bolivia,GDACS,1
+2025-12,floods,Brazil,GDACS,1
+2025-12,floods,Bulgaria,GDACS,1
+2025-12,floods,Canada,GDACS,1
+2025-12,floods,Colombia,GDACS,2
+2025-12,floods,Cuba,GDACS,1
+2025-12,floods,Cyprus,GDACS,1
+2025-12,floods,Democratic Republic of Congo,GDACS,1
+2025-12,floods,France,GDACS,2
+2025-12,floods,Indonesia,GDACS,3
+2025-12,floods,Iran,GDACS,1
+2025-12,floods,Iraq,GDACS,2
+2025-12,floods,Ireland,GDACS,1
+2025-12,floods,Israel,GDACS,2
+2025-12,floods,Italy,GDACS,1
+2025-12,floods,Jordan,GDACS,1
+2025-12,floods,Libya,GDACS,1
+2025-12,floods,Malaysia,GDACS,1
+2025-12,floods,Mexico,GDACS,1
+2025-12,floods,Morocco,GDACS,1
+2025-12,floods,Mozambique,GDACS,1
+2025-12,floods,Paraguay,GDACS,1
+2025-12,floods,Peru,GDACS,1
+2025-12,floods,South Africa,GDACS,1
+2025-12,floods,Spain,GDACS,2
+2025-12,floods,Tanzania,GDACS,1
+2025-12,floods,United States,GDACS,2
+2025-12,floods,Vietnam,GDACS,1
+2025-12,severeStorms,,JTWC,4
+2025-12,volcanoes,,SIVolcano,1
+2025-12,volcanoes,Colombia,SIVolcano,1
+2025-12,volcanoes,Peru,SIVolcano,1
+2025-12,volcanoes,Vanuatu,SIVolcano,1
+2025-12,wildfires,Argentina,GDACS,8
+2025-12,wildfires,Australia,GDACS,71
+2025-12,wildfires,Benin,GDACS,11
+2025-12,wildfires,Burkina Faso,GDACS,12
+2025-12,wildfires,Cambodia,GDACS,1
+2025-12,wildfires,Cameroon,GDACS,4
+2025-12,wildfires,Central African Republic,GDACS,122
+2025-12,wildfires,Chad,GDACS,13
+2025-12,wildfires,Colombia,GDACS,2
+2025-12,wildfires,Cote d'Ivoire,GDACS,13
+2025-12,wildfires,Democratic Republic of Congo,GDACS,5
+2025-12,wildfires,Ethiopia,GDACS,6
+2025-12,wildfires,Ghana,GDACS,14
+2025-12,wildfires,India,GDACS,8
+2025-12,wildfires,Madagascar,GDACS,1
+2025-12,wildfires,Mali,GDACS,3
+2025-12,wildfires,Niger,GDACS,2
+2025-12,wildfires,Nigeria,GDACS,31
+2025-12,wildfires,Senegal,GDACS,1
+2025-12,wildfires,South Africa,GDACS,2
+2025-12,wildfires,Sudan,GDACS,290
+2025-12,wildfires,Tanzania,GDACS,1
+2025-12,wildfires,Togo,GDACS,2
+2025-12,wildfires,United States,IRWIN,31
+2025-12,wildfires,Venezuela,GDACS,1
+2026-01,floods,Argentina,GDACS,2
+2026-01,floods,Australia,GDACS,2
+2026-01,floods,Belgium,GDACS,1
+2026-01,floods,Bosnia and Herzegovina,GDACS,1
+2026-01,floods,Bulgaria,GDACS,2
+2026-01,floods,Canada,GDACS,2
+2026-01,floods,Chile,GDACS,1
+2026-01,floods,Colombia,GDACS,2
+2026-01,floods,Democratic Republic of Congo,GDACS,2
+2026-01,floods,Dominican Republic,GDACS,1
+2026-01,floods,Ecuador,GDACS,1
+2026-01,floods,El Salvador,GDACS,1
+2026-01,floods,France,GDACS,1
+2026-01,floods,Indonesia,GDACS,1
+2026-01,floods,Ireland,GDACS,1
+2026-01,floods,Israel,GDACS,1
+2026-01,floods,Italy,GDACS,2
+2026-01,floods,Kosovo,GDACS,1
+2026-01,floods,Madagascar,GDACS,1
+2026-01,floods,Malaysia,GDACS,1
+2026-01,floods,Mexico,GDACS,1
+2026-01,floods,Montenegro,GDACS,1
+2026-01,floods,Morocco,GDACS,1
+2026-01,floods,Mozambique,GDACS,1
+2026-01,floods,New Zealand,GDACS,1
+2026-01,floods,North Macedonia,GDACS,1
+2026-01,floods,Peru,GDACS,1
+2026-01,floods,Philippines,GDACS,2
+2026-01,floods,Romania,GDACS,1
+2026-01,floods,South Africa,GDACS,1
+2026-01,floods,Spain,GDACS,2
+2026-01,floods,Syria,GDACS,2
+2026-01,floods,Tunisia,GDACS,1
+2026-01,floods,Turkey,GDACS,1
+2026-01,floods,United Kingdom,GDACS,1
+2026-01,floods,Zambia,GDACS,1
+2026-01,seaLakeIce,,NATICE,1
+2026-01,severeStorms,,JTWC,9
+2026-01,volcanoes,Nicaragua,SIVolcano,1
+2026-01,volcanoes,Philippines,EO,1
+2026-01,volcanoes,Vanuatu,SIVolcano,1
+2026-01,wildfires,Argentina,GDACS,3
+2026-01,wildfires,Australia,GDACS,45
+2026-01,wildfires,Benin,GDACS,14
+2026-01,wildfires,Brazil,GDACS,3
+2026-01,wildfires,Burkina Faso,GDACS,12
+2026-01,wildfires,Cambodia,GDACS,11
+2026-01,wildfires,Cameroon,GDACS,3
+2026-01,wildfires,Central African Republic,GDACS,146
+2026-01,wildfires,Chad,GDACS,12
+2026-01,wildfires,Chile,GDACS,4
+2026-01,wildfires,China,GDACS,1
+2026-01,wildfires,Cote d'Ivoire,GDACS,6
+2026-01,wildfires,Democratic Republic of Congo,GDACS,11
+2026-01,wildfires,Ethiopia,GDACS,7
+2026-01,wildfires,Gambia,GDACS,2
+2026-01,wildfires,Georgia,IRWIN,1
+2026-01,wildfires,Ghana,GDACS,64
+2026-01,wildfires,Guinea,GDACS,11
+2026-01,wildfires,Mali,GDACS,4
+2026-01,wildfires,Myanmar,GDACS,2
+2026-01,wildfires,Niger,GDACS,1
+2026-01,wildfires,Nigeria,GDACS,47
+2026-01,wildfires,Senegal,GDACS,24
+2026-01,wildfires,Sierra Leone,GDACS,1
+2026-01,wildfires,South Africa,GDACS,10
+2026-01,wildfires,Sudan,GDACS,174
+2026-01,wildfires,Togo,GDACS,7
+2026-01,wildfires,Uganda,GDACS,4
+2026-01,wildfires,United States,IRWIN,97
+2026-01,wildfires,Venezuela,GDACS,3
+2026-02,floods,Afghanistan,GDACS,1
+2026-02,floods,Algeria,GDACS,1
+2026-02,floods,Argentina,GDACS,2
+2026-02,floods,Brazil,GDACS,2
+2026-02,floods,Chile,GDACS,1
+2026-02,floods,Democratic Republic of Congo,GDACS,1
+2026-02,floods,Ecuador,GDACS,1
+2026-02,floods,Fiji,GDACS,1
+2026-02,floods,France,GDACS,1
+2026-02,floods,Ireland,GDACS,1
+2026-02,floods,Italy,GDACS,1
+2026-02,floods,Kenya,GDACS,1
+2026-02,floods,Malaysia,GDACS,1
+2026-02,floods,Mexico,GDACS,1
+2026-02,floods,Montenegro,GDACS,1
+2026-02,floods,New Zealand,GDACS,1
+2026-02,floods,North Macedonia,GDACS,1
+2026-02,floods,Peru,GDACS,2
+2026-02,floods,Philippines,GDACS,1
+2026-02,floods,Portugal,GDACS,1
+2026-02,floods,Romania,GDACS,1
+2026-02,floods,South Africa,GDACS,1
+2026-02,floods,Syria,GDACS,1
+2026-02,floods,Turkey,GDACS,1
+2026-02,floods,Ukraine,GDACS,1
+2026-02,floods,United States,GDACS,1
+2026-02,floods,Zambia,GDACS,1
+2026-02,seaLakeIce,,NATICE,1
+2026-02,severeStorms,,JTWC,5
+2026-02,volcanoes,Australia,SIVolcano,1
+2026-02,volcanoes,Chile,SIVolcano,1
+2026-02,volcanoes,Nicaragua,SIVolcano,1
+2026-02,wildfires,Argentina,GDACS,1
+2026-02,wildfires,Benin,GDACS,4
+2026-02,wildfires,Brazil,GDACS,4
+2026-02,wildfires,Burkina Faso,GDACS,3
+2026-02,wildfires,Cambodia,GDACS,23
+2026-02,wildfires,Cameroon,GDACS,13
+2026-02,wildfires,Central African Republic,GDACS,105
+2026-02,wildfires,Chad,GDACS,9
+2026-02,wildfires,Chile,GDACS,1
+2026-02,wildfires,Colombia,GDACS,2
+2026-02,wildfires,Costa Rica,GDACS,1
+2026-02,wildfires,Cote d'Ivoire,GDACS,2
+2026-02,wildfires,Democratic Republic of Congo,GDACS,52
+2026-02,wildfires,Ethiopia,GDACS,22
+2026-02,wildfires,France,GDACS,1
+2026-02,wildfires,Georgia,IRWIN,8
+2026-02,wildfires,Ghana,GDACS,1
+2026-02,wildfires,Guinea,GDACS,9
+2026-02,wildfires,India,GDACS,3
+2026-02,wildfires,Mali,GDACS,5
+2026-02,wildfires,Mexico,GDACS,1
+2026-02,wildfires,Myanmar,GDACS,29
+2026-02,wildfires,Niger,GDACS,1
+2026-02,wildfires,Nigeria,GDACS,8
+2026-02,wildfires,Senegal,GDACS,13
+2026-02,wildfires,South Africa,GDACS,1
+2026-02,wildfires,Sudan,GDACS,40
+2026-02,wildfires,Thailand,GDACS,2
+2026-02,wildfires,United States,GDACS,4
+2026-02,wildfires,United States,IRWIN,327
+2026-02,wildfires,Venezuela,GDACS,25
+2026-03,floods,Afghanistan,GDACS,1
+2026-03,floods,Algeria,GDACS,1
+2026-03,floods,Angola,GDACS,1
+2026-03,floods,Argentina,GDACS,2
+2026-03,floods,Azerbaijan,GDACS,1
+2026-03,floods,Bosnia and Herzegovina,GDACS,1
+2026-03,floods,Canada,GDACS,1
+2026-03,floods,Chile,GDACS,1
+2026-03,floods,Colombia,GDACS,1
+2026-03,floods,Democratic Republic of Congo,GDACS,1
+2026-03,floods,Ethiopia,GDACS,1
+2026-03,floods,Indonesia,GDACS,1
+2026-03,floods,Iran,GDACS,1
+2026-03,floods,Iraq,GDACS,1
+2026-03,floods,Israel,GDACS,1
+2026-03,floods,Italy,GDACS,2
+2026-03,floods,Kenya,GDACS,2
+2026-03,floods,Libya,GDACS,1
+2026-03,floods,Namibia,GDACS,1
+2026-03,floods,New Zealand,GDACS,1
+2026-03,floods,Oman,GDACS,1
+2026-03,floods,Pakistan,GDACS,1
+2026-03,floods,Paraguay,GDACS,1
+2026-03,floods,Peru,GDACS,2
+2026-03,floods,Russia,GDACS,1
+2026-03,floods,Spain,GDACS,2
+2026-03,floods,Syria,GDACS,1
+2026-03,floods,Tanzania,GDACS,1
+2026-03,floods,Turkey,GDACS,1
+2026-03,floods,United States,GDACS,2
+2026-03,floods,Zimbabwe,GDACS,1
+2026-03,severeStorms,,EO,1
+2026-03,severeStorms,,JTWC,4
+2026-03,volcanoes,Japan,SIVolcano,1
+2026-03,wildfires,Australia,GDACS,14
+2026-03,wildfires,Bangladesh,GDACS,7
+2026-03,wildfires,Brazil,GDACS,1
+2026-03,wildfires,Central African Republic,GDACS,9
+2026-03,wildfires,Chad,GDACS,2
+2026-03,wildfires,Chile,GDACS,3
+2026-03,wildfires,China,GDACS,81
+2026-03,wildfires,Colombia,GDACS,8
+2026-03,wildfires,Democratic Republic of Congo,GDACS,28
+2026-03,wildfires,Ethiopia,GDACS,5
+2026-03,wildfires,Georgia,IRWIN,29
+2026-03,wildfires,Guinea,GDACS,1
+2026-03,wildfires,India,GDACS,41
+2026-03,wildfires,Indonesia,GDACS,1
+2026-03,wildfires,Kazakhstan,GDACS,2
+2026-03,wildfires,Laos,GDACS,53
+2026-03,wildfires,Liberia,GDACS,3
+2026-03,wildfires,Mali,GDACS,1
+2026-03,wildfires,Mauritania,GDACS,1
+2026-03,wildfires,Myanmar,GDACS,120
+2026-03,wildfires,Nigeria,GDACS,1
+2026-03,wildfires,Russia,GDACS,5
+2026-03,wildfires,Senegal,GDACS,2
+2026-03,wildfires,Sierra Leone,GDACS,6
+2026-03,wildfires,Sudan,GDACS,8
+2026-03,wildfires,Thailand,GDACS,91
+2026-03,wildfires,United States,GDACS,7
+2026-03,wildfires,United States,IRWIN,350
+2026-03,wildfires,Venezuela,GDACS,17
+2026-04,floods,Afghanistan,GDACS,1
+2026-04,floods,Algeria,GDACS,2
+2026-04,floods,Bangladesh,GDACS,1
+2026-04,floods,Brazil,GDACS,1
+2026-04,floods,Canada,GDACS,1
+2026-04,floods,China,GDACS,1
+2026-04,floods,Colombia,GDACS,2
+2026-04,floods,Democratic Republic of Congo,GDACS,1
+2026-04,floods,Dominican Republic,GDACS,1
+2026-04,floods,France,GDACS,1
+2026-04,floods,India,GDACS,2
+2026-04,floods,Italy,GDACS,1
+2026-04,floods,Kenya,GDACS,1
+2026-04,floods,Kyrgyzstan,GDACS,1
+2026-04,floods,Mexico,GDACS,1
+2026-04,floods,New Zealand,GDACS,1
+2026-04,floods,Panama,GDACS,1
+2026-04,floods,Peru,GDACS,1
+2026-04,floods,Philippines,GDACS,1
+2026-04,floods,Somalia,GDACS,1
+2026-04,floods,South Africa,GDACS,1
+2026-04,floods,Spain,GDACS,2
+2026-04,floods,Tajikistan,GDACS,1
+2026-04,floods,Turkey,GDACS,2
+2026-04,floods,United States,GDACS,1
+2026-04,floods,Uzbekistan,GDACS,1
+2026-04,floods,Venezuela,GDACS,2
+2026-04,severeStorms,,EO,1
+2026-04,severeStorms,,JTWC,3
+2026-04,volcanoes,Costa Rica,SIVolcano,1
+2026-04,volcanoes,France,EO,1
+2026-04,volcanoes,Nicaragua,SIVolcano,1
+2026-04,wildfires,Australia,GDACS,126
+2026-04,wildfires,Bangladesh,GDACS,6
+2026-04,wildfires,Brazil,GDACS,1
+2026-04,wildfires,China,GDACS,10
+2026-04,wildfires,Cuba,GDACS,2
+2026-04,wildfires,Democratic Republic of Congo,GDACS,2
+2026-04,wildfires,Ethiopia,GDACS,1
+2026-04,wildfires,Georgia,IRWIN,6
+2026-04,wildfires,Guinea,GDACS,10
+2026-04,wildfires,Honduras,GDACS,1
+2026-04,wildfires,India,GDACS,38
+2026-04,wildfires,Laos,GDACS,44
+2026-04,wildfires,Mali,GDACS,1
+2026-04,wildfires,Mexico,GDACS,4
+2026-04,wildfires,Mongolia,GDACS,3
+2026-04,wildfires,Myanmar,GDACS,14
+2026-04,wildfires,Nepal,GDACS,3
+2026-04,wildfires,Nicaragua,GDACS,1
+2026-04,wildfires,Russia,GDACS,17
+2026-04,wildfires,Sierra Leone,GDACS,1
+2026-04,wildfires,Sudan,GDACS,10
+2026-04,wildfires,Thailand,GDACS,43
+2026-04,wildfires,United Kingdom,GDACS,1
+2026-04,wildfires,United States,GDACS,5
+2026-04,wildfires,United States,IRWIN,184
+2026-04,wildfires,Vanuatu,GDACS,1
+2026-04,wildfires,Venezuela,GDACS,3
+2026-04,wildfires,Vietnam,GDACS,4
+2026-05,floods,Afghanistan,GDACS,1
+2026-05,floods,Argentina,GDACS,1
+2026-05,floods,Australia,GDACS,1
+2026-05,floods,Austria,GDACS,3
+2026-05,floods,Bangladesh,GDACS,1
+2026-05,floods,Belgium,GDACS,1
+2026-05,floods,Brazil,GDACS,1
+2026-05,floods,Bulgaria,GDACS,1
+2026-05,floods,Canada,GDACS,1
+2026-05,floods,China,GDACS,1
+2026-05,floods,Colombia,GDACS,1
+2026-05,floods,Georgia,GDACS,1
+2026-05,floods,Germany,GDACS,2
+2026-05,floods,India,GDACS,1
+2026-05,floods,Italy,GDACS,1
+2026-05,floods,Kenya,GDACS,1
+2026-05,floods,Kyrgyzstan,GDACS,1
+2026-05,floods,Libya,GDACS,1
+2026-05,floods,Malaysia,GDACS,1
+2026-05,floods,Mexico,GDACS,2
+2026-05,floods,Moldova,GDACS,1
+2026-05,floods,New Zealand,GDACS,1
+2026-05,floods,Pakistan,GDACS,1
+2026-05,floods,Peru,GDACS,1
+2026-05,floods,Philippines,GDACS,1
+2026-05,floods,Romania,GDACS,1
+2026-05,floods,Russia,GDACS,1
+2026-05,floods,South Korea,GDACS,1
+2026-05,floods,Thailand,GDACS,1
+2026-05,floods,Uganda,GDACS,1
+2026-05,floods,United States,GDACS,1
+2026-05,floods,Vietnam,GDACS,1
+2026-05,floods,Yemen,GDACS,1
+2026-05,seaLakeIce,,NATICE,2
+2026-05,severeStorms,,EO,1
+2026-05,severeStorms,,JTWC,1
+2026-05,volcanoes,Japan,SIVolcano,1
+2026-05,volcanoes,Nicaragua,SIVolcano,1
+2026-05,volcanoes,Papua New Guinea,EO,1
+2026-05,volcanoes,Papua New Guinea,SIVolcano,1
+2026-05,volcanoes,Russia,SIVolcano,2
+2026-05,wildfires,Angola,GDACS,5
+2026-05,wildfires,Australia,GDACS,86
+2026-05,wildfires,Bolivia,GDACS,3
+2026-05,wildfires,Brazil,GDACS,1
+2026-05,wildfires,Canada,GDACS,4
+2026-05,wildfires,China,GDACS,1
+2026-05,wildfires,Democratic Republic of Congo,GDACS,26
+2026-05,wildfires,Ethiopia,GDACS,1
+2026-05,wildfires,Guinea,GDACS,1
+2026-05,wildfires,Honduras,GDACS,1
+2026-05,wildfires,India,GDACS,2
+2026-05,wildfires,Liberia,GDACS,1
+2026-05,wildfires,Mexico,GDACS,2
+2026-05,wildfires,Mongolia,GDACS,4
+2026-05,wildfires,Nicaragua,GDACS,2
+2026-05,wildfires,Russia,GDACS,42
+2026-05,wildfires,United States,GDACS,3
+2026-05,wildfires,United States,IRWIN,127
+2026-05,wildfires,Venezuela,GDACS,1
+2026-05,wildfires,Zambia,GDACS,2
+2026-06,floods,Algeria,GDACS,1
+2026-06,floods,Australia,GDACS,1
+2026-06,floods,Austria,GDACS,1
+2026-06,floods,Belgium,GDACS,1
+2026-06,floods,Bosnia and Herzegovina,GDACS,1
+2026-06,floods,Brazil,GDACS,2
+2026-06,floods,Bulgaria,GDACS,1
+2026-06,floods,Canada,GDACS,2
+2026-06,floods,China,GDACS,1
+2026-06,floods,Colombia,GDACS,1
+2026-06,floods,Croatia,GDACS,1
+2026-06,floods,Czech Republic,GDACS,1
+2026-06,floods,El Salvador,GDACS,1
+2026-06,floods,France,GDACS,1
+2026-06,floods,Georgia,GDACS,2
+2026-06,floods,Germany,GDACS,1
+2026-06,floods,Ghana,GDACS,1
+2026-06,floods,Guatemala,GDACS,1
+2026-06,floods,Honduras,GDACS,2
+2026-06,floods,Hungary,GDACS,1
+2026-06,floods,India,GDACS,1
+2026-06,floods,Indonesia,GDACS,1
+2026-06,floods,Iran,GDACS,1
+2026-06,floods,Italy,GDACS,2
+2026-06,floods,Japan,GDACS,1
+2026-06,floods,Kyrgyzstan,GDACS,2
+2026-06,floods,Malaysia,GDACS,1
+2026-06,floods,Mexico,GDACS,2
+2026-06,floods,Moldova,GDACS,1
+2026-06,floods,Myanmar,GDACS,2
+2026-06,floods,Netherlands,GDACS,1
+2026-06,floods,Nicaragua,GDACS,1
+2026-06,floods,Nigeria,GDACS,1
+2026-06,floods,North Macedonia,GDACS,1
+2026-06,floods,Pakistan,GDACS,1
+2026-06,floods,Paraguay,GDACS,1
+2026-06,floods,Peru,GDACS,2
+2026-06,floods,Philippines,GDACS,1
+2026-06,floods,Poland,GDACS,2
+2026-06,floods,Portugal,GDACS,1
+2026-06,floods,Romania,GDACS,1
+2026-06,floods,Russia,GDACS,1
+2026-06,floods,Slovakia,GDACS,1
+2026-06,floods,Slovenia,GDACS,1
+2026-06,floods,South Africa,GDACS,1
+2026-06,floods,South Korea,GDACS,1
+2026-06,floods,Spain,GDACS,1
+2026-06,floods,Thailand,GDACS,1
+2026-06,floods,Timor-Leste,GDACS,1
+2026-06,floods,Tunisia,GDACS,1
+2026-06,floods,Turkey,GDACS,2
+2026-06,floods,Ukraine,GDACS,1
+2026-06,floods,Venezuela,GDACS,1
+2026-06,floods,Vietnam,GDACS,1
+2026-06,seaLakeIce,,NATICE,1
+2026-06,severeStorms,,JTWC,5
+2026-06,severeStorms,,NOAA_NHC,1
+2026-06,volcanoes,Chile,SIVolcano,1
+2026-06,wildfires,Angola,GDACS,52
+2026-06,wildfires,Australia,GDACS,128
+2026-06,wildfires,Bolivia,GDACS,1
+2026-06,wildfires,Botswana,GDACS,4
+2026-06,wildfires,Brazil,GDACS,6
+2026-06,wildfires,Canada,GDACS,89
+2026-06,wildfires,Democratic Republic of Congo,GDACS,169
+2026-06,wildfires,Dominican Republic,GDACS,1
+2026-06,wildfires,Ethiopia,GDACS,3
+2026-06,wildfires,Namibia,GDACS,1
+2026-06,wildfires,Papua New Guinea,GDACS,1
+2026-06,wildfires,Russia,GDACS,39
+2026-06,wildfires,Spain,GDACS,1
+2026-06,wildfires,Sudan,GDACS,2
+2026-06,wildfires,Syria,GDACS,1
+2026-06,wildfires,Tanzania,GDACS,13
+2026-06,wildfires,United States,GDACS,14
+2026-06,wildfires,United States,IRWIN,169
+2026-06,wildfires,Zambia,GDACS,9
+2026-07,floods,Afghanistan,GDACS,1
+2026-07,floods,Argentina,GDACS,1
+2026-07,floods,Austria,GDACS,2
+2026-07,floods,Bangladesh,GDACS,1
+2026-07,floods,Belarus,GDACS,1
+2026-07,floods,Brazil,GDACS,1
+2026-07,floods,Bulgaria,GDACS,1
+2026-07,floods,Canada,GDACS,1
+2026-07,floods,Chile,GDACS,2
+2026-07,floods,China,GDACS,2
+2026-07,floods,Colombia,GDACS,1
+2026-07,floods,Costa Rica,GDACS,3
+2026-07,floods,Czech Republic,GDACS,1
+2026-07,floods,Ecuador,GDACS,2
+2026-07,floods,Estonia,GDACS,1
+2026-07,floods,Finland,GDACS,1
+2026-07,floods,France,GDACS,2
+2026-07,floods,Georgia,GDACS,1
+2026-07,floods,Germany,GDACS,1
+2026-07,floods,Guatemala,GDACS,1
+2026-07,floods,Honduras,GDACS,1
+2026-07,floods,Indonesia,GDACS,2
+2026-07,floods,Italy,GDACS,1
+2026-07,floods,Japan,GDACS,1
+2026-07,floods,Kazakhstan,GDACS,1
+2026-07,floods,Kosovo,GDACS,1
+2026-07,floods,Latvia,GDACS,1
+2026-07,floods,Lithuania,GDACS,1
+2026-07,floods,Malaysia,GDACS,2
+2026-07,floods,Mexico,GDACS,1
+2026-07,floods,Moldova,GDACS,1
+2026-07,floods,Mongolia,GDACS,1
+2026-07,floods,Myanmar,GDACS,1
+2026-07,floods,New Zealand,GDACS,1
+2026-07,floods,North Macedonia,GDACS,1
+2026-07,floods,Pakistan,GDACS,2
+2026-07,floods,Panama,GDACS,1
+2026-07,floods,Peru,GDACS,1
+2026-07,floods,Poland,GDACS,2
+2026-07,floods,Romania,GDACS,1
+2026-07,floods,Russia,GDACS,1
+2026-07,floods,South Korea,GDACS,2
+2026-07,floods,Spain,GDACS,1
+2026-07,floods,Thailand,GDACS,1
+2026-07,floods,Ukraine,GDACS,3
+2026-07,floods,Venezuela,GDACS,1
+2026-07,floods,Vietnam,GDACS,1
+2026-07,floods,Yemen,GDACS,1
+2026-07,severeStorms,,JTWC,9
+2026-07,wildfires,Algeria,GDACS,10
+2026-07,wildfires,Angola,GDACS,206
+2026-07,wildfires,Argentina,GDACS,1
+2026-07,wildfires,Australia,GDACS,167
+2026-07,wildfires,Bolivia,GDACS,4
+2026-07,wildfires,Botswana,GDACS,12
+2026-07,wildfires,Brazil,GDACS,16
+2026-07,wildfires,Canada,GDACS,97
+2026-07,wildfires,Congo,GDACS,2
+2026-07,wildfires,Democratic Republic of Congo,GDACS,99
+2026-07,wildfires,France,GDACS,6
+2026-07,wildfires,Georgia,IRWIN,1
+2026-07,wildfires,Greece,GDACS,4
+2026-07,wildfires,Indonesia,GDACS,2
+2026-07,wildfires,Italy,GDACS,1
+2026-07,wildfires,Kazakhstan,GDACS,5
+2026-07,wildfires,Malawi,GDACS,1
+2026-07,wildfires,Mozambique,GDACS,1
+2026-07,wildfires,Namibia,GDACS,9
+2026-07,wildfires,Portugal,GDACS,2
+2026-07,wildfires,Russia,GDACS,72
+2026-07,wildfires,South Africa,GDACS,4
+2026-07,wildfires,Spain,GDACS,6
+2026-07,wildfires,Sudan,GDACS,1
+2026-07,wildfires,Tanzania,GDACS,13
+2026-07,wildfires,Tunisia,GDACS,2
+2026-07,wildfires,Turkey,GDACS,2
+2026-07,wildfires,United States,GDACS,41
+2026-07,wildfires,United States,IRWIN,224
+2026-07,wildfires,Zambia,GDACS,59
+2026-07,wildfires,Zimbabwe,GDACS,1
+2026-08,floods,Afghanistan,GDACS,1
+2026-08,floods,Algeria,GDACS,1
+2026-08,floods,Andorra,GDACS,1
+2026-08,floods,Australia,GDACS,2
+2026-08,floods,Austria,GDACS,2
+2026-08,floods,Brazil,GDACS,1
+2026-08,floods,Bulgaria,GDACS,1
+2026-08,floods,Cambodia,GDACS,2
+2026-08,floods,Cameroon,GDACS,1
+2026-08,floods,Chad,GDACS,1
+2026-08,floods,China,GDACS,1
+2026-08,floods,Colombia,GDACS,1
+2026-08,floods,Costa Rica,GDACS,2
+2026-08,floods,Czech Republic,GDACS,1
+2026-08,floods,France,GDACS,1
+2026-08,floods,Georgia,GDACS,2
+2026-08,floods,Guatemala,GDACS,1
+2026-08,floods,Guinea,GDACS,1
+2026-08,floods,Haiti,GDACS,1
+2026-08,floods,India,GDACS,1
+2026-08,floods,Indonesia,GDACS,1
+2026-08,floods,Ireland,GDACS,1
+2026-08,floods,Japan,GDACS,1
+2026-08,floods,Laos,GDACS,1
+2026-08,floods,Lebanon,GDACS,1
+2026-08,floods,Lithuania,GDACS,1
+2026-08,floods,Mexico,GDACS,1
+2026-08,floods,Morocco,GDACS,1
+2026-08,floods,Nepal,GDACS,2
+2026-08,floods,New Zealand,GDACS,1
+2026-08,floods,Nigeria,GDACS,1
+2026-08,floods,North Korea,GDACS,1
+2026-08,floods,Pakistan,GDACS,1
+2026-08,floods,Peru,GDACS,1
+2026-08,floods,Philippines,GDACS,2
+2026-08,floods,Poland,GDACS,1
+2026-08,floods,Portugal,GDACS,1
+2026-08,floods,Romania,GDACS,1
+2026-08,floods,Senegal,GDACS,1
+2026-08,floods,South Korea,GDACS,2
+2026-08,floods,South Sudan,GDACS,1
+2026-08,floods,Spain,GDACS,1
+2026-08,floods,Sri Lanka,GDACS,1
+2026-08,floods,Sudan,GDACS,1
+2026-08,floods,Thailand,GDACS,1
+2026-08,floods,Tunisia,GDACS,1
+2026-08,floods,Turkey,GDACS,1
+2026-08,floods,Uruguay,GDACS,1
+2026-08,floods,Venezuela,GDACS,1
+2026-08,severeStorms,,EO,3
+2026-08,severeStorms,,JTWC,12
+2026-08,severeStorms,,NOAA_NHC,2
+2026-08,wildfires,,GDACS,1
+2026-08,wildfires,Albania,GDACS,2
+2026-08,wildfires,Algeria,GDACS,8
+2026-08,wildfires,Angola,GDACS,304
+2026-08,wildfires,Australia,GDACS,129
+2026-08,wildfires,Belgium,GDACS,1
+2026-08,wildfires,Bolivia,GDACS,10
+2026-08,wildfires,Bosnia and Herzegovina,GDACS,4
+2026-08,wildfires,Botswana,GDACS,17
+2026-08,wildfires,Brazil,GDACS,130
+2026-08,wildfires,Canada,GDACS,10
+2026-08,wildfires,Colombia,GDACS,2
+2026-08,wildfires,Congo,GDACS,1
+2026-08,wildfires,Croatia,GDACS,1
+2026-08,wildfires,Democratic Republic of Congo,GDACS,328
+2026-08,wildfires,Ethiopia,GDACS,1
+2026-08,wildfires,Georgia,GDACS,2
+2026-08,wildfires,Georgia,IRWIN,2
+2026-08,wildfires,Indonesia,GDACS,64
+2026-08,wildfires,Kazakhstan,GDACS,11
+2026-08,wildfires,Madagascar,GDACS,2
+2026-08,wildfires,Mexico,GDACS,1
+2026-08,wildfires,Montenegro,GDACS,4
+2026-08,wildfires,Mozambique,GDACS,142
+2026-08,wildfires,Namibia,GDACS,25
+2026-08,wildfires,North Macedonia,GDACS,1
+2026-08,wildfires,Papua New Guinea,GDACS,4
+2026-08,wildfires,Paraguay,GDACS,1
+2026-08,wildfires,Russia,GDACS,138
+2026-08,wildfires,Serbia,GDACS,1
+2026-08,wildfires,South Africa,GDACS,4
+2026-08,wildfires,Spain,GDACS,2
+2026-08,wildfires,Sudan,GDACS,2
+2026-08,wildfires,Tanzania,GDACS,39
+2026-08,wildfires,Turkey,GDACS,3
+2026-08,wildfires,Uganda,GDACS,1
+2026-08,wildfires,United States,GDACS,18
+2026-08,wildfires,United States,IRWIN,162
+2026-08,wildfires,Zambia,GDACS,172
+2026-08,wildfires,Zimbabwe,GDACS,6
+2026-09,floods,Albania,GDACS,1
+2026-09,floods,Algeria,GDACS,1
+2026-09,floods,Argentina,GDACS,1
+2026-09,floods,Bangladesh,GDACS,1
+2026-09,floods,Brazil,GDACS,2
+2026-09,floods,Cambodia,GDACS,1
+2026-09,floods,Canada,GDACS,1
+2026-09,floods,Chad,GDACS,1
+2026-09,floods,Chile,GDACS,1
+2026-09,floods,Colombia,GDACS,1
+2026-09,floods,Costa Rica,GDACS,1
+2026-09,floods,Cote d'Ivoire,GDACS,1
+2026-09,floods,Croatia,GDACS,1
+2026-09,floods,Cyprus,GDACS,1
+2026-09,floods,Democratic Republic of Congo,GDACS,1
+2026-09,floods,Ecuador,GDACS,2
+2026-09,floods,El Salvador,GDACS,1
+2026-09,floods,France,GDACS,2
+2026-09,floods,Germany,GDACS,1
+2026-09,floods,Ghana,GDACS,1
+2026-09,floods,Guatemala,GDACS,1
+2026-09,floods,Guinea,GDACS,1
+2026-09,floods,Honduras,GDACS,1
+2026-09,floods,Iceland,GDACS,1
+2026-09,floods,India,GDACS,2
+2026-09,floods,Indonesia,GDACS,2
+2026-09,floods,Iran,GDACS,2
+2026-09,floods,Japan,GDACS,2
+2026-09,floods,Kenya,GDACS,1
+2026-09,floods,Libya,GDACS,1
+2026-09,floods,Malaysia,GDACS,2
+2026-09,floods,Maldives,GDACS,1
+2026-09,floods,Mali,GDACS,1
+2026-09,floods,Nepal,GDACS,1
+2026-09,floods,Nigeria,GDACS,1
+2026-09,floods,Panama,GDACS,1
+2026-09,floods,Peru,GDACS,1
+2026-09,floods,Philippines,GDACS,1
+2026-09,floods,Poland,GDACS,1
+2026-09,floods,Senegal,GDACS,2
+2026-09,floods,Slovenia,GDACS,1
+2026-09,floods,Somalia,GDACS,1
+2026-09,floods,South Africa,GDACS,1
+2026-09,floods,Spain,GDACS,2
+2026-09,floods,Sri Lanka,GDACS,1
+2026-09,floods,Tunisia,GDACS,1
+2026-09,floods,Turkey,GDACS,1
+2026-09,floods,Uganda,GDACS,1
+2026-09,floods,Ukraine,GDACS,1
+2026-09,floods,Vietnam,GDACS,1
+2026-09,severeStorms,,EO,3
+2026-09,severeStorms,,JTWC,9
+2026-09,severeStorms,,NOAA_NHC,3
+2026-09,wildfires,Angola,GDACS,101
+2026-09,wildfires,Argentina,GDACS,2
+2026-09,wildfires,Australia,GDACS,128
+2026-09,wildfires,Bolivia,GDACS,3
+2026-09,wildfires,Bosnia and Herzegovina,GDACS,2
+2026-09,wildfires,Botswana,GDACS,11
+2026-09,wildfires,Brazil,GDACS,146
+2026-09,wildfires,China,GDACS,1
+2026-09,wildfires,Congo,GDACS,1
+2026-09,wildfires,Croatia,GDACS,1
+2026-09,wildfires,Democratic Republic of Congo,GDACS,13
+2026-09,wildfires,Dominican Republic,GDACS,1
+2026-09,wildfires,Indonesia,GDACS,93
+2026-09,wildfires,Iran,GDACS,1
+2026-09,wildfires,Kazakhstan,GDACS,2
+2026-09,wildfires,Kenya,GDACS,2
+2026-09,wildfires,Madagascar,GDACS,1
+2026-09,wildfires,Mozambique,GDACS,138
+2026-09,wildfires,Namibia,GDACS,22
+2026-09,wildfires,Papua New Guinea,GDACS,52
+2026-09,wildfires,Paraguay,GDACS,3
+2026-09,wildfires,Russia,GDACS,5
+2026-09,wildfires,South Africa,GDACS,4
+2026-09,wildfires,Spain,GDACS,1
+2026-09,wildfires,Sudan,GDACS,3
+2026-09,wildfires,Suriname,GDACS,1
+2026-09,wildfires,Tanzania,GDACS,15
+2026-09,wildfires,Turkey,GDACS,2
+2026-09,wildfires,United States,GDACS,3
+2026-09,wildfires,United States,IRWIN,80
+2026-09,wildfires,Vanuatu,GDACS,1
+2026-09,wildfires,Zambia,GDACS,88
+2026-09,wildfires,Zimbabwe,GDACS,6
+2026-10,floods,Argentina,GDACS,2
+2026-10,floods,Australia,GDACS,1
+2026-10,floods,Bhutan,GDACS,1
+2026-10,floods,Brazil,GDACS,1
+2026-10,floods,Central African Republic,GDACS,1
+2026-10,floods,Chile,GDACS,1
+2026-10,floods,China,GDACS,1
+2026-10,floods,Costa Rica,GDACS,1
+2026-10,floods,Democratic Republic of Congo,GDACS,1
+2026-10,floods,Egypt,GDACS,1
+2026-10,floods,El Salvador,GDACS,1
+2026-10,floods,France,GDACS,1
+2026-10,floods,Germany,GDACS,1
+2026-10,floods,Guatemala,GDACS,2
+2026-10,floods,Honduras,GDACS,1
+2026-10,floods,India,GDACS,1
+2026-10,floods,Indonesia,GDACS,2
+2026-10,floods,Iran,GDACS,1
+2026-10,floods,Ireland,GDACS,1
+2026-10,floods,Israel,GDACS,1
+2026-10,floods,Italy,GDACS,1
+2026-10,floods,Jordan,GDACS,1
+2026-10,floods,Libya,GDACS,1
+2026-10,floods,Malaysia,GDACS,1
+2026-10,floods,Mauritania,GDACS,1
+2026-10,floods,Mexico,GDACS,1
+2026-10,floods,Morocco,GDACS,1
+2026-10,floods,Nepal,GDACS,1
+2026-10,floods,Nicaragua,GDACS,2
+2026-10,floods,Panama,GDACS,1
+2026-10,floods,Paraguay,GDACS,1
+2026-10,floods,Peru,GDACS,1
+2026-10,floods,Philippines,GDACS,1
+2026-10,floods,Portugal,GDACS,1
+2026-10,floods,Romania,GDACS,1
+2026-10,floods,Slovenia,GDACS,1
+2026-10,floods,South Korea,GDACS,1
+2026-10,floods,Spain,GDACS,2
+2026-10,floods,Syria,GDACS,2
+2026-10,floods,Thailand,GDACS,2
+2026-10,floods,Turkey,GDACS,2
+2026-10,floods,Ukraine,GDACS,1
+2026-10,floods,Uruguay,GDACS,1
+2026-10,floods,Venezuela,GDACS,1
+2026-10,seaLakeIce,,NATICE,2
+2026-10,severeStorms,,JTWC,10
+2026-10,severeStorms,,NOAA_NHC,2
+2026-10,volcanoes,Italy,SIVolcano,1
+2026-10,volcanoes,New Zealand,SIVolcano,1
+2026-10,volcanoes,Papua New Guinea,SIVolcano,1
+2026-10,volcanoes,Russia,SIVolcano,1
+2026-10,wildfires,,GDACS,1
+2026-10,wildfires,Angola,GDACS,8
+2026-10,wildfires,Australia,GDACS,242
+2026-10,wildfires,Bolivia,GDACS,10
+2026-10,wildfires,Botswana,GDACS,58
+2026-10,wildfires,Brazil,GDACS,73
+2026-10,wildfires,Burkina Faso,GDACS,13
+2026-10,wildfires,Central African Republic,GDACS,19
+2026-10,wildfires,Chad,GDACS,17
+2026-10,wildfires,China,GDACS,30
+2026-10,wildfires,Democratic Republic of Congo,GDACS,1
+2026-10,wildfires,Ethiopia,GDACS,5
+2026-10,wildfires,Guyana,GDACS,1
+2026-10,wildfires,India,GDACS,1
+2026-10,wildfires,Indonesia,GDACS,19
+2026-10,wildfires,Kazakhstan,GDACS,1
+2026-10,wildfires,Madagascar,GDACS,8
+2026-10,wildfires,Malawi,GDACS,8
+2026-10,wildfires,Mali,GDACS,18
+2026-10,wildfires,Mongolia,GDACS,10
+2026-10,wildfires,Mozambique,GDACS,82
+2026-10,wildfires,Namibia,GDACS,8
+2026-10,wildfires,Niger,GDACS,3
+2026-10,wildfires,Nigeria,GDACS,31
+2026-10,wildfires,Pakistan,GDACS,1
+2026-10,wildfires,Papua New Guinea,GDACS,26
+2026-10,wildfires,Peru,GDACS,1
+2026-10,wildfires,Russia,GDACS,4
+2026-10,wildfires,Senegal,GDACS,3
+2026-10,wildfires,South Africa,GDACS,6
+2026-10,wildfires,South Sudan,GDACS,69
+2026-10,wildfires,Sudan,GDACS,34
+2026-10,wildfires,Suriname,GDACS,4
+2026-10,wildfires,Tanzania,GDACS,31
+2026-10,wildfires,United States,IRWIN,43
+2026-10,wildfires,Zambia,GDACS,40
+2026-10,wildfires,Zimbabwe,GDACS,14
+2026-11,floods,Angola,GDACS,1
+2026-11,floods,Argentina,GDACS,2
+2026-11,floods,Australia,GDACS,1
+2026-11,floods,Bolivia,GDACS,1
+2026-11,floods,Bulgaria,GDACS,1
+2026-11,floods,Chile,GDACS,1
+2026-11,floods,Colombia,GDACS,1
+2026-11,floods,Croatia,GDACS,1
+2026-11,floods,Dominican Republic,GDACS,1
+2026-11,floods,France,GDACS,1
+2026-11,floods,Iraq,GDACS,1
+2026-11,floods,Ireland,GDACS,1
+2026-11,floods,Israel,GDACS,1
+2026-11,floods,Kenya,GDACS,1
+2026-11,floods,Lebanon,GDACS,1
+2026-11,floods,Libya,GDACS,1
+2026-11,floods,Mexico,GDACS,2
+2026-11,floods,Myanmar,GDACS,1
+2026-11,floods,Paraguay,GDACS,2
+2026-11,floods,Philippines,GDACS,1
+2026-11,floods,Portugal,GDACS,2
+2026-11,floods,Slovenia,GDACS,1
+2026-11,floods,South Africa,GDACS,1
+2026-11,floods,Spain,GDACS,1
+2026-11,floods,Syria,GDACS,1
+2026-11,floods,Thailand,GDACS,2
+2026-11,floods,Turkey,GDACS,1
+2026-11,floods,Uganda,GDACS,1
+2026-11,floods,Ukraine,GDACS,1
+2026-11,floods,United States,GDACS,1
+2026-11,floods,Venezuela,GDACS,1
+2026-11,floods,Vietnam,GDACS,2
+2026-11,severeStorms,,JTWC,6
+2026-11,volcanoes,Indonesia,SIVolcano,2
+2026-11,volcanoes,Tonga,SIVolcano,1
+2026-11,volcanoes,Vanuatu,SIVolcano,1
+2026-11,wildfires,Argentina,GDACS,1
+2026-11,wildfires,Australia,GDACS,273
+2026-11,wildfires,Benin,GDACS,20
+2026-11,wildfires,Bolivia,GDACS,9
+2026-11,wildfires,Botswana,GDACS,41
+2026-11,wildfires,Brazil,GDACS,32
+2026-11,wildfires,Burkina Faso,GDACS,25
+2026-11,wildfires,Cameroon,GDACS,3
+2026-11,wildfires,Central African Republic,GDACS,41
+2026-11,wildfires,Chad,GDACS,15
+2026-11,wildfires,China,GDACS,3
+2026-11,wildfires,Cote d'Ivoire,GDACS,2
+2026-11,wildfires,Ethiopia,GDACS,5
+2026-11,wildfires,Georgia,IRWIN,1
+2026-11,wildfires,Ghana,GDACS,10
+2026-11,wildfires,Guyana,GDACS,2
+2026-11,wildfires,India,GDACS,14
+2026-11,wildfires,Indonesia,GDACS,1
+2026-11,wildfires,Madagascar,GDACS,10
+2026-11,wildfires,Mali,GDACS,10
+2026-11,wildfires,Mozambique,GDACS,4
+2026-11,wildfires,Niger,GDACS,3
+2026-11,wildfires,Nigeria,GDACS,27
+2026-11,wildfires,Papua New Guinea,GDACS,2
+2026-11,wildfires,Senegal,GDACS,4
+2026-11,wildfires,South Africa,GDACS,4
+2026-11,wildfires,South Sudan,GDACS,127
+2026-11,wildfires,Sudan,GDACS,19
+2026-11,wildfires,Suriname,GDACS,1
+2026-11,wildfires,Tanzania,GDACS,3
+2026-11,wildfires,Togo,GDACS,4
+2026-11,wildfires,United States,IRWIN,30
+2026-12,floods,Indonesia,GDACS,1
+2026-12,floods,Iraq,GDACS,1
+2026-12,severeStorms,,JTWC,4
+2026-12,volcanoes,Indonesia,SIVolcano,1
+2026-12,wildfires,Australia,GDACS,75
+2026-12,wildfires,Benin,GDACS,3
+2026-12,wildfires,Botswana,GDACS,1
+2026-12,wildfires,Brazil,GDACS,1
+2026-12,wildfires,Cameroon,GDACS,5
+2026-12,wildfires,Central African Republic,GDACS,21
+2026-12,wildfires,Chad,GDACS,3
+2026-12,wildfires,Cote d'Ivoire,GDACS,3
+2026-12,wildfires,Ethiopia,GDACS,4
+2026-12,wildfires,Ghana,GDACS,13
+2026-12,wildfires,India,GDACS,1
+2026-12,wildfires,Nigeria,GDACS,5
+2026-12,wildfires,South Africa,GDACS,4
+2026-12,wildfires,South Sudan,GDACS,60
+2026-12,wildfires,Togo,GDACS,2
+2026-12,wildfires,United States,IRWIN,11

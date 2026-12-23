@@ -1,0 +1,16 @@
+{
+ "raw": 412,
+ "clean": 412,
+ "deleted": 0,
+ "aside": 0,
+ "events": 300,
+ "by_category": {
+  "wildfires": 286,
+  "floods": 7,
+  "severeStorms": 4,
+  "volcanoes": 2,
+  "seaLakeIce": 1
+ },
+ "checks": 10,
+ "swapped": 0
+}

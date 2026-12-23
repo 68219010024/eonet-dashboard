@@ -1,0 +1,4 @@
+# ใช้ในเครื่องเท่านั้น (เปิดโน้ตบุ๊กและรันชุดทดสอบ) ไม่ต้องใช้บน Streamlit Cloud
+-r requirements.txt
+jupyter
+pytest

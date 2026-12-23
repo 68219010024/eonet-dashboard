@@ -1,0 +1,72 @@
+/* ============================================================
+   โหมดมืด: ทับสีของวิดเจ็ต Streamlit ที่ยังเป็นธีมสว่างตามค่าตั้งต้น
+   ใช้ตัวแปรสี --surface --surface2 --text --border จาก theme.py
+   ============================================================ */
+
+/* กล่องข้อความ ช่องเลือก ช่องค้นหา */
+[data-baseweb="select"] > div, [data-baseweb="input"] > div, [data-baseweb="textarea"] > div,
+div[data-testid="stTextInput"] input, div[data-testid="stNumberInput"] input {
+  background: var(--surface2) !important; color: var(--text) !important; border-color: var(--border) !important;
+}
+[data-baseweb="select"] input, [data-baseweb="input"] input { color: var(--text) !important; -webkit-text-fill-color: var(--text) !important; }
+[data-baseweb="select"] svg, [data-baseweb="input"] svg { fill: var(--muted) !important; color: var(--muted) !important; }
+[data-baseweb="tag"] { background: var(--deep2) !important; }
+[data-baseweb="tag"] span, [data-baseweb="tag"] svg { color: #FFFFFF !important; fill: #FFFFFF !important; }
+
+/* รายการที่เปิดออกมา (dropdown, multiselect, เมนู) อยู่ใน portal ต้องทับทุกชั้น */
+[data-baseweb="popover"], [data-baseweb="popover"] > div, [data-baseweb="popover"] div,
+[data-baseweb="popover"] ul, [data-baseweb="popover"] li,
+[data-baseweb="menu"], [data-baseweb="menu"] li, ul[role="listbox"], li[role="option"] {
+  background-color: var(--surface2) !important; color: var(--text) !important;
+}
+[data-baseweb="popover"] li:hover, li[role="option"]:hover, li[role="option"][aria-selected="true"] {
+  background-color: var(--water-soft) !important; color: var(--text) !important;
+}
+[data-baseweb="popover"] span, [data-baseweb="popover"] p { color: var(--text) !important; }
+[data-baseweb="popover"] { border: 1px solid var(--border) !important; border-radius: 12px; }
+
+/* คำอธิบายเมื่อเอาเมาส์ชี้ (help) */
+[data-testid="stTooltipContent"], [data-testid="stTooltipContent"] *,
+[data-baseweb="tooltip"] div { background: var(--deep) !important; color: #FFFFFF !important; }
+
+/* กล่องโค้ดและข้อความโค้ด */
+pre, code, [data-testid="stCode"], [data-testid="stCode"] * {
+  background: var(--surface2) !important; color: var(--text) !important;
+}
+
+/* ส่วนกดขยาย แท็บ กล่องแจ้งเตือน */
+details[data-testid="stExpander"] { background: var(--surface) !important; border: 1px solid var(--border) !important; border-radius: 14px; }
+details[data-testid="stExpander"] summary, details[data-testid="stExpander"] summary * { color: var(--text) !important; background: transparent !important; }
+details[data-testid="stExpander"] p, details[data-testid="stExpander"] li { color: var(--text) !important; }
+button[data-baseweb="tab"] { color: var(--muted) !important; background: transparent !important; }
+button[data-baseweb="tab"] p { color: inherit !important; }
+button[data-baseweb="tab"][aria-selected="true"], button[data-baseweb="tab"][aria-selected="true"] p { color: var(--water) !important; }
+div[data-baseweb="tab-border"] { background: var(--border) !important; }
+div[data-testid="stAlert"], div[data-testid="stAlert"] > div { background: var(--surface2) !important; color: var(--text) !important; border: 1px solid var(--border); }
+div[data-testid="stAlert"] p, div[data-testid="stAlert"] svg { color: var(--text) !important; fill: var(--text) !important; }
+
+/* แถบเลื่อน ปุ่ม สวิตช์ ตัวเลือกวิทยุ */
+div[data-testid="stSlider"] [data-baseweb="slider"] div[role="slider"] { background: var(--water) !important; }
+div[data-testid="stTickBarMin"], div[data-testid="stTickBarMax"],
+div[data-testid="stSliderThumbValue"], div[data-testid="stSliderThumbValue"] * { color: var(--text) !important; }
+.stDownloadButton button, .stButton button { background: var(--surface) !important; color: var(--text) !important; border-color: var(--border) !important; }
+.stDownloadButton button p, .stButton button p { color: var(--text) !important; }
+[data-testid="stCheckbox"] span, [data-testid="stRadio"] p, [data-testid="stToggle"] p, [data-testid="stToggle"] span { color: var(--text) !important; }
+
+/* เมนู */
+.st-key-fdnav div[data-testid="stPageLink"] a p, .st-key-fdsub div[data-testid="stPageLink"] a p { color: var(--text) !important; }
+
+/* ตัวหนังสือรอง */
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p { color: var(--muted) !important; }
+
+/* รายการที่เปิดออกมาของ selectbox / multiselect เป็นพอร์ทัลใต้ <body> ไม่ได้อยู่ใน popover ของ baseweb
+   จึงเลือกด้วย data-testid และ role โดยตรง */
+[data-testid="stSelectboxVirtualDropdown"], [data-testid*="Dropdown"], [role="listbox"] {
+  background-color: var(--surface2) !important; color: var(--text) !important;
+  border: 1px solid var(--border); border-radius: 12px;
+}
+[role="option"] { background-color: var(--surface2) !important; color: var(--text) !important; }
+[role="option"] *, [role="listbox"] * { background-color: transparent !important; color: var(--text) !important; }
+[role="option"]:hover, [role="option"][aria-selected="true"], [role="option"][data-highlighted="true"] {
+  background-color: var(--water-soft) !important;
+}
